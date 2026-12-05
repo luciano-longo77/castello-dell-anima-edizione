@@ -1,0 +1,873 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="castello-anima-odd.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="castello-anima-odd.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:lang="it">
+   <xi:include href="TEI-Header.xml" xpointer="element(/1/1)"/>
+   <text xml:lang="it">
+      <front>
+         <titlePage>
+            <docTitle>
+               <titlePart type="main">Il Castello dell’anima</titlePart>
+               <titlePart type="sub">Libro terzo, per l’anime perfette. Edizione critica digitale —
+                  micro-commit MC-2 (capp. VI–X)</titlePart>
+            </docTitle>
+            <docAuthor ref="#s-teresa">Teresa di San Geronimo (Anna La Longa)</docAuthor>
+         </titlePage>
+      </front>
+      <body>
+         <div type="book" n="3" xml:id="Libro-III">
+            <div type="chapter" n="6" xml:id="III-cap6">
+               <pb n="168r" xml:id="f168r"/>
+               <head>Capitolo sesto</head>
+               <argument>
+                  <p>Si tratta della <term ref="#nudita-anima">nudità dell’anima</term>, e del <term
+                        ref="#bacio">bacio</term><lb/>che poi ne siegue.</p>
+               </argument>
+
+               <div type="section" n="a">
+                  <p n="73" xml:id="III-cap6-p73">In questi stati padre s’incomincia <choice>
+                        <orig>hà</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> trattare del <term ref="#matrimonio-spirituale">matrimonio
+                        spirituale</term>,<lb/>e questa <term ref="#nudita-anima">nudità</term> di <app>
+                        <lem wit="#txt-c">cui</lem>
+                        <rdg wit="#txt-b0">c<subst>
+                              <del hand="#ink_1" resp="#s-teresa">o</del>
+                              <add hand="#ink_1" resp="#s-teresa">u</add>
+                           </subst>i</rdg>
+                     </app> dobbiamo trattare in questo capitolo, è la dispo<lb break="no"/>sitione
+                     dello stato matrimoniale, nel quale Dio vi la pone doppo la <choice>
+                        <abbr>d(ett)a</abbr>
+                        <expan resp="#editor">detta</expan>
+                     </choice><lb/>
+                     <term ref="#nudita-anima">nudità</term>.</p>
+
+                  <p n="74" xml:id="III-cap6-p74">Dico <choice>
+                        <abbr>dunq(ue)</abbr>
+                        <expan resp="#editor">dunque</expan>
+                     </choice>, che questa <term ref="#nudita-anima">nudità d’anima</term> non è
+                     altro, che Dio dis<lb break="no"/>strutto bene il naturale trasforma l’anima in
+                     lui, ch’è lo <term ref="#matrimonio-spirituale">matrimonio</term>,<lb/>che
+                     pretende fare. Hor in questo stato si vede l’anima talmente disfa<lb
+                        break="no"/>re, e divenire un’altra e non può spiegarsi inche modo viene
+                     distrurra, qui<lb/>il naturale viene <choice>
+                        <orig>ad’</orig>
+                        <reg resp="#editor">ad </reg>
+                     </choice>haver fine, e vede l’anima mancarlo <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> poco <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> poco; <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> parte come una candela accesa, e va mancando <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> poco <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> poco sino <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> mo<lb break="no"/>rir totalmente. <app>
+                        <lem wit="#txt-c"><add hand="#ink_3-dark" resp="#s-teresa"
+                              place="margin-right">More alli mali l’habiti dell’inperfettione, ma
+                              questo non s’intende che non<lb/>possono di<lb/>nuovo tor<lb
+                                 break="no"/>nare men<lb break="no"/>tre siamo in<lb/>questa
+                              vita</add></lem>
+                        <rdg wit="#txt-b0"/>
+                     </app></p>
+
+                  <p n="75" xml:id="III-cap6-p75">Hor questo non è altro, che andar morendo l’anima
+                     al tutto,<lb/>e spogliarsi di quanto prima tenea, per vivere <gap
+                        reason="illegible"/>or più <app>
+                        <lem wit="#txt-c">con</lem>
+                        <rdg wit="#txt-b0"><add hand="#ink_1" resp="#s-teresa" place="supralinear"
+                              >con</add></rdg>
+                     </app> la sua vita, ma<lb/>con quella di Dio, all’hora quando la trasformerà in
+                     lui.</p>
+
+                  <p n="76" xml:id="III-cap6-p76">in questo stato vengo<lb break="no"/>no to<supplied reason="abrasion" resp="#editor" cert="high">ta</supplied>lmente ha mortificarsi le <term>passioni</term>, ne tiene l’anima più alcun
+                     vestig<lb break="no"/>gio di <app>
+                        <lem wit="#txt-c">se stessa</lem>
+                        <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa"><unclear>st</unclear></del> se
+                           stessa</rdg>
+                     </app>
+                     <app>
+                        <lem wit="#txt-c"><add hand="#ink_3-dark" resp="#s-teresa"
+                              place="margin-right">ciò è l’anni<supplied reason="hole" resp="#editor"
+                                 cert="medium">chi</supplied>latione che<lb/>fece in Dio,<lb/>ma
+                              non<lb/>perche in<lb/>lei non re<lb break="no"/>sti il fomi<lb
+                                 break="no"/>to del pec<lb break="no"/>cato se be<lb break="no"
+                              />ne</add><add hand="#ink_3-dark" resp="#s-teresa" place="bottom">in
+                              questi tempi viene tanto supeditato di questa Divina <gap
+                                 reason="illegible"/>ne che<lb/>quasi non s’ha l’anima intendare i
+                              primi m<supplied reason="hole" resp="#editor" cert="medium">ez</supplied>zi
+                              <supplied reason="hole" resp="#editor" cert="low">de</supplied>l
+                              volo</add></lem>
+                        <rdg wit="#txt-b0"/>
+                     </app>, si vede nuda di quanto prima haveva, e vistita, pos<lb break="no"/>so
+                     dire, di gloria, poiche il diletto che l’anima gode in questo stato non pos<lb
+                        break="no"/>so innodo alcuno darlo ad intendire, basti il dire che all’hora
+                     per lei<lb/>viene <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> farsi patria l’esiglio, tanto quanto non gli resta più che deside<lb
+                        break="no"/>rare. In questo stato vede l’anima (che viene <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> dire la totale nidi<lb break="no"/>tà, che riceva il <term
+                        ref="#matrimonio-spirituale">matrimonio</term>) tagliar da sé certi falicelli
+                     tanto sottile,<lb/>che come se fossero peli di capilli, e questo vede non per
+                     visione immagi<lb break="no"/>naria, ma per certa intelligenza nel proprio fondo
+                     suo; hor questi padre<lb/><fw type="catch" place="bottom-right">non</fw><note
+                        place="foot" type="material" n="5">«non»: richiamo aggiunto in calce a
+                        destra.</note><pb n="168v" xml:id="f168v"/>non sono altro, mi credo che il
+                     proprio naturale, e qualche appannuccio, che<lb/>ancora non stava tolto
+                     dell’anima, ed è ciò cosa molto delicata, ne sa l’<lb break="no"/>anima ciò che
+                     siamo, poiche che non trova termino per poter spiegarsi, ne li sensi<lb/>per
+                     percepir cosa alcuna.</p>
+
+                  <p n="77" xml:id="III-cap6-p77">Hor snudata l’anima di tutto il naturale<lb/>e di
+                     quanto prima havea, si vede deviner pura come un laci dis<lb break="no"/>simo
+                     christallo, talmente, che doppo la vista di quei <app>
+                        <lem wit="#txt-c">fili</lem>
+                        <rdg wit="#txt-b0">f<subst>
+                              <del hand="#ink_1" resp="#s-teresa">e</del>
+                              <add hand="#ink_1" resp="#s-teresa">i</add>
+                           </subst>li</rdg>
+                     </app> sottile, ve<lb break="no"/>de, che remase molto pura, e bella innanzi
+                     all’occhi di Dio</p>
+
+                  <p n="78" xml:id="III-cap6-p78">E prima di passar più oltre voglio dire, che
+                     l’anima prima d’arrivare in<lb/>questo stato sempre conosceva al passaggio de’i
+                     stati, certe macchie (tutte<lb/>che molto piccole) dello stato passato. Per
+                        <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> punto, come chi andasse<lb/>per vedere un palaggio, <choice>
+                        <orig>ed’</orig>
+                        <reg resp="#editor">ed </reg>
+                     </choice>al passaggio, che facesse d’una camera od<lb/>un’altra, s’accorgesse,
+                     quando entrasse nell’altra, di qualche cosa<lb/>vista nella camera, che prima
+                     passò, e mai se ne accorgerebbe, se pri<lb break="no"/>ma non vedesse l’altra
+                     più bella. Hor cossì è qui l’anima, che in ogni<lb/>stato più soblime, ogni
+                     scalino, che saliva, vedeva l’inperfettione di<lb/>donde haveva uscita; e queste
+                     non erano altro che quelli pelucci non<lb/>erano per ancora tagliati, li quali
+                     vengono tagliati senza industria<lb/>dell’anima, ma dalla Mano di Dio, e tutto
+                     ciò è nella <term ref="#nudita-anima">nudità dell’<lb break="no"/>anima</term>
+                     del quale stato stamo noi trattando. Hor come dico, di que<lb break="no"/>sto
+                     stato poi non vede più l’anima tutto il sù detto, ma facendo gran<lb/>passaggi di
+                     stati non vede altro, che uno è più soblime d’un altro, ma non<lb/>più quelli
+                     appatui, <choice>
+                        <orig>ò</orig>
+                        <reg resp="#editor">o</reg>
+                     </choice>
+                     <app>
+                        <lem wit="#txt-c">pilucci</lem>
+                        <rdg wit="#txt-b0">piluc<subst>
+                              <del hand="#ink_1" resp="#s-teresa">e</del>
+                              <add hand="#ink_1" resp="#s-teresa">i</add>
+                           </subst></rdg>
+                     </app>, come vogliamo chiamarli; e tanto <choice>
+                        <orig>hò</orig>
+                        <reg resp="#editor">ho</reg>
+                     </choice> detto<lb/>per dare ad intendire, che di questo stato in poi non v’è più
+                     che purgare<lb/>nell’anima, havendo prima d’arrivare <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> questo stato passata per fuo<lb break="no"/>co, e per acqua e come
+                     intendo ciò l’anderò con l’agiuto Divino dichia<lb break="no"/>rando per tutto
+                     questo libro, e cossì non si meravigli il lettore al primo<lb/>intendire del
+                     discorso.</p>
+
+                  <p n="79" xml:id="III-cap6-p79">Hor come sopra dissi, al vedersi l’anima cossì
+                     pura,<lb/>e bella, non posso esprimire il grandissimo diletto che intende; qui
+                     la pa<lb break="no"/>ce viene <choice>
+                        <orig>ad’</orig>
+                        <reg resp="#editor">ad </reg>
+                     </choice>essere perfetta, e gode l’anima una festa, una gloria<lb/>in se stessa,
+                     che s’andasse anche nell’inferno, non potrebbe il tomolto<lb/>di colà giù
+                     toglierci un tantino della sua <term ref="#quiete">quiete</term>. Che voglio
+                     dire<lb/>padre non è dicibile quelche vorrei dire, e cossì mi taccio.<lb/><fw
+                        type="catch" place="bottom-right">In</fw><note place="foot" type="material"
+                        n="8">«In»: richiamo aggiunto in calce a destra.</note></p>
+
+                  <pb n="169r" xml:id="f169r"/>
+                  <p n="80" xml:id="III-cap6-p80">In questo stato fa Dio, che l’anima goda dello
+                        <choice>
+                        <orig>stao</orig>
+                        <reg resp="#editor">stato</reg>
+                     </choice> dell’innoccenza<lb/>come se fosse nell’altra vita, e questo gli porta
+                     una gran purità; all’<lb break="no"/>hora non gli fanno più specie le <choice>
+                        <orig>Creature</orig>
+                        <reg resp="#editor">creature</reg>
+                     </choice> di questa vita, ma tutti ama,<lb/>senza niuno attacco, tutti
+                     abbraccierebbe, ne tiene più specie d’huomini,<lb/>
+                     <choice>
+                        <orig>ò</orig>
+                        <reg resp="#editor">o</reg>
+                     </choice> donne, ma con una sencerità di <choice>
+                        <orig>Cuore</orig>
+                        <reg resp="#editor">cuore</reg>
+                     </choice> gode d’una bam<retrace hand="#ink_3-dark" resp="#s-teresa">b</retrace>ina
+                     senza<lb/>malitia; <app>
+                        <lem wit="#txt-c"><add hand="#ink_3-dark" resp="#s-teresa"
+                              place="margin-right">però sap<lb break="no"/>piasi che sie<lb
+                                 break="no"/>mo in via,<lb/>tememo, poi<lb break="no"/>che siano <choice>
+                                 <orig>à</orig>
+                                 <reg resp="#editor">a</reg>
+                              </choice><lb/>tempi le po<lb break="no"/>te<add hand="#ink_3-dark" resp="#s-teresa" place="supralinear">mo</add><del hand="#ink_3-dark" resp="#s-teresa"><unclear>npe</unclear></del> per<lb/>dene<supplied
+                                 reason="hole" resp="#editor" cert="low">r</supplied>l<lb/>bene
+                              che<lb/>si posside,<lb/>anche sempre<lb/>è necessa<lb break="no"/>rio
+                              astene<supplied reason="hole" resp="#editor" cert="medium">r</supplied>si
+                              di <gap reason="illegible"/> ti con<lb/>queste liber<lb break="no"
+                              />tà.</add></lem>
+                        <rdg wit="#txt-b0"/>
+                     </app> ed padre se tutte l’anime fossero cossì in questa vita, non sareb<lb
+                        break="no"/>be altro il mondo, che una stanza di beati; <app>
+                        <lem wit="#txt-c">vi</lem>
+                        <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa"><unclear/></del> vi</rdg>
+                     </app> sarebbe nella pratticha<lb/>una vera purità, ne regnerebbe tanta malitia
+                     nel mondo, <app>
+                        <lem wit="#txt-c">quanto</lem>
+                        <rdg wit="#txt-b0">quan<del hand="#ink_1" resp="#s-teresa">d</del>to</rdg>
+                     </app> se<lb/>vede alla giornata; vi sarebbe una perfetta carità d’amarsi le
+                     (crea<lb break="no"/>ture senza interesse; vi sarebbe <term ref="#quiete">pace</term>
+                     grandissima tra di loro; si che<lb/>vi sarebbe una perfetta <term ref="#unione"
+                        >unione</term> di <choice>
+                        <orig>Creature</orig>
+                        <reg resp="#editor">creature</reg>
+                     </choice>, poiche tutte amirebbino<lb/>uno oggetto, tutte vorrebbino una cosa; ne
+                     mai sortirebbino tante rovi<lb break="no"/>ne nel mondo, e di questo modo sarebbe
+                     una stanza di beati il mondo.</p>
+
+                  <p n="81" xml:id="III-cap6-p81">Hor dico, che viene l’anima <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> possedire questa innocenza; per la detta<lb/>purità e per la
+                     possessione, che <choice>
+                        <orig>hà</orig>
+                        <reg resp="#editor">ha</reg>
+                     </choice> di Dio; per far, che il godimento sia tutto<lb/>complito, viene
+                     l’anima <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> goder questa beatitudine d’innocenza.<lb/>E qui si deve sapere, che
+                     gode l’anima di questa innocenza, ma non<lb/>perde però la capacetà di
+                     conoscere, e distinguere il beni, dal mali;<lb/>vede, che le <choice>
+                        <orig>Creature</orig>
+                        <reg resp="#editor">creature</reg>
+                     </choice> non tutte possedino la sua purità, e per tanto si<lb/>guarda s’è donna
+                     dell’huomini, e non per ciò Io non esorto <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> queste<lb/>anime di <app>
+                        <lem wit="#txt-c">guardarsi</lem>
+                        <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa"><unclear/></del> guardarsi</rdg>
+                     </app>, poiche il mondo è pieno d’inciappi, e di spine, ne<lb/>perché tengono
+                     questa innocenza credano, che altri ancora la tengano, e<lb/>per tanto <app>
+                        <lem wit="#txt-c">foggino</lem>
+                        <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa"><unclear/></del> foggino</rdg>
+                     </app>
+                     <app>
+                        <lem wit="#txt-c">le</lem>
+                        <rdg wit="#txt-b0"><add hand="#ink_1" resp="#s-teresa" place="supralinear"
+                              >le</add></rdg>
+                     </app> male prattiche, poiché se debbia sapere che solo nel<lb/>la gloria potemo
+                     già stimarci per certi, e sicuri, e cossì sempre è di bene<lb/>andar con
+                     cautela.</p>
+
+                  <p n="82" xml:id="III-cap6-p82">Anche il medesimo divo del patire, poiche <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> questi<lb/>tempi l’anima non tiene capacetà di patire. <choice>
+                        <abbr>V(ostra) G(ratia)</abbr>
+                        <expan resp="#editor">Vostra Gratia</expan>
+                     </choice> vi sortisce una cosa con<lb break="no"/>trari<supplied reason="hole" resp="#editor" cert="high">a</supplied> non può patire se Dio non vuole, che se vuole pùò, non essendo per<lb/>ancora
+                     nell’altra vita, talmente, che si può chiamare questo stato haver<lb/>certa <app>
+                        <lem wit="#txt-c">similitudine</lem>
+                        <rdg wit="#txt-b0">similitu<add hand="#ink_1" resp="#s-teresa"
+                              place="supralinear">dine</add></rdg>
+                     </app>
+                     <app>
+                        <lem wit="#txt-c">della</lem>
+                        <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa">dire</del> della</rdg>
+                     </app> gloria, ma non totalmente essere nella glo<lb break="no"/>ria, e fuor di
+                     pericolo. Hor come dico, tiene la capacetà di conoscere il<lb/><app>
+                        <lem wit="#txt-c">beni</lem>
+                        <rdg wit="#txt-b0">ben<subst>
+                              <del hand="#ink_1" resp="#s-teresa">e</del>
+                              <add hand="#ink_1" resp="#s-teresa">i</add>
+                           </subst></rdg>
+                     </app> dal mali, ma non patisce; conosce, che la tal cosa sarebbe dovere<lb/>farla
+                     patire, e ch’è cosa di patire; conosce, che la tal cosa sarebbe dovere<lb/>farla
+                     patire, e ch’è cosa di patire, ma <app>
+                        <lem wit="#txt-c">come se fosse</lem>
+                        <rdg wit="#txt-b0">come se fosse<del hand="#ink_1" resp="#s-teresa">r</del></rdg>
+                     </app> in terza persona<lb/>e non <app>
+                        <lem wit="#txt-c">in</lem>
+                        <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa">e</del> in</rdg>
+                     </app> se, e tutto ciò nasce dall’<term ref="#oblivione-sonno">oblivione</term>,
+                     che hanno gia fatta in<lb/>quest’anima le passioni; anche detta <term
+                        ref="#quiete">pace</term> perfetta, che gode, di modo<lb/>tale, che viene <choice>
+                        <orig>hà</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> non intendire, come si suol dire, ne caldo <supplied reason="hole"
+                        resp="#editor" cert="high">n</supplied>e freddo,<lb/><fw type="catch"
+                        place="bottom-right">per</fw><note place="foot" type="material" n="14">«per»:
+                        richiamo aggiunto in calce a destra.</note><pb n="169v" xml:id="f169v"/>per
+                     tanto non v’è cosa, che possa entrare <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> questi tempi nel fondo dell’<lb break="no"/>anima, dove per habitarci
+                     come padrone assoluto Dio con dominio di<lb/>sposo, non v’è chi ardiva per in
+                     quietar la sposa, talmente, che non può<lb/>intendire pena alcuna.</p>
+
+                  <p n="83" xml:id="III-cap6-p83">Procura con tutto ciò il Demonio poter far qual<lb
+                        break="no"/>che cosa, almeno per la parte di fuori. Per <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> punto come vi fosse un <choice>
+                        <orig>Ca</orig>
+                        <reg resp="#editor">ca</reg>
+                     </choice><lb break="no"/>stello bene <app>
+                        <lem wit="#txt-c">fortificato</lem>
+                        <rdg wit="#txt-b0">for<subst>
+                              <del hand="#ink_1" resp="#s-teresa">f</del>
+                              <add hand="#ink_1" resp="#s-teresa">t</add>
+                           </subst>ificato</rdg>
+                     </app>, talmente, che non vi potesse qualsivoglia arma<lb break="no"/>ta per
+                     inquietarlo, il castellano dormisse nel fondo con la sua quie<lb break="no"/>te
+                     per la sicurtà, e fortezza del <choice>
+                        <orig>Castello</orig>
+                        <reg resp="#editor">castello</reg>
+                     </choice>, ma che almeno procurasse<lb/>ro i soi nemici combatterlo per il di
+                     fuori, ma il Castellano intenden<lb break="no"/>do il romorre, e sicuro della
+                     fortezza del <choice>
+                        <orig>Castello</orig>
+                        <reg resp="#editor">castello</reg>
+                     </choice>, facesse il sonno<lb/>suo con più quiete di prima, e di tutto si
+                     burlasse.</p>
+
+                  <p n="84" xml:id="III-cap6-p84">Hor cossì è qui l’anima,<lb/>che vedendo il Demonio
+                     inquietarla, <choice>
+                        <orig>ò</orig>
+                        <reg resp="#editor">o</reg>
+                     </choice> moversi qualche poco le sue pro<lb break="no"/>prie passioni, che
+                     queste dormino, e di quando in quando fanno come<lb/>vi fosse una moltitudine di
+                     persone, che stando in un continuo sonno<lb/>alzassero il capo, ma sobito per il
+                     peso del sonno tornassero <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> dormi<lb break="no"/>re. Hor cossì, cercando il Demonio, <choice>
+                        <orig>ò</orig>
+                        <reg resp="#editor">o</reg>
+                     </choice> passione d’alzare il capo per cam<lb break="no"/>biare con il forte
+                     castello, <app>
+                        <lem wit="#txt-c">e</lem>
+                        <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa">ed</del> e</rdg>
+                     </app> perche vedino, che non ponno arriva<lb break="no"/>re al fondo del
+                     Castello, ch’è il centro dell’anima dove demora la<lb/>fortezza dello sposo, e
+                     v’è lo forte scudo della <term ref="#quiete">pace</term>, almeno cerca<lb
+                        break="no"/>no per la sopraficie del Castello, e questa sopraficie intendo
+                     dire<lb/>per l’anima esser la parte sensitiva, dove in accorgersi l’ani<lb
+                        break="no"/>ma, che vengono gente straniera nel di fuori, subito se n’anda<lb
+                     />nel <app>
+                        <lem wit="#txt-c">centro</lem>
+                        <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa">centro</del> centro</rdg>
+                     </app>, nel fondo suo, e vedendo la fortezza, che viene<lb/>dal suo amato, di
+                     tutto si burla, anzi ne gode.</p>
+
+                  <p n="85" xml:id="III-cap6-p85">Sortiscono però alle vol<lb break="no"/>te, certi
+                     rammaricucci, ma molto di raro, e di poco tempo, poiche <choice>
+                        <orig>ò</orig>
+                        <reg resp="#editor">o</reg>
+                     </choice> puoche<lb/>hore, <choice>
+                        <orig>ò</orig>
+                        <reg resp="#editor">o</reg>
+                     </choice> un giorno, <choice>
+                        <orig>ò</orig>
+                        <reg resp="#editor">o</reg>
+                     </choice> due, e poi torna l’anima <choice>
+                        <orig>hà</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> godere più di prima;<lb/>questo non posso dire, che sortisce per
+                     svegliamento delle passini, ma<lb/>vuolendo Dio in alzarla <choice>
+                        <orig>ad’</orig>
+                        <reg resp="#editor">ad </reg>
+                     </choice>un’altro stato più soblime, fa, che prima pa<lb break="no"/>tisca certo
+                     tedio, e senza saper ciò che fosse, e può arrivare <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> tanto, quan<lb break="no"/>to gli dia tedio una parola, e pare si
+                     svegliassero le passioni, ma non<lb/>v’è questo; questo tedio cagiona nell’anima
+                     certo disgustuccio, ma non<lb/>vi fa perdire la <term ref="#quiete">pace</term>
+                     interiore, ma però non la gode, come per<lb/>ordenario la sol godere; ne anche
+                     perde la compagnia dll’amato<lb/><fw type="catch" place="bottom-right">amato</fw><note
+                        place="foot" type="material" n="15">«amato»: richiamo aggiunto in calce a
+                        destra, vergato con inchiostro diverso.</note><pb n="170r" xml:id="f170r"
+                     />amato, ma di certo modo oscurato. A punto come vi fossero doi ami<lb
+                        break="no"/>ci insieme dentro d’una camera, ed in nascondersi la luce
+                     remanes<lb break="no"/>sero all’oscuro, hor questi non sarebbino insieme come
+                     prima? Certissi<lb break="no"/>mo, ma non con quel lume solito. A questo punto <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> punto è qui l’anima, che<lb/>senza perdire la compagnia dello sposo
+                     patisce questi disgustucci, ma<lb/>con quanto possano arrivare ad inquietar lo
+                     sposo dell’abbraccio, che di continuo viene con la sposa. E questo <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> distanza dello sposalitio, che<lb/>all’hora quando l’anima pativa era,
+                     perche s’intendeva lasciata dall’a<lb break="no"/>mato, e come fuor di strada;
+                     poiche di quando Dio s’unisce con l’anima in<lb/>stretta, et intima <term
+                        ref="#unione">unione</term>, non prova più l’anima abbandoni, salvo in
+                     altri<lb/>modi, si come si dirà nel fine di questo libro.</p>
+
+                  <p n="86" xml:id="III-cap6-p86">Hor dà questo poco d’amaro Dio<lb/>all’anima sempre
+                     per passarla in un altro stato più soblime, sì come dissi più<lb/>sopra, poiche
+                     tutto <app>
+                        <lem wit="#txt-c">che</lem>
+                        <rdg wit="#txt-b0"><add hand="#ink_3-dark" resp="#s-teresa"
+                              place="supralinear">che</add></rdg>
+                     </app> non lo facci più per purgarla, essendo ella arrivata <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> cos<lb break="no"/>sì purità, lo fa per dargli merito, ed anche, che in
+                        <choice>
+                        <abbr>qualunq(ue)</abbr>
+                        <expan resp="#editor">qualunque</expan>
+                     </choice> stato v’è la fe<lb break="no"/>sta, prima però la vigilia, ma qui è
+                     molto puoco, poiche per lo più e festa<lb/>per l’anima, e non di patire.</p>
+
+                  <p n="87" xml:id="III-cap6-p87">Tornano al detto stato, che dissi di <term
+                        ref="#nudita-anima">nudità d’ani<lb break="no"/>ma</term>, e della
+                     innocenza, che gode l’anima in questi stati, la quali innocenza <app>
+                        <lem wit="#txt-c"><add hand="#ink_3-dark" resp="#s-teresa"
+                              place="margin-left">quasi</add></lem>
+                        <rdg wit="#txt-b0"/>
+                     </app> mi credo padre, poteva godere il nostro padre Adamo prima di peccare <app>
+                        <lem wit="#txt-c"><add hand="#ink_3-dark" resp="#s-teresa"
+                              place="margin-left">pe<supplied reason="hole" resp="#editor" cert="low"
+                                 >r</supplied> padre<lb/>mio se dato<lb/>sapere che non<lb/>tutti
+                              tempi du<lb break="no"/>ra questa<lb/>quiete di pas<lb break="no"
+                              />sioni, anzi che<lb/>verrà tempi<lb/>che si sceglier<supplied
+                                 reason="hole" resp="#editor" cert="high">a</supplied><lb/><gap
+                                 reason="illegible"/> inferno con<lb break="no"/>tro quest’ani<lb
+                                 break="no"/>ma, onde per<lb break="no"/>che per <gap
+                                 reason="illegible"/>rri<lb break="no"/>voti che si <gap
+                                 reason="illegible"/><lb/>dovemo pian<gap reason="illegible"/><lb/>do
+                              pare la colp<supplied reason="hole" resp="#editor" cert="high">a</supplied><lb
+                              />originale<lb/>alla quale<lb/>in via sempre<lb/>siamo sospetti.</add></lem>
+                        <rdg wit="#txt-b0"/>
+                     </app>, si<lb/>come si legge, che all’hora anche l’anima lo favorivano, e di
+                     tutto godi<lb break="no"/>va; cossì è qui l’anima di tutto gode, e non gli
+                     servino ad altro le cose di<lb/>questa vita, che ha farla godere: e non che
+                     rialmente godesse d’esse, poi<lb break="no"/>che quest’anima non è più di questa
+                     vita, ma dell’altra, ma si come <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> tempi<lb/>di travagli anche gli davano noia le cose, che qua giù nel
+                     mondo vedeva,<lb/>e senza haverci parte alcuna, cossì Dio permesse, che in questo
+                     stato il tutto<lb/>e <choice>
+                        <abbr>qualunq(ue)</abbr>
+                        <expan resp="#editor">qualunque</expan>
+                     </choice> cosa si sia crescia il godimento dell’anima.</p>
+
+                  <p n="88" xml:id="III-cap6-p88">E vede <choice>
+                        <abbr>V(ostra) R(everenza)</abbr>
+                        <expan resp="#editor">Vostra Reverenza</expan>
+                     </choice>, che per<lb/>lo godimento, che l’anima tiene, e per la satietà di Dio,
+                     e sodisfatione, che tie<lb break="no"/>ne di tutto Dio, all’hora diffuso per
+                     tutta l’anima, come si diffunde la vi<lb break="no"/>danda per tutte le parte
+                     del corpo, vedete dissi, che non desidera più il gode<lb/>nella patria,
+                     parendoci, che non vi resta più che godere; ne quì vi dà pena<lb/>il non goderlo
+                     da faccia <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> faccia, poiche lo sente cossì inposessato in lei, e<lb/>cossì
+                     abbracciato, che come se lo vedesse da faccia <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> faccia.</p>
+
+                  <p n="89" xml:id="III-cap6-p89">Qui padre l’anima<lb/>non tiene più fede, cioè
+                     crede <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> Dio per fede come l’uso ordenario, ma per prat<lb break="no"/>tica, <choice>
+                        <orig>ed’</orig>
+                        <reg resp="#editor">ed </reg>
+                     </choice>esperienza, e tutto che non <app>
+                        <lem wit="#txt-c">totalmente</lem>
+                        <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa">tutt</del>
+                           totalmente</rdg>
+                     </app> lo percepisce, non poten<lb break="no"/>dosi egli percepire si com’egli è
+                     in se stesso, per la <app>
+                        <lem wit="#txt-c">sodisfatione</lem>
+                        <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa">d.s</del>
+                           sodisfatione</rdg>
+                     </app> però,<lb/><fw type="catch" place="bottom-right">che</fw><note
+                        place="foot" type="material" n="19">«che»: richiamo aggiunto in calce a
+                        destra.</note><pb n="170v" xml:id="f170v"/>che l’anima tiene nella sua
+                     sostanza stretta con la sostanza medesi<lb break="no"/>ma di Dio, lo gode si
+                     come tutto lo percepesse, poiche anche in questa com<lb break="no"/>municationi
+                     di sostanze pare, cioè quella di Dio con quella dell’anima, v’<lb break="no"/>è
+                     anche una intima communicatione di sapienza, ed intelligenze divi<lb break="no"
+                     />ne, e questa passa nel centro, e fondo dell’anima.</p>
+
+                  <p n="90" xml:id="III-cap6-p90">E da questa delata<lb break="no"/>tione, e di
+                     sostanza <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> sostanza, e di sapienza communicandola all’anima<lb/>la medesima
+                     sostanza di Dio nel fondo suo con un contatto puro, ed in<lb break="no"/>timo,
+                     da qui nasce cioè da questa delatatione, fa, che l’anima alle vol<lb break="no"
+                     />te gli pare impossibile poter risistere, poi che il nostro naturale non è
+                     tanto<lb/>forte, e massimo di poter ricevere sì forte communicationi: e perciò<lb
+                     />pare alle volte sì vuolessero anche spezzar le vene dal petto, ed Io dico,<lb
+                     />che se l’anima non si trovasse tanto purgata quanto è, e sì fortificata con<lb
+                     />la medesima fortezza di Dio, sarebbe cosa impossibile potere soffrire il<lb
+                     />fianco naturale; e non tutto ciò vi patisce, e non come prima, che non sta<lb
+                        break="no"/>va cossì disposto per ricevere questa sì forte communicatione, di
+                     donde<lb/>dirivavano l’estasi, e ratti, e detrimenti di corpo, ma d’un certo
+                     modo,<lb/>quanto sì puol comportare.</p>
+
+                  <p n="91" xml:id="III-cap6-p91">Non è questo come l’amor sensibile, che sen<lb
+                        break="no"/>za discretione alcuna distrugge le forze, e la salute, ed anche
+                     fà, che sia vero <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> tutti con far quei moti strani, e salti da fanciulli, e di quan<lb
+                        break="no"/>to vede, ed intende niente può soffrire, ma d’una minima parola
+                     gli<lb/>può, e tutto ciò perche non era purgato il naturale, ed anche perche
+                     non<lb/>e<retrace hand="#ink_3-dark" resp="#s-teresa">ra</retrace> usata, l’anima <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> cose alte, e presenze vici<supplied reason="hole" resp="#editor"
+                        cert="high">n</supplied>e di Dio, ancora perche<lb/>i sensi percepivano, e di
+                     quanto udiv<supplied reason="hole" resp="#editor" cert="high">ano</supplied>, ed
+                     intendevano facevano sca<lb break="no"/>la per salire al Creatore.</p>
+
+                  <p n="92" xml:id="III-cap6-p92">Questo di <app>
+                        <lem wit="#txt-c">cui</lem>
+                        <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa">co</del> cui</rdg>
+                     </app> stamo trattando non è cossì, anzi
+                     sodisfa, e ricrea, non lieva la vita, ma la dà, non distrugge<lb/>non pena, ma
+                     consuma dolcemente la sostanza dell’anima per trasfor<lb break="no"/>marla in
+                     quella di Dio; finalmente non è <retrace hand="#ink_3-dark" resp="#s-teresa">n</retrace>o<retrace hand="#ink_3-dark" resp="#s-teresa">t</retrace>o, ma con <choice>
+                        <orig>mant<supplied reason="abrasion" resp="#editor" cert="medium">u</supplied>rità</orig>
+                        <reg resp="#editor">maturità</reg>
+                     </choice><lb/>onde l’anima senza pena, e con una sodisfatione quanto gli dà
+                     un<lb/>godimento di vita eterna.</p>
+
+                  <p n="93" xml:id="III-cap6-p93">E per <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> punto come una braggia, che sì con<lb break="no"/>soma senza però far
+                     rumore; <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> distana del legno, che prima di con<lb break="no"/>somarsi grida
+                     quanto si fa intendire, e tutto per non essene perfetta<lb break="no"/>mente
+                     purgato.</p>
+
+                  <p n="94" xml:id="III-cap6-p94">Hor è cossì l’anima quanto anche senza ro<retrace hand="#ink_3-dark" resp="#s-teresa">m</retrace>or del<lb
+                     />naturale, ma si consuma cossì perfettamente, quanto viene <choice>
+                        <orig>ad’</orig>
+                        <reg resp="#editor">ad </reg>
+                     </choice>essere<lb/><fw type="catch" place="bottom-right">tutta</fw><note
+                        place="foot" type="material" n="23">«tutta»: richiamo aggiunto in calce a
+                        destra.</note><pb n="171r" xml:id="f171r"/>tutta una fiamma. E padre l’amore
+                     e l’abbraccio di continuo, ma però <app>
+                        <lem wit="#txt-c">alle volte</lem>
+                        <rdg wit="#txt-b0"><add hand="#ink_1" resp="#s-teresa" place="supralinear">alle volte</add></rdg>
+                     </app> l’amo<lb break="no"/>re
+                     fiammeggia più del solito, che non sò come l’anima, <choice>
+                        <orig>ò</orig>
+                        <reg resp="#editor">o</reg>
+                     </choice> per dir meglio la na<lb break="no"/>tura ven resta incenerita, poiche
+                     e questa una linea sorda, ma entra nelle<lb/>viscere sino <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> far dolcemente spasimar l’anima d’amore. E cossì forte<lb/>alle volte
+                     la communicatione che s’arriva <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> gettare il corpo in terra stiman<lb break="no"/>dosi l’anima troppo
+                     inhabile portare il soave giogo dell’amore, ed an<lb break="no"/>che il corpo,
+                     per tanto s’arriva starsine molte hore per terra, e tutto il natu<lb break="no"
+                     />rale abbattuto d’amore. In questo stato, <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> mio parere, è il fine della<lb/>delatatione della natura, all’hora
+                     quando si consomerà tutta in Dio; v’è la medesima cosa, che sarebbe entrare una
+                     cosa molto grande in una co<lb break="no"/>sa piccola, e non dico ciò, perché Dio
+                     ocupasse luogo, poiche in ogni piccolo luo<lb break="no"/>go entra, ma per dare
+                     ad intendire la piccolezza del nostro naturale, il<lb/>quale all’hora viene
+                     delatato per poter ricevere quella communicatione<lb/>cossì forte.</p>
+
+                  <p n="95" xml:id="III-cap6-p95">E questa communicationi, e dilatatione lascia
+                     l’anima disposta<lb/>per poter ricevere altre communicationi; e di questa nasce,
+                     che l’anima non sì<lb/>move più, come prima, che una musica, <choice>
+                        <orig>ò</orig>
+                        <reg resp="#editor">o</reg>
+                     </choice> una parola amorosa la faceva in<lb break="no"/>paciente al poter
+                     resistere; adesso non più cossì, poiche quanto può vedere<lb/>ed intendire in
+                     questa vita, non può somigliar in qualche parte <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> ciò che ella<lb/>possiede, ch’è Dio, ne <choice>
+                        <orig>hà</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> quanto ha inteso in quella communicationi, e per ciò<lb/>niente più la
+                     move, <choice>
+                        <orig>ò</orig>
+                        <reg resp="#editor">o</reg>
+                     </choice> fa <supplied reason="hole" resp="#editor" cert="high">s</supplied>opire.</p>
+
+                  <p n="96" xml:id="III-cap6-p96">Hor arrivata gia l’anima ad una totale<lb/><term
+                        ref="#nudita-anima">nudità</term> la fa poi vedere Dio, per una visione
+                     d’intellegenza, e con una<lb/>chiarezza più che si vedesse con l’occhi del
+                     corpo, la fa vedere dico, tutta<lb/>spogliata d’ogni macchia, e tutto <choice>
+                        <orig>ad’</orig>
+                        <reg resp="#editor">ad </reg>
+                     </choice> immagine, e similitudine sua: e quì<lb/>sarebbe cosa impossibile poter
+                     narrare parte della gloria, che all’hora go<lb break="no"/>de l’anima, <supplied
+                        reason="hole" resp="#editor" cert="high">s</supplied>olo dico, che anche da
+                     quì prova bocconi di vita eterna;<lb/>ma sa che farsi,e resta attonita <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> sì gran vista. Il come poi se vede sa<lb break="no"/>rebbe spropossto
+                     incominciando <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> dire, cioè la fattezza, e di che modo, poiche<lb/>sì come non può
+                     sortire parlar di Dio, e della sua immagine, e fattezze,<lb/>sarebbe anche cosa
+                     impossibile parlar di quest’anima, mentre tiene<lb/>la medesima sua immagine.</p>
+
+                  <p n="97" xml:id="III-cap6-p97">Questa vista è attoale, ma di quest’hore<lb/>in poi
+                     resta l’anima, anche habitualmente, non la forma, ed immagine<lb/>di Dio, onde il
+                     diletto è continuo, non però come quell’atto, dove se sempre fosse cossì sarebbe
+                     un star di continuo nella gloria, e non in questa vita<lb/>dove le cose non son
+                     mai sempre d’un’essere, e continue; poiche anche<lb/>permette Dio, che in questi
+                     stati si patisca qualche poco d’oscurità, però non come<lb/><fw type="catch"
+                        place="bottom-right">prima</fw><note place="foot" type="material" n="25"
+                        >«prima»: richiamo aggiunto in calce a destra.</note><pb n="171v"
+                        xml:id="f171v"/>prima, ch’era certa oscutità, che la privava di Dio, ma di
+                     certo modo, che<lb/>in mezzo all’oscurità v’è certa luce, che ne totalmente la fa
+                     godere, ne<lb/>totalmete patire; possano ancora insorgire certi dubij senza
+                     dubij, ma di certo modo,<lb/>che non so, ne posso darlo ad intendire, e chiamo Io
+                     questi dubij senza dubij,<lb/>poiche son certi dubij, che portano seco <term
+                        ref="#quiete">pace</term>, e sicurtà, e ne mai nascondino<lb/>totalmente la
+                     verità dell’anima: e questo è, che alle volte l’anima in mezzo ad’una moltitudine
+                     di dubij scoprì certa verità come sotterranea,<lb/>ne sa darla ad intendire.</p>
+
+                  <p n="100" xml:id="III-cap6-p100">E questo tutto <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> distanza di prima, poiche quan<lb break="no"/>do pativa dubij, <choice>
+                        <orig>ed’</orig>
+                        <reg resp="#editor">ed </reg>
+                     </choice>oscurità non vedeva di niuna fissura, poiche era<lb/>totalmente notte,
+                     adesso perche l’<term ref="#unione">unione</term> si chiama giorno, quando poi
+                     oscu<lb break="no"/>ra non è mai totalmete, quanto non gli fa vedere, ch’è giorno
+                     per lei.<lb/>Fa patire questa amarezze Dio anche nell’<term ref="#unione"
+                        >unione</term> (tutto che puoche volte)<lb/>per dare <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> vedere, che siemo sempre esposti al patire <app>
+                        <lem wit="#txt-c"/>
+                        <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa"><unclear/></del></rdg>
+                     </app> mentre siemo in<lb/>questa
+                     vita, ed anche perche la nostra vita è mutabile, e non sempre<lb/>d’un’essere
+                     come nell’altra vita, dove non vi può essre più patire, ne vi<lb/>ponno più
+                     passioni, ne cosa alcuna.</p>
+               </div>
+
+               <div type="section" n="b">
+                  <head>Bacio, che da l’anima <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> Dio in questo stato.</head>
+
+                  <p n="101" xml:id="III-cap6-p101">Hor spogliata totalmente l’anima di quanto prima
+                     tinea, di qualsivoglia<lb/>apporto, e <choice>
+                        <abbr>qualunq(ue)</abbr>
+                        <expan resp="#editor">qualunque</expan>
+                     </choice> macchia, per piccola che sia; morto già l’huomo vecchio,<lb/>cioè la
+                     vita vecchia, e morta totalmente, e la propria natura, e distrutto<lb/>l’habino
+                     vecchio, ch’è la vita vecchia, viene in questo stato <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> possedire la<lb/>nuova vita, e se ne’i stati passati ho detto, che
+                     godiva d’una nuova vi<lb break="no"/>ta non era però perfetta come in questo
+                     stato, dove per la stessa puri<lb break="no"/>tà, ed ispoglio della natura, e
+                     per la mutatione, che fa la natura hu<lb break="no"/>mana nella Divina, dove la
+                     natura humana viene <choice>
+                        <orig>ad’</orig>
+                        <reg resp="#editor">ad </reg>
+                     </choice>essere Divi<lb break="no"/>na per particepatione, per tanto dico, viene
+                     in questo stato <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> godere per<lb break="no"/>fettamente della vita nuova, che non è più
+                     quella di prima, ma<lb/>quella di Dio, hor pensate voi padre, che vita sarà
+                     questa, che godimento,<lb/>che <term ref="#quiete">pace</term>. Ò mio Dio vita
+                     della mia vita, e quante son grande l’opera<lb/>vostre! Ò misericordia eterna, e
+                     quale anima, sarebbe per meritare tal<lb/>vita, tale <term ref="#unione"
+                        >unione</term>, e strettezza con un Dio! Ò Dio sapesse il cieco mondo<lb/>i
+                     tesori nascosti, che voi mio beni riserbati alle nostre dilette spose! Ò<lb
+                     />padre non vi sarebbe più mondo, e quante anime si perdino nel fango di<lb/>esso,
+                     non starebbino allacciate, e schiave ad un tiranno com’è il mondo,<lb/><fw
+                        type="catch" place="bottom-right">poiche</fw><note place="foot"
+                        type="material" n="26">«poiche»: richiamo aggiunto in calce a destra.</note><pb
+                        n="172r" xml:id="f172r"/>poiche non hà e permette, e tiene tanti schiavi senza
+                     dar saldo.</p>
+
+                  <p n="102" xml:id="III-cap6-p102">Hor come dico<lb/>padre, doppo, che l’anima viene
+                     ad acquistar questa purità, sì fa degna di dar<lb/>lo <term ref="#bacio"
+                        >bacio</term>
+                     <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> Dio; hor questo non sò come vorrei spiegarlo. Passa questo nella
+                     sostanza dell’anima dove la bocca dell’anima bacia quella di Dio, e ciò non so
+                     come sia, poiche che per essere Dio, ed anche l’anima puro spirito, pa<lb
+                        break="no"/>re fosse cosa grossolana, e corporea dire, bocca, e rialmente
+                     cossì passa,<lb/>e questo per un contatto di sostanza con sostanza tanto chiaro,
+                     quanto<lb/>lo vede l’anima più che se non fosse cosa materiale, e corporea; hor
+                     que<lb break="no"/>sto si fa prima di consomare il Divino <term
+                        ref="#matrimonio-spirituale">matrimonio</term>, ne vi può l’anima arri<lb
+                        break="no"/>vare se prima non passa per il detto stato, cioè per la <term
+                        ref="#nudita-anima">nudità</term>. In questo ba<lb break="no"/>cio non si può
+                     spiegar la gloria, e diletto, che l’anima gode, ed anche in questo<lb/>v’è una
+                     grandissima communicationi di sapienza di Dio nel più fondo dell’<lb break="no"
+                     />anima.</p>
+
+                  <p n="103" xml:id="III-cap6-p103">E quì posso padre esprimere l’amore nel quale
+                     l’anima s’intende<lb/>dolcemente abbroggiare, e senza poter dare ad intendire la
+                     gloria, che go<lb break="no"/>de nel fondo suo, poiché quanto è più denso il
+                     godere, <choice>
+                        <orig>ò</orig>
+                        <reg resp="#editor">o</reg>
+                     </choice> voglio dire quanto e<lb/>più denso, e più nel fondo dell’anima il tatto
+                     di Dio, <app>
+                        <lem wit="#txt-c">altritanto</lem>
+                        <rdg wit="#txt-b0">altr<subst>
+                              <del hand="#ink_1" resp="#s-teresa">o</del>
+                              <add hand="#ink_1" resp="#s-teresa">i</add>
+                           </subst>tanto</rdg>
+                     </app> s’intende sod<supplied reason="hole" resp="#editor" cert="high">is</supplied><lb
+                        break="no"/>fare l’anima; e perche questo passa nella più sostanza d’essa,
+                     lascio conse<lb break="no"/>dirare, che gloria sarà questa. Ma che dico, lascio
+                     consedirare, quando<lb/>non v’è intelletto, per acuto che sij, che possa
+                     percepire ciò che l’anima gode;<lb/>e se per dottrina, e per specolationi
+                     s’arriva qualche poco, (parlo per l’ho mini dotti) gli dico, che non si può ad
+                     altro arrivare, che alla scorcia, e non<lb/>possono questi tali saper la
+                     sostanza. Come chi vedesse un bel granaro, ma<lb/>solamente ad di fuori, hor che
+                     sarebbe questo? Certo che niente; talmente, che<lb/>questa dottrina per saperla
+                     bene, vi vuole l’esperienza, e lunga prattica.<lb/>Hor pensa <choice>
+                        <abbr>V(ostra) R(everenza)</abbr>
+                        <expan resp="#editor">Vostra Reverenza</expan>
+                     </choice> quanto <choice>
+                        <orig>hò</orig>
+                        <reg resp="#editor">ho</reg>
+                     </choice> Io dobitato di scriver cose tanto alte, non essendo<lb/>Io più, che una
+                     povera giovane ignorante, per tanto prego la Bontà infinita di<lb/>Dio, che mi
+                     soccorra con la sua infinita sapienza, acciò possa far l’obedienza,<lb/>la quale
+                     Io molto stimo.</p>
+
+                  <p n="104" xml:id="III-cap6-p104">Hor quì sarebbe di bene passare al seguente
+                     capi<lb break="no"/>tolo, per trattare con l’agiuto Divino del <term
+                        ref="#matrimonio-spirituale">matrimonio</term>, che consoma Dio con<lb
+                     />l’anima, nel quale vi pone <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> quelle sue spose dilette per sua gloria, et honore.</p>
+
+                  <p n="105" xml:id="III-cap6-p105">E prima di passare in questa sì stretta <term
+                        ref="#unione">unione</term> dove Dio s’unisce con l’anima<lb/>per mai più
+                     separarsi, se per lei non manca, voglio trattare di certo stato, che suol<lb
+                     />passare l’anima.</p>
+
+                  <p n="106" xml:id="III-cap6-p106">Dico <choice>
+                        <abbr>dunq(ue)</abbr>
+                        <expan resp="#editor">dunque</expan>
+                     </choice>, che prima fa Dio, che l’anima si vede molto alta,<lb/>come se fosse
+                     sopra un <choice>
+                        <orig>Monte</orig>
+                        <reg resp="#editor">monte</reg>
+                     </choice> ameno, ed altro, e questo <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> lo stato dove di trova,<lb/><fw type="catch" place="bottom-right">e</fw><note
+                        place="foot" type="material" n="27">«e»: richiamo aggiunto in calce a
+                        destra.</note><pb n="172v" xml:id="f172v"/>e questo monte intendo dire per l’altezza della perfettioni, che all’hora tiene<lb
+                     />l’anima, la quale perfettione viene rassomigliata al <choice>
+                        <orig>Monte</orig>
+                        <reg resp="#editor">monte</reg>
+                     </choice>, poiche trovan<lb break="no"/>dosi l’anima arrivata alla perfetta <term
+                        ref="#unione">unione</term> con Dio, si trova nella cima di<lb/>questo <choice>
+                        <orig>Monte</orig>
+                        <reg resp="#editor">monte</reg>
+                     </choice>. Hor per far vedere Dio nell’anima, che tutto ch’è arrivata<lb/>fa sì
+                     perfetta <term ref="#unione">unione</term> può ancora separarsi da lui, e tutto
+                     per poi darci<lb/>ad intendire con più chiarezza lo stato matrimoniale, che gli
+                     mostra non vuo<lb break="no"/>lersi più separare da lei, poiche si congionsi con
+                     lagame e vincolo di matri<lb break="no"/>monio: e questo <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> comperatione de’i <app>
+                        <lem wit="#txt-c">cognogati</lem>
+                        <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa">congio</del>
+                           cognogati</rdg>
+                     </app> di questa vita, che<lb/>non si possano separare, e nello sposalitio
+                     possono.</p>
+
+                  <p n="107" xml:id="III-cap6-p107">E tutto ciò mostra Dio all’anima<lb/>con
+                     chiarezza grande. Hor quelche ponetendo dire è, che si vede l’anima nel<lb/>detto
+                     monte però, che può cadere, e questo non haveva prima veduto, se non<lb/>amino <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> questo stato, dove si sta di consomare il <term
+                        ref="#matrimonio-spirituale">matrimonio</term>. E questa vista<lb/>per <choice>
+                        <orig>à</orig>
+                        <reg resp="#editor">a</reg>
+                     </choice> punto come chi si trovasse sopra un <choice>
+                        <orig>Monte</orig>
+                        <reg resp="#editor">monte</reg>
+                     </choice>, e fissando lo sguardo allo<lb/>in giù, gli fosse da terza persona
+                     mostrato, che può cadere. Questa vista non<lb/>è per l’anima noiosa, <choice>
+                        <orig>ò</orig>
+                        <reg resp="#editor">o</reg>
+                     </choice> la facci patire, e vi cagionasse confosione, poiche solo<lb/>la vista,
+                     per visioni intellettuale, gli fa veder lo sposo, che può separarsi da<lb/>lui,
+                     ma in quel medesimo atto intende l’anima una fortezza cossì grande<lb/>quanto non
+                     gli da tedio quella vista. Non è altro tutto ciò padre, che Dio ci vuol sempre
+                     far vedere la nostra bassezza, e vedere che se <app>
+                        <lem wit="#txt-c">egli</lem>
+                        <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa">Dio</del> egli</rdg>
+                     </app> ci la<lb break="no"/>sciasse potremo noi cadire in un subito, poiche
+                     siemo molto fragile, e quella for<lb break="no"/>tezza, che intende l’anima,
+                     vede con <app>
+                        <lem wit="#txt-c">chiarezza</lem>
+                        <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa"><unclear>ch</unclear></del>
+                           chiarezza</rdg>
+                     </app>, che non è sua, ma di<lb/>Dio: e per ciò lascia questa vista nell’anima un
+                     proprio conoscemento, quanto<lb/>non basto a dirlo, ne questa vista è per una
+                     volta, ma molte, e per un stato in<lb break="no"/>tiero, vero è, che nell’<term
+                        ref="#unione">unione</term> non demora molto l’anima in un stato, poi<lb
+                        break="no"/>che in questo stato d’<term ref="#unione">unione</term> v’è una
+                     grandissima velocetà, e moltiplice<lb break="no"/>tà di stati, e cossì il sù
+                     detto <retrace hand="#ink_3-dark" resp="#s-teresa">in</retrace> breve può
+                     durare.<lb/><fw type="catch" place="bottom-right">Cap.</fw><note place="foot"
+                        type="material" n="29">«Cap.»: richiamo aggiunto in calce a destra.</note></p>
+               </div>
+            </div>
+         </div>
+      </body>
+   </text>
+</TEI>
