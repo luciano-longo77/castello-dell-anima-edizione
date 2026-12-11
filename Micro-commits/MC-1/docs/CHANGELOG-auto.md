@@ -3,6 +3,9 @@
 Registro **tecnico, generato automaticamente** dall'XML a ogni aggiornamento: elenca in modo esaustivo le variazioni strutturali (capitoli, paragrafi, carte, conteggi di elementi). Non sostituisce `CHANGELOG.md` curato a mano, che aggiunge le motivazioni ecdotiche; serve a garantire che nessun cambiamento sfugga.
 
 ## [2026-12-11] — fatti (auto)
+- Nessuna modifica strutturale rilevata.
+
+## [2026-12-11] — fatti (auto)
 - Snapshot iniziale: capitoli 1, 2, 3, 4, 5.
 - **Aggiunto cap. 1**: §§ 3–12 (10 paragrafi), carte 158v, 159r.
 - **Aggiunto cap. 2**: §§ 13–33 (21 paragrafi), carte 159v, 160r, 160v, 161r, 161v, 162r.

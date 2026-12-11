@@ -3,6 +3,9 @@
 Registro **tecnico, generato automaticamente** dall'XML a ogni aggiornamento: elenca in modo esaustivo le variazioni strutturali (capitoli, paragrafi, carte, conteggi di elementi). Non sostituisce `CHANGELOG.md` curato a mano, che aggiunge le motivazioni ecdotiche; serve a garantire che nessun cambiamento sfugga.
 
 ## [2026-12-11] — fatti (auto)
+- `TEI-Header.xml` modificato (sha 374e69740f7708ea→b97c641111daadd8).
+
+## [2026-12-11] — fatti (auto)
 - Snapshot iniziale: capitoli 6, 7, 8.
 - **Aggiunto cap. 6**: §§ 73–107 (33 paragrafi), carte 168r, 168v, 169r, 169v, 170r, 170v, 171r, 171v, 172r, 172v.
 - **Aggiunto cap. 7**: §§ 108–131 (24 paragrafi), carte 173r, 173v, 174r, 174v, 175r.
