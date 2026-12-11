@@ -88,6 +88,7 @@ except Exception as e:
     sys.exit(1)
 
 errors = []
+notices = []  # avvisi non bloccanti (es. cartulazione di un MC ancora in lavorazione)
 
 # 1) retrace: @hand / @resp (da config) / fuori da <app>
 retraces = list(root.iter(q("retrace")))
@@ -122,9 +123,26 @@ except ValueError as e:
     sys.exit(1)
 
 if expected is not None:
-    if pbs != expected:
-        errors.append(f"[cartulazione] sequenza <pb>/@n inattesa (attesa {expected[0]}…{expected[-1]}, "
-                      f"{len(expected)} facciate): {pbs}")
+    if pbs == expected:
+        pass  # cartulazione completa e conforme all'intervallo atteso
+    elif len(pbs) < len(expected) and pbs == expected[:len(pbs)]:
+        # MC ancora in lavorazione: prefisso contiguo e corretto dell'intervallo atteso.
+        # Non è un errore: la sequenza presente è valida fin dove arriva.
+        mancanti = expected[len(pbs):]
+        notices.append(
+            f"[cartulazione] MC in lavorazione: presenti {len(pbs)}/{len(expected)} facciate "
+            f"({pbs[0]}…{pbs[-1]}); mancano {len(mancanti)} ({mancanti[0]}…{mancanti[-1]}).")
+    else:
+        # Divergenza reale dal prefisso atteso: salto, duplicato, disordine, carta fuori
+        # intervallo o sequenza più lunga dell'attesa. Individuo il primo scostamento.
+        i = next((k for k in range(min(len(pbs), len(expected))) if pbs[k] != expected[k]),
+                 min(len(pbs), len(expected)))
+        atteso_i = expected[i] if i < len(expected) else "(oltre la fine attesa)"
+        trovato_i = pbs[i] if i < len(pbs) else "(sequenza troncata)"
+        errors.append(
+            f"[cartulazione] sequenza <pb>/@n non conforme all'intervallo atteso "
+            f"{expected[0]}…{expected[-1]} ({len(expected)} facciate): alla posizione {i+1} "
+            f"atteso {atteso_i!r}, trovato {trovato_i!r}. Sequenza presente: {pbs}")
 else:
     # nessun intervallo atteso: verifico solo la coerenza interna (monotòna, senza dup/salti)
     seen = set()
@@ -146,6 +164,9 @@ if errors:
     for e in errors:
         print("  -", e)
     sys.exit(1)
+
+for n in notices:
+    print(f"::warning::{n}")
 
 card = f"{pbs[0]}–{pbs[-1]} ({len(pbs)} facciate)" if pbs else "(nessun pb)"
 src = "config" if os.path.exists(cfg_path) else "default"
