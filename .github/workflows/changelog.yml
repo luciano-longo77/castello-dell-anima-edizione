@@ -8,6 +8,7 @@ name: Changelog (fatti automatici)
 # NON tocca il CHANGELOG.md curato a mano: quello resta all'editore per le note ecdotiche.
 
 on:
+  workflow_dispatch: {}          # esecuzione manuale dalla scheda Actions (per provarla)
   push:
     branches: [ main ]
     paths:
