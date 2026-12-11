@@ -154,19 +154,18 @@
                             per quietismo che, dalla condanna di Molinos in poi, investivano non
                             solo la dottrina mistica ma anche la direzione delle anime; è in questo
                             scenario che le pagine del <title level="m" ref="#castello-anima"
-                                >Castello dell’anima</title>, rivolte alle <term
-                                >incipienti</term>, <term>proficienti</term> e
-                                <term>perfette</term>, furono percepite come
-                            sospette, soprattutto laddove Teresa affronta i temi dell’otio delle
-                            potenze, dell’unione mistica e della <term
-                                >sicurtà</term>, punti nevralgici della controversia quietista.
-                            Accanto a queste coordinate dottrinali, il manoscritto restituisce la
-                            trama sociale entro cui l’autrice agiva: un piccolo circolo
-                            laico-religioso in cui circolavano libri devoti in italiano, e nel quale
-                            la terziaria palermitana esercitò un ruolo di guida spirituale che si
-                            colloca pienamente nelle dinamiche carismatiche e para-monastiche
-                            proprie della <term>nueva mística</term> del
-                            tempo. </p></note>
+                                >Castello dell’anima</title>, rivolte alle <term>incipienti</term>,
+                                <term>proficienti</term> e <term>perfette</term>, furono percepite
+                            come sospette, soprattutto laddove Teresa affronta i temi dell’otio
+                            delle potenze, dell’unione mistica e della <term>sicurtà</term>, punti
+                            nevralgici della controversia quietista. Accanto a queste coordinate
+                            dottrinali, il manoscritto restituisce la trama sociale entro cui
+                            l’autrice agiva: un piccolo circolo laico-religioso in cui circolavano
+                            libri devoti in italiano, e nel quale la terziaria palermitana esercitò
+                            un ruolo di guida spirituale che si colloca pienamente nelle dinamiche
+                            carismatiche e para-monastiche proprie della <term>nueva mística</term>
+                            del tempo. </p>
+                    </note>
                 </noteGrp>
             </notesStmt>
 
@@ -327,8 +326,8 @@
                                 <support>
                                     <p>
                                         <material>carta</material>, manoscritto autografo su
-                                        supporto cartaceo del tardo <date notBefore="1692" notAfter="1703">sec. XVII ex. </date>. 
-                                        La scrittura
+                                        supporto cartaceo del tardo <date notBefore="1692"
+                                            notAfter="1703">sec. XVII ex. </date>. La scrittura
                                         principale è a inchiostro bruno; nel terzo libro sono
                                         presenti interventi correttivi e glosse a matita,
                                         attribuibili alla stessa mano. </p>
@@ -362,57 +361,64 @@
                             <handNote xml:id="ink_1" scribeRef="#s-teresa" script="cursive"
                                 medium="brown-ink" scope="major" corresp="#txt-b0 #txt-b1">
                                 <p> La mano principale del manoscritto è quella autografa di
-                                    <persName>Teresa di San Geronimo</persName>, eseguita con inchiostro bruno
-                                    ormai parzialmente ossidato. La grafia, regolare ma semicolta, costituisce
-                                    la stesura originaria del testo (<ref target="#txt-b0">Tb0</ref>), cui si
-                                    affiancano interventi immediati e minimi ripensamenti (<ref target="#txt-b1"
-                                        >Tb1</ref>). L’andamento della scrittura è generalmente controllato nei primi
-                                    due libri, con rigatura ben rispettata e poche variazioni di
-                                    <term>ductus</term>. </p>
+                                        <persName>Teresa di San Geronimo</persName>, eseguita con
+                                    inchiostro bruno ormai parzialmente ossidato. La grafia,
+                                    regolare ma semicolta, costituisce la stesura originaria del
+                                    testo (<ref target="#txt-b0">Tb0</ref>), cui si affiancano
+                                    interventi immediati e minimi ripensamenti (<ref
+                                        target="#txt-b1">Tb1</ref>). L’andamento della scrittura è
+                                    generalmente controllato nei primi due libri, con rigatura ben
+                                    rispettata e poche variazioni di <term>ductus</term>. </p>
                             </handNote>
-                            
+
                             <!-- mano originale #2 — Teresa, seconda campagna a inchiostro (Libro III) -->
                             <handNote xml:id="ink_2" scribeRef="#s-teresa" script="cursive"
                                 medium="brown-ink" scope="minor" corresp="#txt-1 #txt-2">
-                                <p> Nel terzo libro è attestata una seconda fase di intervento, ancora autografa,
-                                    realizzata a inchiostro. Tali aggiunte (<ref target="#txt-1">T1</ref>,
-                                    <ref target="#txt-2">T2</ref>) consistono in glosse marginali, precisazioni
-                                    dottrinali, chiarimenti su nodi mistici esposti al rischio di equivoco (unione,
-                                    trasformazione, otio delle potenze, sicurtà), oltre a riscritture e ampliamenti
-                                    di senso. La grafia risulta in questi casi più rapida, nervosa e meno posata
-                                    rispetto alla stesura originaria, con un tratto visibilmente più marcato o
+                                <p> Nel terzo libro è attestata una seconda fase di intervento,
+                                    ancora autografa, realizzata a inchiostro. Tali aggiunte (<ref
+                                        target="#txt-1">T1</ref>, <ref target="#txt-2">T2</ref>)
+                                    consistono in glosse marginali, precisazioni dottrinali,
+                                    chiarimenti su nodi mistici esposti al rischio di equivoco
+                                    (unione, trasformazione, otio delle potenze, sicurtà), oltre a
+                                    riscritture e ampliamenti di senso. La grafia risulta in questi
+                                    casi più rapida, nervosa e meno posata rispetto alla stesura
+                                    originaria, con un tratto visibilmente più marcato o
                                     discontinuo. </p>
                             </handNote>
-                            
+
                             <!-- mano originale #3 — Teresa, campagna tardiva a inchiostro scuro -->
                             <handNote xml:id="ink_3-dark" scribeRef="#s-teresa" script="cursive"
                                 medium="dark-ink" scope="minor" corresp="#txt-3">
-                                <p> Una ulteriore tipologia di intervento autografo tardivo (<ref target="#txt-3"
-                                        >T3</ref>) è riconoscibile in un inchiostro più scuro, spesso collocato nei
-                                    margini o nelle righe bianche. Si tratta di aggiunte di natura prudenziale,
-                                    volte ad attenuare, precisare o dichiarare l’ortodossia dei passaggi
-                                    dottrinalmente più delicati. La grafia appare più compressa e talvolta
+                                <p> Una ulteriore tipologia di intervento autografo tardivo (<ref
+                                        target="#txt-3">T3</ref>) è riconoscibile in un inchiostro
+                                    più scuro, spesso collocato nei margini o nelle righe bianche.
+                                    Si tratta di aggiunte di natura prudenziale, volte ad attenuare,
+                                    precisare o dichiarare l’ortodossia dei passaggi dottrinalmente
+                                    più delicati. La grafia appare più compressa e talvolta
                                     affrettata, con cancellature e sovrascritture. </p>
                             </handNote>
-                            
+
                             <!-- mano originale #4 — Teresa, interventi a matita (stessa fase di T3, medium diverso) -->
                             <handNote xml:id="pencil_1" scribeRef="#s-teresa" script="cursive"
                                 medium="pencil" scope="minor" corresp="#txt-3">
-                                <p> Nella medesima fase correttivo-glossativa tardiva (<ref target="#txt-3">T3</ref>)
-                                    ricorre, accanto all’inchiostro scuro, un uso più frequente della matita,
-                                    attribuibile alla stessa mano autografa. Si tratta di interventi correttivi o
-                                    meditativi — richiami, segni di attenzione, brevi precisazioni — distinti dalle
-                                    aggiunte a inchiostro per lo strumento scrittorio, non per la fase redazionale. </p>
+                                <p> Nella medesima fase correttivo-glossativa tardiva (<ref
+                                        target="#txt-3">T3</ref>) ricorre, accanto all’inchiostro
+                                    scuro, un uso più frequente della matita, attribuibile alla
+                                    stessa mano autografa. Si tratta di interventi correttivi o
+                                    meditativi — richiami, segni di attenzione, brevi precisazioni —
+                                    distinti dalle aggiunte a inchiostro per lo strumento
+                                    scrittorio, non per la fase redazionale. </p>
                             </handNote>
-                            
+
                             <!-- mano esterna (?) #5 -->
                             <handNote xml:id="ink_4-external" scribeRef="#esterno" script="cursive"
                                 medium="ink" scope="minor" corresp="#txt-4">
-                                <p> In alcune carte, soprattutto nel terzo libro, compaiono note marginali o
-                                    foglietti intercalati attribuibili a mano non riconducibile con certezza a
-                                    Teresa (<ref target="#txt-4">interventi esterni</ref>). Tali annotazioni,
-                                    seppure marginali, partecipano al processo di chiarificazione dottrinale e
-                                    presentano un <term>ductus</term> più regolare e disteso, con
+                                <p> In alcune carte, soprattutto nel terzo libro, compaiono note
+                                    marginali o foglietti intercalati attribuibili a mano non
+                                    riconducibile con certezza a Teresa (<ref target="#txt-4"
+                                        >interventi esterni</ref>). Tali annotazioni, seppure
+                                    marginali, partecipano al processo di chiarificazione dottrinale
+                                    e presentano un <term>ductus</term> più regolare e disteso, con
                                     differenze sensibili rispetto alla scrittura autografa. </p>
                             </handNote>
                         </handDesc>
@@ -430,11 +436,11 @@
                                     sopra indicato (1692–1703) copre invece la traiettoria
                                     compositiva complessiva dell'opera (Libri I–III), comprensiva
                                     del periodo delle glosse prudenziali successive, fino alla
-                                    condanna dell'autrice. </note>
-                                Il <title level="m" xml:lang="it">Castello dell’anima</title> venne
-                                composto da <persName ref="#Anna-La-Longa" role="author" cert="high"
-                                    >Suor Teresa di San Geronimo</persName> (nata <persName>Anna La
-                                    Longa</persName>, 1670–post 1703), terziaria carmelitana
+                                    condanna dell'autrice. </note> Il <title level="m" xml:lang="it"
+                                    >Castello dell’anima</title> venne composto da <persName
+                                    ref="#Anna-La-Longa" role="author" cert="high">Suor Teresa di
+                                    San Geronimo</persName> (nata <persName>Anna La
+                                Longa</persName>, 1670–post 1703), terziaria carmelitana
                                 palermitana. L’autrice iniziò la stesura <quote xml:lang="it">per
                                     santa obedienza</quote> nel giorno indicato esplicitamente in
                                 apertura del manoscritto <ref target="#ms-Palermo-2QqE29">(<bibl
@@ -471,18 +477,17 @@
                                         xml:lang="es">Las moradas</title> di Teresa d’Ávila, l’anima
                                     stessa, bensì <quote>l’oratione, che l’anima fabrica dalle
                                         fondamenta sino al tetto</quote>, reinterpretata in chiave
-                                    manualistica. </note> L’opera è redatta in un 
-                                    italiano regionale siciliano,
-                                caratterizzato da forte interferenza dialettale, da sintassi
-                                semicolta e da lessico influenzato sia dalla tradizione devozionale
-                                sia dall’uso liturgico latino (<quote xml:lang="lat">teologia
-                                    mistica</quote>; citazioni bibliche in latino). La tradizione
-                                diretta è limitata al solo testimone autografo conservato a Palermo,
-                                mentre gli atti inquisitoriali in italiano andarono distrutti
-                                nell’incendio dello Steri. I verbali superstiti in spagnolo,
-                                conservati presso l' <orgName>Archivio di Stato di <placeName
-                                        ref="https://www.geonames.org/3117735"
-                                    >Madrid</placeName></orgName>, costituiscono la principale
+                                    manualistica. </note> L’opera è redatta in un italiano regionale
+                                siciliano, caratterizzato da forte interferenza dialettale, da
+                                sintassi semicolta e da lessico influenzato sia dalla tradizione
+                                devozionale sia dall’uso liturgico latino (<quote xml:lang="lat"
+                                    >teologia mistica</quote>; citazioni bibliche in latino). La
+                                tradizione diretta è limitata al solo testimone autografo conservato
+                                a Palermo, mentre gli atti inquisitoriali in italiano andarono
+                                distrutti nell’incendio dello Steri. I verbali superstiti in
+                                spagnolo, conservati presso l' <orgName>Archivio di Stato di
+                                        <placeName ref="https://www.geonames.org/3117735"
+                                        >Madrid</placeName></orgName>, costituiscono la principale
                                 testimonianza sul contesto di produzione dell’opera e sulla sua
                                 ricezione censoria. </p>
                         </origin>
@@ -490,11 +495,11 @@
                     <additional>
                         <surrogates>
                             <p> L’autografo del <title level="m">Castello dell’anima</title>,
-                                conservato nel ms. <idno corresp="#ms-Palermo-2QqE29">2 Qq E 29</idno>
-                                presso la <orgName ref="http://viaf.org/viaf/133691077">Biblioteca
-                                    Comunale di Palermo</orgName>, è consultabile in riproduzione
-                                digitale (formato JPEG) presso l’ente conservatore, laddove
-                                disponibile. </p>
+                                conservato nel ms. <idno corresp="#ms-Palermo-2QqE29">2 Qq E
+                                    29</idno> presso la <orgName
+                                    ref="http://viaf.org/viaf/133691077">Biblioteca Comunale di
+                                    Palermo</orgName>, è consultabile in riproduzione digitale
+                                (formato JPEG) presso l’ente conservatore, laddove disponibile. </p>
                         </surrogates>
                     </additional>
                 </msDesc>
@@ -543,47 +548,124 @@
                 </listBibl>
                 <listBibl type="studi">
                     <head>Bibliografia critica di riferimento</head>
-                    <bibl><author>R. Casapullo</author>, <title level="a">Il Castello dell'anima di suor Teresa di San Geronimo</title>, in <title level="j">Studi di lessicografia italiana</title>, <biblScope unit="volume">XXII</biblScope> (<date>2004</date>), <biblScope unit="page">79–115</biblScope>.</bibl>
-                    <bibl><author>R. Casapullo</author> (a cura di), <title level="m">Il Castello dell'anima</title>, <pubPlace>Alessandria</pubPlace>, <publisher>Edizioni dell'Orso</publisher>, <date>2015</date> (in collaborazione con L. Longo, Libro III; S. Mondino, Libro II; R. Sciovè, Libro I).</bibl>
-                    <bibl><author>Romano Canosa</author>, <title level="m">Sessualità e Inquisizione in Italia tra Seicento e Settecento</title>, <pubPlace>Roma</pubPlace>, <publisher>Sapere 2000</publisher>, <date>1998</date>.</bibl>
-                    <bibl><author>R. Canosa</author>, <author>I. Colonnello</author>, <title level="m">L'ultima eresia</title>, <pubPlace>Palermo</pubPlace>, <publisher>Sellerio</publisher>, <date>1996</date>.</bibl>
-                    <bibl><author>M. Modica</author>, <title level="m">«L'infetta dottrina». Misticismo e Quietismo nella seconda metà del Seicento</title>, <pubPlace>Catania</pubPlace>, <publisher>Università di Catania, Dipartimento di Scienze Umane</publisher>, <date>2001</date>.</bibl>
-                    <bibl><author>E. Marchetti</author>, <title level="m">Le prime traduzioni italiane delle opere di Teresa di Gesù nel quadro dell'impegno papale post-tridentino</title>, <pubPlace>Bologna</pubPlace>, <publisher>Lo Scarabeo</publisher>, <date>2001</date>.</bibl>
+                    <bibl><author>R. Casapullo</author>, <title level="a">Il Castello dell'anima di
+                            suor Teresa di San Geronimo</title>, in <title level="j">Studi di
+                            lessicografia italiana</title>, <biblScope unit="volume"
+                            >XXII</biblScope> (<date>2004</date>), <biblScope unit="page"
+                            >79–115</biblScope>.</bibl>
+                    <bibl><author>R. Casapullo</author> (a cura di), <title level="m">Il Castello
+                            dell'anima</title>, <pubPlace>Alessandria</pubPlace>,
+                            <publisher>Edizioni dell'Orso</publisher>, <date>2015</date> (in
+                        collaborazione con L. Longo, Libro III; S. Mondino, Libro II; R. Sciovè,
+                        Libro I).</bibl>
+                    <bibl><author>Romano Canosa</author>, <title level="m">Sessualità e Inquisizione
+                            in Italia tra Seicento e Settecento</title>, <pubPlace>Roma</pubPlace>,
+                            <publisher>Sapere 2000</publisher>, <date>1998</date>.</bibl>
+                    <bibl><author>R. Canosa</author>, <author>I. Colonnello</author>, <title
+                            level="m">L'ultima eresia</title>, <pubPlace>Palermo</pubPlace>,
+                            <publisher>Sellerio</publisher>, <date>1996</date>.</bibl>
+                    <bibl><author>M. Modica</author>, <title level="m">«L'infetta dottrina».
+                            Misticismo e Quietismo nella seconda metà del Seicento</title>,
+                            <pubPlace>Catania</pubPlace>, <publisher>Università di Catania,
+                            Dipartimento di Scienze Umane</publisher>, <date>2001</date>.</bibl>
+                    <bibl><author>E. Marchetti</author>, <title level="m">Le prime traduzioni
+                            italiane delle opere di Teresa di Gesù nel quadro dell'impegno papale
+                            post-tridentino</title>, <pubPlace>Bologna</pubPlace>, <publisher>Lo
+                            Scarabeo</publisher>, <date>2001</date>.</bibl>
                 </listBibl>
 
                 <listWit>
                     <head>La tradizione diretta è l'autografo unico: Tb0–T4 non sono testimoni di
                         una tradizione plurima, ma <term>stati genetici</term> (campagne scrittorie)
                         del medesimo documento; Tc è invece il testo critico <term>costituito
-                        dall'editore</term>, non un ulteriore stato materiale del manoscritto.</head>
+                            dall'editore</term>, non un ulteriore stato materiale del
+                        manoscritto.</head>
                     <listWit n="authorial-genetic">
                         <head>Stati genetici dell'autografo (fenomeni materiali)</head>
                         <witness xml:id="txt-b0" resp="#s-teresa">Tb0, testo base</witness>
-                        <witness xml:id="txt-b1" resp="#s-teresa">Tb1, interventi immediati</witness>
-                        <witness xml:id="txt-1" resp="#s-teresa">T1, riscrittura su testo base</witness>
-                        <witness xml:id="txt-2" resp="#s-teresa">T2, interventi correttivi-glossativi</witness>
-                        <witness xml:id="txt-3" resp="#s-teresa">T3, interventi correttivi-glossativi successivi con medium diverso</witness>
-                        <witness xml:id="txt-4" resp="#esterno">T4, interventi glossativi esterni</witness>
+                        <witness xml:id="txt-b1" resp="#s-teresa">Tb1, interventi
+                            immediati</witness>
+                        <witness xml:id="txt-1" resp="#s-teresa">T1, riscrittura su testo
+                            base</witness>
+                        <witness xml:id="txt-2" resp="#s-teresa">T2, interventi
+                            correttivi-glossativi</witness>
+                        <witness xml:id="txt-3" resp="#s-teresa">T3, interventi
+                            correttivi-glossativi successivi con medium diverso</witness>
+                        <witness xml:id="txt-4" resp="#esterno">T4, interventi glossativi
+                            esterni</witness>
                     </listWit>
                     <listWit n="editorial">
                         <head>Livello editoriale (costituzione del testo)</head>
-                        <witness xml:id="txt-c" resp="#editor">Tc, testo critico costituito dall'editore (lemma dell'edizione); non è uno stato materiale del manoscritto ma la lezione scelta come testo da leggere.</witness>
+                        <witness xml:id="txt-c" resp="#editor">Tc, testo critico costituito
+                            dall'editore (lemma dell'edizione); non è uno stato materiale del
+                            manoscritto ma la lezione scelta come testo da leggere.</witness>
                     </listWit>
                 </listWit>
             </sourceDesc>
         </fileDesc>
         <encodingDesc>
             <ab type="abstract">
-                <seg n="1"> Questo teiHeader descrive il secondo micro-commit (MC-2, Libro III, capp. VI–X, cc. 168r–183v) dell'edizione critica digitale del <title ref="#castello-anima">Castello dell'anima</title> di Teresa di San Geronimo (Anna La Longa), condotta sull'autografo unico — Palermo, Biblioteca Comunale, ms. 2 Qq E 29 — trattato come sola tradizione diretta. L'edizione adotta un modello leggero a tre layer su due livelli di trascrizione: (1) filologico-grafico, con struttura div/head/argument/p/pb/fw e trascrizione a due livelli, diplomatica ⇄ interpretativa, resa con &lt;choice&gt; (orig/reg, abbr/expan, sic/corr), più l'apparato genetico d'autrice; (2) mistico-dottrinale, con &lt;term&gt;/@ref agganciato al vocabolario controllato degli stati (taxonomy #stati-mistici); (3) intertestuale, con &lt;cit&gt;/&lt;quote&gt;/&lt;bibl&gt; e &lt;ref&gt;. </seg>
-                <seg n="2"> Le varianti d'autrice sono rappresentate in apparato in situ (segmentazione parallela) con &lt;app&gt;/&lt;lem&gt;/&lt;rdg&gt; ordinati da @varSeq e non gerarchizzati, e con &lt;del&gt;/&lt;add&gt;/&lt;subst&gt; per la fenomenologia materiale (mano, luogo, tipo); i livelli-testimone sono Tb0–T4 più il testo critico costituito Tc (lemma, @resp="#editor"). L'unità testuale di riferimento è il paragrafo &lt;p&gt;, non &lt;seg&gt;. L'annotazione interpretativa multiassiale (seg/@ana, indice d'impatto, feature structures, standOff) non fa parte di questa edizione. </seg>
+                <seg n="1"> Questo teiHeader descrive il secondo micro-commit (MC-2, Libro III,
+                    capp. VI–X, cc. 168r–183v) dell'edizione critica digitale del <title
+                        ref="#castello-anima">Castello dell'anima</title> di Teresa di San Geronimo
+                    (Anna La Longa), condotta sull'autografo unico — Palermo, Biblioteca Comunale,
+                    ms. 2 Qq E 29 — trattato come sola tradizione diretta. L'edizione adotta un
+                    modello leggero a tre layer su due livelli di trascrizione: (1)
+                    filologico-grafico, con struttura div/head/argument/p/pb/fw e trascrizione a due
+                    livelli, diplomatica ⇄ interpretativa, resa con &lt;choice&gt; (orig/reg,
+                    abbr/expan, sic/corr), più l'apparato genetico d'autrice; (2)
+                    mistico-dottrinale, con &lt;term&gt;/@ref agganciato al vocabolario controllato
+                    degli stati (taxonomy #stati-mistici); (3) intertestuale, con
+                    &lt;cit&gt;/&lt;quote&gt;/&lt;bibl&gt; e &lt;ref&gt;. </seg>
+                <seg n="2"> Le varianti d'autrice sono rappresentate in apparato in situ
+                    (segmentazione parallela) con &lt;app&gt;/&lt;lem&gt;/&lt;rdg&gt; ordinati da
+                    @varSeq e non gerarchizzati, e con &lt;del&gt;/&lt;add&gt;/&lt;subst&gt; per la
+                    fenomenologia materiale (mano, luogo, tipo); i livelli-testimone sono Tb0–T4 più
+                    il testo critico costituito Tc (lemma, @resp="#editor"). L'unità testuale di
+                    riferimento è il paragrafo &lt;p&gt;, non &lt;seg&gt;. L'annotazione
+                    interpretativa multiassiale (seg/@ana, indice d'impatto, feature structures,
+                    standOff) non fa parte di questa edizione. </seg>
             </ab>
 
             <projectDesc>
-                <p n="1"> Edizione critica digitale TEI P5 del Libro III del <title ref="#castello-anima">Castello dell'anima</title>, incentrata sulla dimensione genetica (stratificazione scrittoria, correzioni, glosse prudenziali) e sul controllo dottrinale anti-quietista esercitato dall'autrice su un testo esposto al sospetto di quietismo. Il Libro III è rilasciato in otto micro-commit (MC-1…MC-8) secondo i principi FAIR: ogni MC è un'unità dottrinale e materiale coerente, validabile e citabile per sé. </p>
-                <p n="2"> Il modello è leggero, a tre layer su due livelli di trascrizione. Layer 1 (filologico-grafico): struttura &lt;div&gt; (book/preface/chapter)/&lt;head&gt;/&lt;argument&gt;/&lt;p&gt;/&lt;pb&gt;/&lt;fw&gt;; trascrizione diplomatico-conservativa a due livelli con &lt;choice&gt; (orig/reg, abbr/expan, sic/corr, con @resp/@cert sul livello editoriale); apparato genetico &lt;app&gt;/&lt;lem&gt; (wit="#txt-c")/&lt;rdg&gt; (@wit,@varSeq) con &lt;del&gt;/&lt;add&gt;/&lt;subst&gt; (@place,@hand,@resp,@type), &lt;gap&gt;/&lt;supplied&gt;/&lt;unclear&gt;. Layer 2 (mistico-dottrinale): &lt;term&gt;/@ref al vocabolario controllato degli stati (taxonomy #stati-mistici). Layer 3 (intertestuale): &lt;cit&gt;/&lt;quote&gt; (@xml:lang)/&lt;bibl&gt; e &lt;ref&gt;, con le fonti dichiarate in &lt;listBibl type="fontes"&gt;. </p>
-                <p n="3"> Rappresentazione genetica: sette livelli-testimone (Tb0 stesura base; Tb1 ripensamenti immediati; T1–T2 riscritture e glosse correttive-attenuative; T3 glosse prudenziali tardive a inchiostro scuro; T4 interventi esterni; Tc testo critico costituito, lemma dell'edizione). Cinque mani scriventi (ink_1, ink_2 a inchiostro bruno; ink_3-dark a inchiostro scuro; pencil_1 a matita; ink_4-external esterna). L'unità testuale è il paragrafo &lt;p&gt;, numerato editorialmente quando necessario. </p>
-                <p n="4"> Confine del modello: nulla dell'annotazione interpretativa multiassiale (seg/@ana a otto assi, indice d'impatto, feature structures, standOff, figure/interp, rs, span/link) entra in questa edizione; tale sperimentazione interpretativa e computazionale, inclusa la componente IA, resta fuori dall'edizione critica. </p>
-                <p n="5"> Gate di accettazione per capitolo e micro-commit: XML ben formato e valido contro lo schema ODD di progetto (castello-anima-odd.rng), 0 errori; 0 puntatori pendenti (@wit/@hand/@resp/@ref/@target risolti a id dichiarati; term/@ref a categoria di #stati-mistici); testo trascritto immutato rispetto alla fonte, con ogni regolarizzazione reversibile via &lt;choice&gt;; varianti d'autrice ordinate da @varSeq e non gerarchizzate; cartulazione e conteggio dei paragrafi coerenti con la documentazione di struttura; commit atomico. </p>
+                <p n="1"> Edizione critica digitale TEI P5 del Libro III del <title
+                        ref="#castello-anima">Castello dell'anima</title>, incentrata sulla
+                    dimensione genetica (stratificazione scrittoria, correzioni, glosse prudenziali)
+                    e sul controllo dottrinale anti-quietista esercitato dall'autrice su un testo
+                    esposto al sospetto di quietismo. Il Libro III è rilasciato in otto micro-commit
+                    (MC-1…MC-8) secondo i principi FAIR: ogni MC è un'unità dottrinale e materiale
+                    coerente, validabile e citabile per sé. </p>
+                <p n="2"> Il modello è leggero, a tre layer su due livelli di trascrizione. Layer 1
+                    (filologico-grafico): struttura &lt;div&gt;
+                    (book/preface/chapter)/&lt;head&gt;/&lt;argument&gt;/&lt;p&gt;/&lt;pb&gt;/&lt;fw&gt;;
+                    trascrizione diplomatico-conservativa a due livelli con &lt;choice&gt;
+                    (orig/reg, abbr/expan, sic/corr, con @resp/@cert sul livello editoriale);
+                    apparato genetico &lt;app&gt;/&lt;lem&gt; (wit="#txt-c")/&lt;rdg&gt;
+                    (@wit,@varSeq) con &lt;del&gt;/&lt;add&gt;/&lt;subst&gt;
+                    (@place,@hand,@resp,@type), &lt;gap&gt;/&lt;supplied&gt;/&lt;unclear&gt;. Layer
+                    2 (mistico-dottrinale): &lt;term&gt;/@ref al vocabolario controllato degli stati
+                    (taxonomy #stati-mistici). Layer 3 (intertestuale): &lt;cit&gt;/&lt;quote&gt;
+                    (@xml:lang)/&lt;bibl&gt; e &lt;ref&gt;, con le fonti dichiarate in &lt;listBibl
+                    type="fontes"&gt;. </p>
+                <p n="3"> Rappresentazione genetica: sette livelli-testimone (Tb0 stesura base; Tb1
+                    ripensamenti immediati; T1–T2 riscritture e glosse correttive-attenuative; T3
+                    glosse prudenziali tardive a inchiostro scuro; T4 interventi esterni; Tc testo
+                    critico costituito, lemma dell'edizione). Cinque mani scriventi (ink_1, ink_2 a
+                    inchiostro bruno; ink_3-dark a inchiostro scuro; pencil_1 a matita;
+                    ink_4-external esterna). L'unità testuale è il paragrafo &lt;p&gt;, numerato
+                    editorialmente quando necessario. </p>
+                <p n="4"> Confine del modello: nulla dell'annotazione interpretativa multiassiale
+                    (seg/@ana a otto assi, indice d'impatto, feature structures, standOff,
+                    figure/interp, rs, span/link) entra in questa edizione; tale sperimentazione
+                    interpretativa e computazionale, inclusa la componente IA, resta fuori
+                    dall'edizione critica. </p>
+                <p n="5"> Gate di accettazione per capitolo e micro-commit: XML ben formato e valido
+                    contro lo schema ODD di progetto (castello-anima-odd.rng), 0 errori; 0 puntatori
+                    pendenti (@wit/@hand/@resp/@ref/@target risolti a id dichiarati; term/@ref a
+                    categoria di #stati-mistici); testo trascritto immutato rispetto alla fonte, con
+                    ogni regolarizzazione reversibile via &lt;choice&gt;; varianti d'autrice
+                    ordinate da @varSeq e non gerarchizzate; cartulazione e conteggio dei paragrafi
+                    coerenti con la documentazione di struttura; commit atomico. </p>
             </projectDesc>
 
             <refsDecl>
@@ -602,11 +684,10 @@
 
                 <p> Questo documento utilizza il sistema di codifica definito dalle linee guida
                     della TEI P5. La trascrizione è diplomatico-conservativa, a due livelli
-                    (diplomatico ⇄ interpretativo): conserva grafie, fenomeni
-                    materiali, aggiunte, cancellature e abbreviazioni presenti nel manoscritto, con
-                    normalizzazione minima dichiarata tramite &lt;orig&gt;/&lt;reg&gt;,
-                    &lt;abbr&gt;/&lt;expan&gt;, &lt;sic&gt;/&lt;corr&gt;, &lt;unclear&gt;,
-                    &lt;gap&gt; e &lt;supplied&gt;. </p>
+                    (diplomatico ⇄ interpretativo): conserva grafie, fenomeni materiali, aggiunte,
+                    cancellature e abbreviazioni presenti nel manoscritto, con normalizzazione
+                    minima dichiarata tramite &lt;orig&gt;/&lt;reg&gt;, &lt;abbr&gt;/&lt;expan&gt;,
+                    &lt;sic&gt;/&lt;corr&gt;, &lt;unclear&gt;, &lt;gap&gt; e &lt;supplied&gt;. </p>
 
                 <p> L’apparato critico è rappresentato in situ secondo la metodologia della
                     “parallel segmentation”, mediante &lt;app&gt;, &lt;lem&gt; e &lt;rdg&gt;, ed è
@@ -638,14 +719,15 @@
                 <normalization>
                     <p> Si è mantenuta la maiuscola originale di inizio capoverso e l’interpunzione
                         è riprodotta fedelmente. Sono marcate esplicitamente tramite
-                        &lt;orig&gt;/&lt;reg&gt; (e, per le abbreviazioni, &lt;abbr&gt;/&lt;expan&gt;)
-                        le normalizzazioni di rilievo sostanziale: oscillazioni di grafia,
-                        scioglimento delle abbreviazioni, separazione e univerbazione delle parole e
-                        le lezioni accolte dalla trascrizione interpretativa. </p>
+                        &lt;orig&gt;/&lt;reg&gt; (e, per le abbreviazioni,
+                        &lt;abbr&gt;/&lt;expan&gt;) le normalizzazioni di rilievo sostanziale:
+                        oscillazioni di grafia, scioglimento delle abbreviazioni, separazione e
+                        univerbazione delle parole e le lezioni accolte dalla trascrizione
+                        interpretativa. </p>
                     <p> L’accentazione e i minimi tratti ortografici (resa dell’accento grave e
-                        acuto, alternanza j/i, scempie e doppie di modesto rilievo) seguono invece la
-                        grafia diplomatica dell’autografo e si intendono normalizzati
-                        <emph>tacitamente</emph> sul livello interpretativo, senza marcatura
+                        acuto, alternanza j/i, scempie e doppie di modesto rilievo) seguono invece
+                        la grafia diplomatica dell’autografo e si intendono normalizzati
+                            <emph>tacitamente</emph> sul livello interpretativo, senza marcatura
                         puntuale, per non appesantire la codifica: la forma accentata di servizio è
                         quella della trascrizione interpretativa di base. Nessun intervento modifica
                         la struttura sintattica o stilistica dell’autografo. </p>
@@ -662,20 +744,23 @@
                     <tagUsage gi="msDesc">Descrizione strutturata del testimone.</tagUsage>
                     <tagUsage gi="text">Corpo del documento.</tagUsage>
                     <tagUsage gi="body">Corpo testuale principale.</tagUsage>
-                    <tagUsage gi="div">Struttura dell’opera (Libri, Capitoli, Prefazione).</tagUsage>
+                    <tagUsage gi="div">Struttura dell’opera (Libri, Capitoli,
+                        Prefazione).</tagUsage>
                     <tagUsage gi="head">Rubriche tematiche e titoli.</tagUsage>
                     <tagUsage gi="argument">Argomento/sommario introduttivo di capitolo.</tagUsage>
                     <tagUsage gi="p">Unità minima del discorso.</tagUsage>
                     <tagUsage gi="pb">Foliazione originale recto/verso.</tagUsage>
-                    <tagUsage gi="lb">Cambio di rigo del livello diplomatico (@break="no" a
-                        metà parola).</tagUsage>
+                    <tagUsage gi="lb">Cambio di rigo del livello diplomatico (@break="no" a metà
+                        parola).</tagUsage>
                     <tagUsage gi="fw">Segnatura/richiamo a piè di pagina.</tagUsage>
 
                     <!-- FRONT MATTER -->
                     <tagUsage gi="front">Materiale liminare dell'edizione (witness, persone,
                         bibliografia, frontespizio).</tagUsage>
-                    <tagUsage gi="listWit">Elenco dei testimoni/livelli genetici del testo.</tagUsage>
-                    <tagUsage gi="witness">Singolo testimone/livello genetico (Tb0, Tb1, T1…).</tagUsage>
+                    <tagUsage gi="listWit">Elenco dei testimoni/livelli genetici del
+                        testo.</tagUsage>
+                    <tagUsage gi="witness">Singolo testimone/livello genetico (Tb0, Tb1,
+                        T1…).</tagUsage>
                     <tagUsage gi="listPerson">Elenco delle persone.</tagUsage>
                     <tagUsage gi="person">Scheda di una persona (autrice, mani, fonti dottrinali,
                         curatore).</tagUsage>
@@ -684,7 +769,8 @@
                     <tagUsage gi="author">Autore di una fonte citata.</tagUsage>
                     <tagUsage gi="titlePage">Frontespizio dell'opera.</tagUsage>
                     <tagUsage gi="docTitle">Titolo del frontespizio.</tagUsage>
-                    <tagUsage gi="titlePart">Porzione del titolo (principale/sottotitolo).</tagUsage>
+                    <tagUsage gi="titlePart">Porzione del titolo
+                        (principale/sottotitolo).</tagUsage>
                     <tagUsage gi="docAuthor">Autore dichiarato in frontespizio.</tagUsage>
 
                     <!-- MANUSCRIPT DESCRIPTION -->
@@ -702,9 +788,10 @@
                     <!-- TRANSCRIPTION / APPARATO CRITICO E FENOMENI MATERIALI -->
                     <tagUsage gi="add">Aggiunte interlineari/marginali.</tagUsage>
                     <tagUsage gi="del">Cancellature.</tagUsage>
-                    <tagUsage gi="subst">Sostituzioni articolate (del+add come evento unico).</tagUsage>
-                    <tagUsage gi="retrace">Rivergatura: ripasso a inchiostro a testo invariato
-                        (mano #ink_3-dark, T3); elemento inline, fuori apparato, distinto da add e
+                    <tagUsage gi="subst">Sostituzioni articolate (del+add come evento
+                        unico).</tagUsage>
+                    <tagUsage gi="retrace">Rivergatura: ripasso a inchiostro a testo invariato (mano
+                        #ink_3-dark, T3); elemento inline, fuori apparato, distinto da add e
                         subst.</tagUsage>
                     <tagUsage gi="abbr">Abbreviazioni.</tagUsage>
                     <tagUsage gi="expan">Scioglimenti.</tagUsage>
@@ -713,7 +800,8 @@
                     <tagUsage gi="gap">Guasti o lacune (@reason="illegible").</tagUsage>
                     <tagUsage gi="supplied">Integrazioni editoriali per lacune
                         (@reason="conjecture").</tagUsage>
-                    <tagUsage gi="unclear">Grafie non leggibili (@unit="char"/"word"/"line").</tagUsage>
+                    <tagUsage gi="unclear">Grafie non leggibili
+                        (@unit="char"/"word"/"line").</tagUsage>
 
                     <!-- TEXTCRIT -->
                     <tagUsage gi="app">Apparato critico in situ.</tagUsage>
@@ -721,7 +809,9 @@
                     <tagUsage gi="rdg">Varianti d’autore (Tb0, Tb1, T1…).</tagUsage>
 
                     <!-- SEGMENTAZIONE E RETORICA -->
-                    <tagUsage gi="seg">Impiegato solo nell'header per incipit/explicit del msDesc e per i blocchi dell'abstract; non è usato come unità di segmentazione o annotazione del testo.</tagUsage>
+                    <tagUsage gi="seg">Impiegato solo nell'header per incipit/explicit del msDesc e
+                        per i blocchi dell'abstract; non è usato come unità di segmentazione o
+                        annotazione del testo.</tagUsage>
                     <tagUsage gi="term">Termini tecnici o mistici.</tagUsage>
                     <tagUsage gi="ref">Rinvii interni, esterni, intertestuali.</tagUsage>
                     <tagUsage gi="note">Note editoriali, dottrinali, contestuali, glosse
@@ -756,31 +846,90 @@
             <classDecl>
                 <!-- Layer 2: vocabolario controllato degli stati mistici -->
                 <taxonomy xml:id="stati-mistici">
-                    <category xml:id="silentio"><catDesc>Primo stato d’unione: quiete delle potenze e cessazione del discorso interiore.</catDesc></category>
-                    <category xml:id="otio"><catDesc>Otio delle potenze: sospensione dell’operare attivo dell’anima nell’unione.</catDesc></category>
-                    <category xml:id="annichilimento"><catDesc>Annichilazione dell’anima: azzeramento del proprio volere nell’unione con Dio.</catDesc></category>
-                    <category xml:id="oblivione-sonno"><catDesc>Oblio e sonno mistico: dimenticanza di sé e del creato nella contemplazione.</catDesc></category>
-                    <category xml:id="scordanza"><catDesc>Scordanza: perdita della memoria di sé propria degli stati avanzati.</catDesc></category>
-                    <category xml:id="indifferenza"><catDesc>Indifferenza: conformità piena al volere divino, senza desiderio proprio.</catDesc></category>
-                    <category xml:id="nudita-anima"><catDesc>Nudità dell’anima: spoliazione di immagini, affetti e appigli sensibili.</catDesc></category>
-                    <category xml:id="bacio"><catDesc>Bacio spirituale: immagine sponsale dell’unione affettiva con Dio.</catDesc></category>
-                    <category xml:id="matrimonio-spirituale"><catDesc>Matrimonio spirituale: grado supremo dell’unione trasformante.</catDesc></category>
-                    <category xml:id="cella-secreta"><catDesc>Cella secreta: luogo interiore recondito dell’incontro con Dio.</catDesc></category>
-                    <category xml:id="contemplazione-infusa"><catDesc>Contemplazione infusa: conoscenza e amore ricevuti passivamente da Dio.</catDesc></category>
-                    <category xml:id="trasformazione"><catDesc>Trasformazione dell’anima in Dio per partecipazione.</catDesc></category>
-                    <category xml:id="deificazione"><catDesc>Deificazione: vivere nella medesima vita di Dio, per grazia.</catDesc></category>
-                    <category xml:id="notte"><catDesc>Notte dello spirito: purificazione passiva che dispone all’unione.</catDesc></category>
-                    <category xml:id="purga"><catDesc>Purga: purificazione dell’anima da macchie e passioni.</catDesc></category>
-                    <category xml:id="unione"><catDesc>Unione mistica: stato controllato dell’incontro dell’anima con Dio.</catDesc></category>
-                    <category xml:id="quiete"><catDesc>Quiete: pace e riposo delle potenze nella presenza divina.</catDesc></category>
+                    <category xml:id="silentio">
+                        <catDesc>Primo stato d’unione: quiete delle potenze e cessazione del
+                            discorso interiore.</catDesc>
+                    </category>
+                    <category xml:id="otio">
+                        <catDesc>Otio delle potenze: sospensione dell’operare attivo dell’anima
+                            nell’unione.</catDesc>
+                    </category>
+                    <category xml:id="annichilimento">
+                        <catDesc>Annichilazione dell’anima: azzeramento del proprio volere
+                            nell’unione con Dio.</catDesc>
+                    </category>
+                    <category xml:id="oblivione-sonno">
+                        <catDesc>Oblio e sonno mistico: dimenticanza di sé e del creato nella
+                            contemplazione.</catDesc>
+                    </category>
+                    <category xml:id="scordanza">
+                        <catDesc>Scordanza: perdita della memoria di sé propria degli stati
+                            avanzati.</catDesc>
+                    </category>
+                    <category xml:id="indifferenza">
+                        <catDesc>Indifferenza: conformità piena al volere divino, senza desiderio
+                            proprio.</catDesc>
+                    </category>
+                    <category xml:id="nudita-anima">
+                        <catDesc>Nudità dell’anima: spoliazione di immagini, affetti e appigli
+                            sensibili.</catDesc>
+                    </category>
+                    <category xml:id="bacio">
+                        <catDesc>Bacio spirituale: immagine sponsale dell’unione affettiva con
+                            Dio.</catDesc>
+                    </category>
+                    <category xml:id="matrimonio-spirituale">
+                        <catDesc>Matrimonio spirituale: grado supremo dell’unione
+                            trasformante.</catDesc>
+                    </category>
+                    <category xml:id="cella-secreta">
+                        <catDesc>Cella secreta: luogo interiore recondito dell’incontro con
+                            Dio.</catDesc>
+                    </category>
+                    <category xml:id="contemplazione-infusa">
+                        <catDesc>Contemplazione infusa: conoscenza e amore ricevuti passivamente da
+                            Dio.</catDesc>
+                    </category>
+                    <category xml:id="trasformazione">
+                        <catDesc>Trasformazione dell’anima in Dio per partecipazione.</catDesc>
+                    </category>
+                    <category xml:id="deificazione">
+                        <catDesc>Deificazione: vivere nella medesima vita di Dio, per
+                            grazia.</catDesc>
+                    </category>
+                    <category xml:id="notte">
+                        <catDesc>Notte dello spirito: purificazione passiva che dispone
+                            all’unione.</catDesc>
+                    </category>
+                    <category xml:id="purga">
+                        <catDesc>Purga: purificazione dell’anima da macchie e passioni.</catDesc>
+                    </category>
+                    <category xml:id="unione">
+                        <catDesc>Unione mistica: stato controllato dell’incontro dell’anima con
+                            Dio.</catDesc>
+                    </category>
+                    <category xml:id="quiete">
+                        <catDesc>Quiete: pace e riposo delle potenze nella presenza
+                            divina.</catDesc>
+                    </category>
                 </taxonomy>
                 <!-- Tassonomia di lavoro (workflow editoriale) usata da revisionDesc -->
                 <taxonomy xml:id="fase">
-                    <category xml:id="fase-modellazione"><catDesc>Modellazione TEI e impostazione del teiHeader.</catDesc></category>
-                    <category xml:id="fase-trascrizione"><catDesc>Trascrizione diplomatico-conservativa a due livelli.</catDesc></category>
-                    <category xml:id="fase-apparato"><catDesc>Codifica dell'apparato genetico d'autrice.</catDesc></category>
-                    <category xml:id="fase-revisione"><catDesc>Revisione filologica e allineamento della documentazione.</catDesc></category>
-                    <category xml:id="fase-validazione"><catDesc>Validazione a schema e controllo dei puntatori.</catDesc></category>
+                    <category xml:id="fase-modellazione">
+                        <catDesc>Modellazione TEI e impostazione del teiHeader.</catDesc>
+                    </category>
+                    <category xml:id="fase-trascrizione">
+                        <catDesc>Trascrizione diplomatico-conservativa a due livelli.</catDesc>
+                    </category>
+                    <category xml:id="fase-apparato">
+                        <catDesc>Codifica dell'apparato genetico d'autrice.</catDesc>
+                    </category>
+                    <category xml:id="fase-revisione">
+                        <catDesc>Revisione filologica e allineamento della documentazione.</catDesc>
+                    </category>
+                    <category xml:id="fase-validazione">
+                        <catDesc>Validazione a schema e controllo dei puntatori.</catDesc>
+                    </category>
                 </taxonomy>
             </classDecl>
             <schemaRef type="odd" url="castello-anima-odd.odd"/>
@@ -793,7 +942,8 @@
                     <change xml:id="ph-tb1">Tb1 — ripensamenti immediati</change>
                     <change xml:id="ph-t1">T1 — riscrittura su testo base</change>
                     <change xml:id="ph-t2">T2 — interventi correttivi-glossativi</change>
-                    <change xml:id="ph-t3">T3 — glosse prudenziali tardive (inchiostro scuro)</change>
+                    <change xml:id="ph-t3">T3 — glosse prudenziali tardive (inchiostro
+                        scuro)</change>
                     <change xml:id="ph-t4">T4 — interventi esterni</change>
                 </listChange>
             </creation>
@@ -857,8 +1007,8 @@
                     <person xml:id="esterno">
                         <persName type="uncertain" ref="#esterno">Mano esterna</persName>
                         <trait>
-                            <note type="critical" corresp="#ink_4-external">Annotatore non identificato;
-                                note marginali Libro III </note>
+                            <note type="critical" corresp="#ink_4-external">Annotatore non
+                                identificato; note marginali Libro III </note>
                         </trait>
                     </person>
 
@@ -892,8 +1042,7 @@
                         <persName ref="#editor">Luciano Longo</persName>
                         <idno type="ORCID">https://orcid.org/0009-0005-7557-7546</idno>
                         <trait>
-                            <note n="1">Luciano Longo. Responsabile dell’edizione
-                                critica.</note>
+                            <note n="1">Luciano Longo. Responsabile dell’edizione critica.</note>
                         </trait>
                     </person>
                     <!-- Controllo di qualità -->
@@ -957,14 +1106,14 @@
                                 di riferimento per i Carmelitani siciliani, spesso letti in volgare
                                 o tradotti oralmente. Teresa di San Geronimo ne riprendere la
                                 metafora del "castello" (qui reinterpretato come "orazione"), ma
-                                anche temi controversi come l’<term ref="#unione"
-                                    >unione mistica</term> e l’<term ref="#otio">otio
-                                    delle potenze</term>, che la resero sospetta agli occhi
-                                dell’Inquisizione. </p>
+                                anche temi controversi come l’<term ref="#unione">unione
+                                    mistica</term> e l’<term ref="#otio">otio delle potenze</term>,
+                                che la resero sospetta agli occhi dell’Inquisizione. </p>
                         </note>
                         <note type="archival">
-                            <p> Gli archivi carmelitani di <placeName ref="#Palermo">Palermo</placeName> e <placeName>Roma</placeName> 
-                                conservano documenti sulla sorveglianza delle terziarie, inclusi i processi per
+                            <p> Gli archivi carmelitani di <placeName ref="#Palermo"
+                                    >Palermo</placeName> e <placeName>Roma</placeName> conservano
+                                documenti sulla sorveglianza delle terziarie, inclusi i processi per
                                 "nueva mistica". Per il caso di Teresa, vedi <bibl>
                                     <title>Archivio Generale dei Carmelitani Scalzi (Roma), Fondo
                                         Sant’Uffizio, b. 124</title>, <date notBefore="1695"
@@ -1014,20 +1163,64 @@
             </particDesc>
 
         </profileDesc>
-
-<revisionDesc status="candidate">
-    <change when="2026-09-27" who="#editor" ana="#fase-modellazione">Avvio del micro-commit MC-2 (Libro III, capp. VI–X): impianto dell'alberatura Micro-commits/MC-2/ a specchio di MC-1, riuso invariato dello schema ODD di progetto (castello-anima-odd) e della RELAX NG compilata, teiHeader adattato al micro-commit. La descrizione materiale del manoscritto (msDesc, incipit/explicit dell'intero Libro III) resta invariata perché riferita all'opera nel suo complesso; i 17 stati del vocabolario coprono già i capp. VI–X (nessun nuovo concetto: «soggillo» del cap. X reso con term/@ref="#matrimonio-spirituale").</change>
-    <change when="2026-07-15" who="#editor" ana="#fase-validazione">Separazione di teiHeader e testo in file distinti, uniti tramite XInclude, e validazione dell'edizione: jing contro lo schema ODD, guardie di forma NFC e di integrità dei puntatori.</change>
-    <change when="2026-06-12" who="#editor" ana="#fase-modellazione">Stesura dello schema ODD di progetto (castello-anima-odd) e compilazione in RELAX NG, ristretto al modello leggero (esclusione dell'annotazione interpretativa multiassiale e dello stand-off).</change>
-    <change when="2026-05-08" who="#editor" ana="#fase-trascrizione">Aggancio del lessico mistico al vocabolario controllato degli stati (term/@ref alla taxonomy <ref target="#stati-mistici">stati-mistici</ref>, layer 2) e codifica dell'intertesto (cit/quote/bibl e ref, layer 3).</change>
-    <change when="2026-04-10" who="#editor" ana="#fase-apparato">Codifica dell'apparato genetico d'autrice (app/lem/rdg con @varSeq; del/add/subst con @place, @hand, @resp) e dei guasti materiali (gap/supplied/unclear).</change>
-    <change when="2026-02-05" who="#editor" ana="#fase-modellazione">Completamento del teiHeader leggero: dichiarazione dei sette testimoni (listWit, incluso il costituito <ref target="#txt-c">txt-c</ref>), delle cinque mani (handDesc), del vocabolario controllato dei diciassette stati mistici (taxonomy <ref target="#stati-mistici">stati-mistici</ref>) e della tassonomia di lavoro fase; listBibl delle fonti.</change>
-    <change when="2026-01-14" who="#editor" ana="#fase-modellazione">Definizione dei criteri ecdotici (trascrizione diplomatico-conservativa a due livelli, apparato genetico) e impostazione del teiHeader sull'autografo unico, Palermo, Biblioteca Comunale, ms. 2 Qq E 29.</change>
-    <change when="2026-01-10" who="#editor" ana="#fase-modellazione">Avvio del progetto di edizione critica digitale del Libro III del Castello dell'anima.</change>
-</revisionDesc>
+        <revisionDesc status="candidate">
+            <change when="2026-12-11" who="#editor" ana="#fase-revisione">Decisioni editoriali e
+                aggiornamento dell'<hi rend="italic">editorialDecl</hi>: normalizzazione tacita (non
+                marcata) di accentazione e grafia minima (accento grave/acuto, alternanza j/i,
+                scempie e doppie di modesto rilievo), che seguono la grafia diplomatica; restano
+                marcate con orig/reg, abbr/expan e app solo le normalizzazioni di rilievo
+                sostanziale. Regola «lezione = interpretativa»: dove la trascrizione interpretativa
+                diverge dalla diplomatica, la lezione interpretativa è portata nel livello reg (la
+                forma d'autrice resta in orig), senza sic/corr.</change>
+            <change when="2026-12-11" who="#editor" ana="#fase-trascrizione">Codifica del cap. VIII
+                «Cella secreta» (§§ 132–160, cc. 175v–179v): struttura div/head/argument/p/pb/fw,
+                trascrizione a due livelli, apparato genetico (del/add/subst, retrace della mano
+                tarda, gap/supplied), term/@ref al vocabolario degli stati, intertesto latino.
+                Rifiniture sui capp. VI–VII: pass break="no" alle spezzature di parola a fine rigo,
+                separazioni ed elisioni di parola in choice orig/reg, aggancio della citazione Gal
+                2,20 alla fonte bible-vulgate, gap/@extent sulle lacune misurabili.</change>
+            <change when="2026-12-09" who="#editor" ana="#fase-trascrizione">Codifica del cap. VII
+                «Matrimonio spirituale, che Dio fa con l'anima» (§§ 108–131, cc.
+                173r–175r).</change>
+            <change when="2026-12-05" who="#editor" ana="#fase-trascrizione">Codifica del cap. VI
+                «Si tratta della nudità dell'anima, e del bacio che poi ne siegue» (§§ 73–107, cc.
+                168r–172v); collazione sull'autografo.</change>
+            <change when="2026-09-27" who="#editor" ana="#fase-modellazione">Avvio del micro-commit
+                MC-2 (Libro III, capp. VI–X): impianto dell'alberatura Micro-commits/MC-2/ a
+                specchio di MC-1, riuso invariato dello schema ODD di progetto (castello-anima-odd)
+                e della RELAX NG compilata, teiHeader adattato al micro-commit. La descrizione
+                materiale del manoscritto (msDesc, incipit/explicit dell'intero Libro III) resta
+                invariata perché riferita all'opera nel suo complesso; i diciassette stati del
+                vocabolario coprono già i capp. VI–X senza introdurre nuovi concetti.</change>
+            <change when="2026-07-15" who="#editor" ana="#fase-validazione">Separazione di teiHeader
+                e testo in file distinti, uniti tramite XInclude, e validazione dell'edizione: jing
+                contro lo schema ODD, guardie di forma NFC e di integrità dei puntatori.</change>
+            <change when="2026-06-12" who="#editor" ana="#fase-modellazione">Stesura dello schema
+                ODD di progetto (castello-anima-odd) e compilazione in RELAX NG, ristretto al
+                modello leggero (esclusione dell'annotazione interpretativa multiassiale e dello
+                stand-off).</change>
+            <change when="2026-05-08" who="#editor" ana="#fase-trascrizione">Aggancio del lessico
+                mistico al vocabolario controllato degli stati (term/@ref alla taxonomy <ref
+                    target="#stati-mistici">stati-mistici</ref>, layer 2) e codifica dell'intertesto
+                (cit/quote/bibl e ref, layer 3).</change>
+            <change when="2026-04-10" who="#editor" ana="#fase-apparato">Codifica dell'apparato
+                genetico d'autrice (app/lem/rdg con @varSeq; del/add/subst con @place, @hand, @resp)
+                e dei guasti materiali (gap/supplied/unclear).</change>
+            <change when="2026-02-05" who="#editor" ana="#fase-modellazione">Completamento del
+                teiHeader leggero: dichiarazione dei sette testimoni (listWit, incluso il costituito
+                    <ref target="#txt-c">txt-c</ref>), delle cinque mani (handDesc), del vocabolario
+                controllato dei diciassette stati mistici (taxonomy <ref target="#stati-mistici"
+                    >stati-mistici</ref>) e della tassonomia di lavoro fase; listBibl delle
+                fonti.</change>
+            <change when="2026-01-14" who="#editor" ana="#fase-modellazione">Definizione dei criteri
+                ecdotici (trascrizione diplomatico-conservativa a due livelli, apparato genetico) e
+                impostazione del teiHeader sull'autografo unico, Palermo, Biblioteca Comunale, ms. 2
+                Qq E 29.</change>
+            <change when="2026-01-10" who="#editor" ana="#fase-modellazione">Avvio del progetto di
+                edizione critica digitale del Libro III del Castello dell'anima.</change>
+        </revisionDesc>
     </teiHeader>
     <sourceDoc>
         <note/>
     </sourceDoc>
 </TEI>
-
