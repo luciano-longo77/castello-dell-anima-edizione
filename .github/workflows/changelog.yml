@@ -13,7 +13,7 @@ on:
     paths:
       - "Micro-commits/**/data/castello-anima-text.xml"
       - "Micro-commits/**/data/TEI-Header.xml"
-      - "tool/changelog.py"
+      - "Micro-commits/MC-2/tool/changelog.py"
 
 permissions:
   contents: write
@@ -37,7 +37,7 @@ jobs:
             [ -f "$mc/data/castello-anima-text.xml" ] || continue
             echo "### $mc" >> "$GITHUB_STEP_SUMMARY"
             echo '```' >> "$GITHUB_STEP_SUMMARY"
-            python3 tool/changelog.py update "$mc" | tee -a "$GITHUB_STEP_SUMMARY"
+            python3 Micro-commits/MC-2/tool/changelog.py update "$mc" | tee -a "$GITHUB_STEP_SUMMARY"
             echo '```' >> "$GITHUB_STEP_SUMMARY"
           done
       - name: Committa il log-fatti se cambiato
