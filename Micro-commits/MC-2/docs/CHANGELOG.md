@@ -1,0 +1,97 @@
+# Changelog — MC-2
+
+Registro delle modifiche del micro-commit **MC-2** dell'edizione critica digitale TEI P5 del
+*Castello dell'anima*, Libro III (autografo di Teresa di San Geronimo / Anna La Longa, ms. Palermo
+BCP 2 Qq E 29).
+
+**Ambito MC-2:** capitoli **VI–X**, cc. **168r–183v** (32 facciate).
+**Stato:** capp. VI, VII, VIII codificati e validati; capp. IX, X da codificare.
+
+Il formato segue [Keep a Changelog](https://keepachangelog.com/it/1.1.0/), adattato al modello a
+micro-commit FAIR. Le date corrispondono ai commit su `main`. Convenzioni di validazione:
+NFC → `xmllint` (ben formato, `--xinclude`) → `jing` contro `castello-anima-odd.rng` (in CI) →
+guardia puntatori → guardia apparato (retrace/varSeq/corr + cartulazione). La guardia **cartulazione**
+resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate atteso «MC incompleto».
+
+---
+
+## [2026-12-11] — cap. VIII + dichiarazione di normalizzazione
+### Added
+- **Cap. VIII** «Si tratta della Cella secreta…» — §§132–160, cc. 175v–179v (29 paragrafi, 9 facciate,
+  8 richiami: *soblime, bile, alcuno, fondo, delisiandosi, rindimento, quella, ed*).
+  - Genetico (apparato): rivergature T3 `<retrace hand="#ink_3-dark">`, correzioni *currente calamo*
+    e→i `<subst>`, cancellature d'autrice (`<se>`, `<co>`, `<d>`, `<intende>`, «t..e», «s…», «che?»,
+    virgole/spazi) in `app/lem/rdg`, buchi `<supplied reason="hole">` (v[i], spos[a], d[a]l,
+    crede[r]abbe), correzioni di punteggiatura di T3 (virgola/punto-e-virgola → `?`/`!`) come
+    `subst @hand="#ink_3-dark"`, aggiunte T3 a margine/interlinea `<add>`.
+  - Lessico degli stati: `term/@ref` a #cella-secreta, #matrimonio-spirituale, #unione, #quiete, #notte.
+  - Intertesto: latino `<quote xml:lang="lat">` (*secretum meum mihi*, *mirabilia magna*).
+- Scheda Carta·Capitolo·§ del cap. VIII prodotta per il controllo di cartulazione.
+
+### Changed
+- **Lezione = interpretativa** (regola editoriale): dove la trascrizione interpretativa diverge dalla
+  diplomatica, la lezione interpretativa è portata a testo nel livello `<reg>` (la forma d'autrice
+  resta in `<orig>`), senza `sic/corr`. Punti allineati: §133 *tue*→tre; §134 *v'erra*→v'entra;
+  §135 *minere*→vivere, *che che*→che; §137 *l'altra*→l'alta, *cessano*→cessato; §138 *agirarla*→agirar la;
+  §139 *far la*→farla; §142 *pativa*→patisca; §144 (coda) *perche Dio opera senza mezzo di esse* →
+  *e da qui nasce, che… voglio dire la sospensione dalle potenze, perché Dio opera senza più mezzo di esse*;
+  §151 *fliglioli*→figlioli; §152 *dare*→dove, *tenere*→temere; §153 *Dio*→dico; §154 *restono*→restoro;
+  §155 *dovevo*→dovemo, *stiamo*→stamo; §158 *potenza*→potenze, *mia*→vita, *danano*→donano;
+  §160 *logode*→lo gode. Più `break="no"` su «all'ani|ma» (§138).
+- **`TEI-Header.xml`** — `editorialDecl/<normalization>`: dichiarata la **normalizzazione tacita
+  (non marcata)** di accentazione e grafia minima (accento grave/acuto, j/i, scempie/doppie di modesto
+  rilievo), che seguono la grafia diplomatica; restano marcate con `orig/reg`, `abbr/expan` e `app`
+  solo le normalizzazioni di rilievo sostanziale (grafie, abbreviazioni, separazioni di parola, lezioni
+  interpretative). Vale per tutta l'edizione.
+
+### Notes
+- Non toccati per principio di fedeltà all'autografo: accentazione e grafia minima (diplomatiche,
+  normalizzate tacitamente); nessun `sic/corr` (su autografo non esiste «errore di copia»).
+
+## [2026-12-11] — rifiniture ecdotiche capp. VI–VII
+### Changed
+- Pass **`break="no"`**: 4 spezzature di parola a fine riga non marcate → *nella* (§81), *procurassero*
+  (§83), *nei* (§128), *stato* (§129).
+- **Separazione di parola / elisione d'apostrofo → `<choice><orig>/<reg>`** (forma d'autrice intatta in
+  `<orig>`): *inche*→in che, *crucci voli*→cruccivoli, *per ciò*→perciò (×4), *l'ho mini*→l'homini,
+  *quelche*→quel che (×2), *in alzarla*→inalzarla, *in quietar*→inquietar, *ne'i*→nei (×3), *de'i*→dei (×2),
+  *un'essere*→un essere, *d'un'essere*→d'un essere (×2), *ad'una*→ad una, *un'al|tro*→un altro (§10),
+  *E gli*→Egli, *con parerci*→conparerci. (Lasciato *un'altro stato* dove l'interpretativa tiene l'apostrofo.)
+- **Intertesto**: `<bibl corresp="#bible-vulgate">Gal 2,20</bibl>` agganciato alla fonte in
+  `listBibl type="fontes"`.
+- **`gap/@extent`**: aggiunte `quantity="1" unit="char"` a 3 lacune illeggibili con estensione
+  documentabile dalla fonte; le altre restano `<gap reason="illegible"/>` (lunghezza non misurabile).
+
+### Notes
+- §82: ripetizione d'autrice (dittografia) **mantenuta** come scritta — non è un errore.
+- Due punti di marginalia danneggiata da ricollazionare sul ms. (di ⟨…⟩ ti; si ⟨…⟩ dovemo) lasciati
+  `<gap>` senza misura.
+
+## [2026-12-09] — cap. VII
+### Added
+- **Cap. VII** «Matrimonio spirituale, che Dio fa con l'anima» — §§108–131, cc. 173r–175r
+  (24 paragrafi). Struttura `div/head/argument/p/pb/fw`, trascrizione a due livelli, apparato genetico,
+  `term/@ref` agli stati, citazione paolina Gal 2,20 in `cit/quote/bibl`.
+
+## [2026-12-05] — cap. VI
+### Added
+- **Cap. VI** «Si tratta della nudità dell'anima, e del bacio che poi ne siegue» — §§73–107,
+  cc. 168r–172v. Collazione sull'autografo; fenomeni d'apparato confermati, voci spurie della fonte
+  scartate.
+
+## [2026-12-04] — documentazione
+### Added
+- `docs/Struttura-cartulazione.md` per MC-2 (cartulazione 168r–183v e conteggio paragrafi attesi).
+
+## [2026-11-17] — infrastruttura: header e struttura cartelle
+### Added
+- `data/TEI-Header.xml` (listWit a 7 testimoni, mani, tassonomia `#stati-mistici`, `listBibl type="fontes"`,
+  `editorialDecl` a due livelli).
+- Struttura cartelle `data/ · docs/ · output/ · tests/ · tool/`.
+
+## [2026-09-27] — infrastruttura: schema e guardie
+### Added
+- Schema di progetto `data/castello-anima-odd.odd` / `castello-anima-odd.rng`; regole Schematron per
+  tassonomia degli stati e disciplina `retrace`.
+- `data/guardia.config.json` (cartulazione `{from:168r, to:183v}`, `retrace_hands`, `retrace_resp`).
+- `docs/docs.txt`.
