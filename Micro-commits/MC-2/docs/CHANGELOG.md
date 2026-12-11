@@ -1,4 +1,4 @@
-# Changelog — MC-2
+# Changelog - MC-2
 
 Registro delle modifiche del micro-commit **MC-2** dell'edizione critica digitale TEI P5 del
 *Castello dell'anima*, Libro III (autografo di Teresa di San Geronimo / Anna La Longa, ms. Palermo
@@ -15,9 +15,26 @@ resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate 
 
 ---
 
-## [2026-12-11] — cap. VIII + dichiarazione di normalizzazione
+## [2026-12-11] - strumenti, automazione CI e cronologia del teiHeader
 ### Added
-- **Cap. VIII** «Si tratta della Cella secreta…» — §§132–160, cc. 175v–179v (29 paragrafi, 9 facciate,
+- **Automazione del changelog**: `tool/changelog.py` (estrattore deterministico dei fatti dall'XML +
+  diff esaustivo) e GitHub Action `.github/workflows/changelog.yml` che, a ogni push sui testi/header,
+  genera `docs/CHANGELOG-auto.md` (registro **tecnico** dei fatti, che non sostituisce questo file
+  curato) e lo stato `docs/.changelog-state.json`. Trigger manuale `workflow_dispatch` per prova a
+  comando; gli MC congelati (con DOI) si escludono via variabile `FROZEN`.
+### Changed
+- **Guardia apparato - cartulazione tollerante al parziale** (`guardia_apparato.py`): un MC in
+  lavorazione (prefisso contiguo e corretto dell'intervallo atteso) passa **verde** con un avviso
+  «mancano N facciate»; la guardia fallisce solo su errori reali di cartulazione (salti, duplicati,
+  disordine, carte fuori intervallo). Sblocca la CI durante la costruzione incrementale dell'MC.
+- **`TEI-Header.xml` - `revisionDesc`**: aggiunte le `<change>` per la codifica dei capp. VI (12‑05),
+  VII (12‑09), VIII con rifiniture e decisioni editoriali (12‑11), con `@ana` alla tassonomia `fase`;
+  corretta la `<change>` di avvio MC-2 rimuovendo l'inciso errato su «soggillo»/cap. X (termine non
+  attestato nel testo).
+
+## [2026-12-11] - cap. VIII + dichiarazione di normalizzazione
+### Added
+- **Cap. VIII** «Si tratta della Cella secreta…» - §§132–160, cc. 175v–179v (29 paragrafi, 9 facciate,
   8 richiami: *soblime, bile, alcuno, fondo, delisiandosi, rindimento, quella, ed*).
   - Genetico (apparato): rivergature T3 `<retrace hand="#ink_3-dark">`, correzioni *currente calamo*
     e→i `<subst>`, cancellature d'autrice (`<se>`, `<co>`, `<d>`, `<intende>`, «t..e», «s…», «che?»,
@@ -38,7 +55,7 @@ resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate 
   §151 *fliglioli*→figlioli; §152 *dare*→dove, *tenere*→temere; §153 *Dio*→dico; §154 *restono*→restoro;
   §155 *dovevo*→dovemo, *stiamo*→stamo; §158 *potenza*→potenze, *mia*→vita, *danano*→donano;
   §160 *logode*→lo gode. Più `break="no"` su «all'ani|ma» (§138).
-- **`TEI-Header.xml`** — `editorialDecl/<normalization>`: dichiarata la **normalizzazione tacita
+- **`TEI-Header.xml`** - `editorialDecl/<normalization>`: dichiarata la **normalizzazione tacita
   (non marcata)** di accentazione e grafia minima (accento grave/acuto, j/i, scempie/doppie di modesto
   rilievo), che seguono la grafia diplomatica; restano marcate con `orig/reg`, `abbr/expan` e `app`
   solo le normalizzazioni di rilievo sostanziale (grafie, abbreviazioni, separazioni di parola, lezioni
@@ -48,7 +65,7 @@ resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate 
 - Non toccati per principio di fedeltà all'autografo: accentazione e grafia minima (diplomatiche,
   normalizzate tacitamente); nessun `sic/corr` (su autografo non esiste «errore di copia»).
 
-## [2026-12-11] — rifiniture ecdotiche capp. VI–VII
+## [2026-12-11] - rifiniture ecdotiche capp. VI–VII
 ### Changed
 - Pass **`break="no"`**: 4 spezzature di parola a fine riga non marcate → *nella* (§81), *procurassero*
   (§83), *nei* (§128), *stato* (§129).
@@ -63,33 +80,33 @@ resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate 
   documentabile dalla fonte; le altre restano `<gap reason="illegible"/>` (lunghezza non misurabile).
 
 ### Notes
-- §82: ripetizione d'autrice (dittografia) **mantenuta** come scritta — non è un errore.
+- §82: ripetizione d'autrice (dittografia) **mantenuta** come scritta - non è un errore.
 - Due punti di marginalia danneggiata da ricollazionare sul ms. (di ⟨…⟩ ti; si ⟨…⟩ dovemo) lasciati
   `<gap>` senza misura.
 
-## [2026-12-09] — cap. VII
+## [2026-12-09] - cap. VII
 ### Added
-- **Cap. VII** «Matrimonio spirituale, che Dio fa con l'anima» — §§108–131, cc. 173r–175r
+- **Cap. VII** «Matrimonio spirituale, che Dio fa con l'anima» - §§108–131, cc. 173r–175r
   (24 paragrafi). Struttura `div/head/argument/p/pb/fw`, trascrizione a due livelli, apparato genetico,
   `term/@ref` agli stati, citazione paolina Gal 2,20 in `cit/quote/bibl`.
 
-## [2026-12-05] — cap. VI
+## [2026-12-05] - cap. VI
 ### Added
-- **Cap. VI** «Si tratta della nudità dell'anima, e del bacio che poi ne siegue» — §§73–107,
+- **Cap. VI** «Si tratta della nudità dell'anima, e del bacio che poi ne siegue» - §§73–107,
   cc. 168r–172v. Collazione sull'autografo; fenomeni d'apparato confermati, voci spurie della fonte
   scartate.
 
-## [2026-12-04] — documentazione
+## [2026-12-04] - documentazione
 ### Added
 - `docs/Struttura-cartulazione.md` per MC-2 (cartulazione 168r–183v e conteggio paragrafi attesi).
 
-## [2026-11-17] — infrastruttura: header e struttura cartelle
+## [2026-11-17] - infrastruttura: header e struttura cartelle
 ### Added
 - `data/TEI-Header.xml` (listWit a 7 testimoni, mani, tassonomia `#stati-mistici`, `listBibl type="fontes"`,
   `editorialDecl` a due livelli).
 - Struttura cartelle `data/ · docs/ · output/ · tests/ · tool/`.
 
-## [2026-09-27] — infrastruttura: schema e guardie
+## [2026-09-27] - infrastruttura: schema e guardie
 ### Added
 - Schema di progetto `data/castello-anima-odd.odd` / `castello-anima-odd.rng`; regole Schematron per
   tassonomia degli stati e disciplina `retrace`.
