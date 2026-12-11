@@ -637,9 +637,18 @@
 
                 <normalization>
                     <p> Si è mantenuta la maiuscola originale di inizio capoverso e l’interpunzione
-                        è riprodotta fedelmente. Normalizzazioni grafiche sono applicate
-                        esclusivamente tramite &lt;orig&gt;/&lt;reg&gt; per favorire la leggibilità,
-                        senza modificare la struttura sintattica o stilistica dell’autografo. </p>
+                        è riprodotta fedelmente. Sono marcate esplicitamente tramite
+                        &lt;orig&gt;/&lt;reg&gt; (e, per le abbreviazioni, &lt;abbr&gt;/&lt;expan&gt;)
+                        le normalizzazioni di rilievo sostanziale: oscillazioni di grafia,
+                        scioglimento delle abbreviazioni, separazione e univerbazione delle parole e
+                        le lezioni accolte dalla trascrizione interpretativa. </p>
+                    <p> L’accentazione e i minimi tratti ortografici (resa dell’accento grave e
+                        acuto, alternanza j/i, scempie e doppie di modesto rilievo) seguono invece la
+                        grafia diplomatica dell’autografo e si intendono normalizzati
+                        <emph>tacitamente</emph> sul livello interpretativo, senza marcatura
+                        puntuale, per non appesantire la codifica: la forma accentata di servizio è
+                        quella della trascrizione interpretativa di base. Nessun intervento modifica
+                        la struttura sintattica o stilistica dell’autografo. </p>
                 </normalization>
             </editorialDecl>
 
