@@ -1182,6 +1182,11 @@
 
         </profileDesc>
         <revisionDesc status="candidate">
+            <change when="2026-12-12" who="#editor" ana="#fase-revisione">Nota al testo di MC-2
+                (docs/Nota-al-testo.md) a corredo dell'editorialDecl; uniformati gli xml:id delle
+                sezioni interne (cap. VI: III-cap6-a/b; cap. IX: III-cap9-a/b); rimosso dal teiHeader
+                lo stub vuoto sourceDoc (non incluso nel documento assemblato via XInclude
+                element(/1/1)), restando invariata la descrizione dell'autografo nel msDesc.</change>
             <change when="2026-12-12" who="#editor" ana="#fase-trascrizione">Codifica del cap. IX «Si
                 tratta del passaggio, che fa l'anima dalla sua Cella a quella di Dio suo sposo» e «Stato
                 di solitudine, che passa l'anima in questo tempo» (§§ 161–182, con salto d'autrice del
