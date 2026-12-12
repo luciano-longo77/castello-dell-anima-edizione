@@ -24,7 +24,7 @@
                         ref="#bacio">bacio</term><lb/>che poi ne siegue.</p>
                </argument>
 
-               <div type="section" n="a">
+               <div type="section" n="a" xml:id="III-cap6-a">
                   <p n="73" xml:id="III-cap6-p73">In questi stati padre s’incomincia <choice>
                         <orig>hà</orig>
                         <reg resp="#editor">a</reg>
@@ -684,7 +684,7 @@
                      passioni, ne cosa alcuna.</p>
                </div>
 
-               <div type="section" n="b">
+               <div type="section" n="b" xml:id="III-cap6-b">
                   <head>Bacio, che da l’anima <choice>
                         <orig>à</orig>
                         <reg resp="#editor">a</reg>
