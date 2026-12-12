@@ -14,7 +14,21 @@ guardia puntatori → guardia apparato (retrace/varSeq/corr + cartulazione). La 
 resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate atteso «MC incompleto».
 
 ---
-
+## [2026-12-12] - nota al testo, uniformità delle section, pulizia del teiHeader
+### Added
+- **Nota al testo di MC-2** (`docs/Nota-al-testo.md`): versione discorsiva dei criteri di
+  trascrizione e costituzione del testo (fonte e testimoni con rapporto `#txt-c`/`#txt-b0`, due
+  livelli, normalizzazione tacita vs marcata, «lezione = interpretativa», apparato genetico, guasti,
+  paratesto, intertesto, validazione), con rinvio all'`editorialDecl` come fonte formale.
+### Changed
+- **Uniformità delle `section`**: aggiunti gli `xml:id` alle sezioni interne del cap. VI
+  (`III-cap6-a`, `III-cap6-b`), allineandole al cap. IX (`III-cap9-a`, `III-cap9-b`).
+### Removed
+- **`TEI-Header.xml`**: rimosso lo stub vuoto `<sourceDoc><note/></sourceDoc>` (non incluso nel
+  documento assemblato - l'XInclude prende solo il `teiHeader` via `element(/1/1)` - e fonte di
+  ambiguità in sede di audit). La descrizione dell'autografo resta nel `msDesc` entro `sourceDesc`,
+  invariata; edizione text-based / facs-free.
+  
 ## [2026-12-12] - documentazione ecdotica: txt-c/txt-b0 e censimento delle reg
 ### Added
 - **Censimento delle `reg`** (`docs/censimento-reg.md`): revisione del livello interpretativo che
