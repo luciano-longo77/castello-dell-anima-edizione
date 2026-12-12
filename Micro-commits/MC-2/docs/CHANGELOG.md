@@ -15,6 +15,20 @@ resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate 
 
 ---
 
+## [2026-12-12] - documentazione ecdotica: txt-c/txt-b0 e censimento delle reg
+### Added
+- **Censimento delle `reg`** (`docs/censimento-reg.md`): revisione del livello interpretativo che
+  separa le **299 normalizzazioni grafiche** e le **21 abbreviazioni** dalle **37 lezioni sostanziali**
+  (cap. VI 2, VII 0, VIII 18, IX 17), elencate per capitolo e § con tipologia di prima mano.
+- **`TEI-Header.xml` - `editorialDecl`**: documentato il **rapporto operativo fra i testimoni-cardine**
+  nell'apparato - `lem @wit="#txt-c"` = lezione del testo critico costituito (Tc, resp. editore);
+  `rdg @wit="#txt-b0"` = stato base dell'autografo (Tb0, prima stesura); Tc come costituzione editoriale
+  sovrapposta agli stati genetici Tb0–T4, non ulteriore stato materiale.
+### Changed
+- **`editorialDecl` - `normalization`**: distinte esplicitamente le **due funzioni delle `reg`** -
+  normalizzazioni grafiche reversibili vs lezioni sostanziali (regola «lezione = interpretativa»), con
+  rimando al censimento.
+
 ## [2026-12-12] - cap. IX
 ### Added
 - **Cap. IX** «Si tratta del passaggio, che fa l'anima dalla sua Cella a quella di Dio suo
