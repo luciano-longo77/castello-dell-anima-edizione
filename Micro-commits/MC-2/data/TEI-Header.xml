@@ -696,6 +696,16 @@
                     secondo le categorie: interlinear, margin, deleted, corrected, abbreviation,
                     orthographic, lost. </p>
 
+                <p> Nell’apparato il rapporto fra i due testimoni-cardine è il seguente:
+                    &lt;lem wit="#txt-c"&gt; reca la lezione del testo critico costituito (Tc, la forma
+                    accolta a testo, di responsabilità dell’editore), mentre &lt;rdg wit="#txt-b0"&gt;
+                    reca lo stato base dell’autografo (Tb0, prima stesura). Tc non è uno stato materiale
+                    del manoscritto, ma la costituzione editoriale sovrapposta agli stati genetici
+                    Tb0–T4: dove non vi è apparato, il testo a lettura coincide con l’ultima volontà
+                    grafica dell’autrice; dove vi è apparato, la lezione a testo (lem, #txt-c) è
+                    distinta dallo strato soggiacente (rdg, #txt-b0) e dalle eventuali campagne
+                    intermedie (#txt-b1, #txt-1…#txt-4). </p>
+
                 <p> La DTD e il modello adottato integrano i moduli TEI relativi a linking,
                     analysis, transcrizione e critica del testo, in accordo con il tagset TEI P5. </p>
 
@@ -724,6 +734,14 @@
                         oscillazioni di grafia, scioglimento delle abbreviazioni, separazione e
                         univerbazione delle parole e le lezioni accolte dalla trascrizione
                         interpretativa. </p>
+                    <p> Le &lt;reg&gt; assolvono due funzioni ecdotiche distinte, tenute separate nella
+                        revisione (censite in <hi rend="italic">docs/censimento-reg.md</hi>): le
+                            <emph>normalizzazioni grafiche</emph> reversibili (accenti di servizio,
+                        maiuscole, separazione, univerbazione ed elisione), che non toccano la sostanza
+                        del testo; e le <emph>lezioni sostanziali</emph>, dove la &lt;reg&gt; corregge o
+                        integra la lezione secondo la trascrizione interpretativa («lezione =
+                        interpretativa»), con la forma d’autrice sempre conservata in &lt;orig&gt; e
+                        senza ricorso a &lt;sic&gt;/&lt;corr&gt;. </p>
                     <p> L’accentazione e i minimi tratti ortografici (resa dell’accento grave e
                         acuto, alternanza j/i, scempie e doppie di modesto rilievo) seguono invece
                         la grafia diplomatica dell’autografo e si intendono normalizzati
