@@ -5,6 +5,9 @@ Registro **tecnico, generato automaticamente** dall'XML a ogni aggiornamento: el
 ## [2026-12-12] — fatti (auto)
 - Nessuna modifica strutturale rilevata.
 
+## [2026-12-12] — fatti (auto)
+- Nessuna modifica strutturale rilevata.
+
 ## [2026-12-11] — fatti (auto)
 - Nessuna modifica strutturale rilevata.
 
