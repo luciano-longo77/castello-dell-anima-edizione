@@ -5,7 +5,7 @@ Registro delle modifiche del micro-commit **MC-2** dell'edizione critica digital
 BCP 2 Qq E 29).
 
 **Ambito MC-2:** capitoli **VI–X**, cc. **168r–183v** (32 facciate).
-**Stato:** capp. VI, VII, VIII codificati e validati; capp. IX, X da codificare.
+**Stato:** capp. VI, VII, VIII, IX codificati e validati; cap. X da codificare.
 
 Il formato segue [Keep a Changelog](https://keepachangelog.com/it/1.1.0/), adattato al modello a
 micro-commit FAIR. Le date corrispondono ai commit su `main`. Convenzioni di validazione:
@@ -14,6 +14,37 @@ guardia puntatori → guardia apparato (retrace/varSeq/corr + cartulazione). La 
 resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate atteso «MC incompleto».
 
 ---
+
+## [2026-12-12] - cap. IX
+### Added
+- **Cap. IX** «Si tratta del passaggio, che fa l'anima dalla sua Cella a quella di Dio suo
+  sposo» / «Stato di solitudine, che passa l'anima in questo tempo» - §§ 161–182 (21 paragrafi,
+  con **salto d'autrice del § 177**, come i §§ 98–99 del cap. VI), cc. **179v–182r**, in **due
+  sezioni** (`div type="section"` a/b, ciascuna con rubrica propria), 5 nuove facciate (180r, 180v,
+  181r, 181v, 182r), 5 richiami (*tutta, E, vede, Qui, per*). Il capitolo apre su 179v (facciata
+  condivisa con la chiusa del cap. VIII: nessun nuovo `pb`, per non duplicare la carta).
+  - Genetico (apparato): rivergature T3 `<retrace hand="#ink_3-dark">` (*unito, questo*), correzioni
+    *currente calamo* `<subst>` (secreta, perdersi, chiarezze -a→-e, si -e→-i), cancellature di
+    lettere illeggibili (annic⟨.⟩hilatione, vi so⟨.⟩no, capitolo⟨.⟩, ⟨.⟩per lei, à ⟨ve⟩⟨c⟩ crescere),
+    aggiunte interlinea/margine `<add>` (cui, quasi, volte, fà), `<supplied reason="abrasion">` su
+    d[e]l lambino.
+  - Stati (layer 2): `term/@ref` ad annichilimento, cella-secreta, contemplazione-infusa,
+    deificazione, trasformazione, matrimonio-spirituale, notte, quiete, oblivione-sonno.
+  - Intertesto (layer 3): `cit/quote/bibl` «Misericordias Domini, in eternum cantabo» → **Ps 88,2**
+    (`#bible-vulgate`).
+  - Regola «lezione = interpretativa»: 15 lezioni sostanziali portate in `reg` (mi→vi,
+    ritiramenti→ritiramento, bene→beve, diverso→diserto, intendire→insolite, alcuna→alcuno, tue→tre,
+    alune→alcune, credre→credere, alla→ella, «la grandezza»→«le grandezze», vine→viene, fonir→finir,
+    con→un, vedre→vedere); in **3 luoghi** si segue l'interpretativa pur divergente dalla forma attesa,
+    su decisione del curatore (profondità→profundità §173, congirasse→congiorasse §181, «un
+    altro»→«un'altro» §182).
+### Changed
+- **Formattazione uniforme del modulo cap. IX**: `choice/app/subst/cit` espansi a più righe
+  (indentazione a 3 spazi) a specchio dei capp. VI–VIII; **nessuna variazione di contenuto** (file
+  identico a meno del solo whitespace).
+- **Stato di validazione**: capp. VI–IX verdi su tutte le guardie (NFC, xmllint `--xinclude`,
+  puntatori, apparato). Cartulazione presente 168r→182r (29/32 facciate); la guardia cartulazione
+  resta in **avviso** «mancano 182v–183v» finché non si codifica il cap. X.
 
 ## [2026-12-11] - strumenti, automazione CI e cronologia del teiHeader
 ### Added
