@@ -32,12 +32,11 @@ resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate 
     deificazione, trasformazione, matrimonio-spirituale, notte, quiete, oblivione-sonno.
   - Intertesto (layer 3): `cit/quote/bibl` «Misericordias Domini, in eternum cantabo» → **Ps 88,2**
     (`#bible-vulgate`).
-  - Regola «lezione = interpretativa»: 15 lezioni sostanziali portate in `reg` (mi→vi,
-    ritiramenti→ritiramento, bene→beve, diverso→diserto, intendire→insolite, alcuna→alcuno, tue→tre,
-    alune→alcune, credre→credere, alla→ella, «la grandezza»→«le grandezze», vine→viene, fonir→finir,
-    con→un, vedre→vedere); in **3 luoghi** si segue l'interpretativa pur divergente dalla forma attesa,
-    su decisione del curatore (profondità→profundità §173, congirasse→congiorasse §181, «un
-    altro»→«un'altro» §182).
+  - Regola «lezione = interpretativa»: le lezioni della trascrizione interpretativa sono portate
+    nel livello `reg` (la forma d'autrice resta in `orig`): mi→vi, ritiramenti→ritiramento, bene→beve,
+    diverso→diserto, intendire→insolite, alcuna→alcuno, tue→tre, alune→alcune, credre→credere,
+    alla→ella, «la grandezza»→«le grandezze», vine→viene, fonir→finir, con→un, vedre→vedere,
+    profondità→profundità, congirasse→congiorasse, «un altro»→«un'altro».
 ### Changed
 - **Formattazione uniforme del modulo cap. IX**: `choice/app/subst/cit` espansi a più righe
   (indentazione a 3 spazi) a specchio dei capp. VI–VIII; **nessuna variazione di contenuto** (file
