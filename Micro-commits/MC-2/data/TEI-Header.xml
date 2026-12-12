@@ -1164,6 +1164,16 @@
 
         </profileDesc>
         <revisionDesc status="candidate">
+            <change when="2026-12-12" who="#editor" ana="#fase-trascrizione">Codifica del cap. IX «Si
+                tratta del passaggio, che fa l'anima dalla sua Cella a quella di Dio suo sposo» e «Stato
+                di solitudine, che passa l'anima in questo tempo» (§§ 161–182, con salto d'autrice del
+                § 177; cc. 179v–182r), in due sezioni (div type="section" a/b con rubrica propria): il
+                capitolo apre su 179v condivisa con la chiusa del cap. VIII. Struttura
+                div/head/argument/p/pb/fw, trascrizione a due livelli, apparato genetico (del/add/subst,
+                retrace della mano tarda #ink_3-dark, gap/supplied reason="abrasion"), term/@ref agli
+                stati (annichilimento, deificazione, trasformazione, contemplazione-infusa,
+                matrimonio-spirituale, notte, quiete, oblivione-sonno), intertesto latino Ps 88,2
+                (bible-vulgate).</change>
             <change when="2026-12-11" who="#editor" ana="#fase-revisione">Decisioni editoriali e
                 aggiornamento dell'<hi rend="italic">editorialDecl</hi>: normalizzazione tacita (non
                 marcata) di accentazione e grafia minima (accento grave/acuto, alternanza j/i,
