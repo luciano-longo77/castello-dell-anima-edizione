@@ -14,6 +14,21 @@ guardia puntatori → guardia apparato (retrace/varSeq/corr + cartulazione). La 
 resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate atteso «MC incompleto».
 
 ---
+## [2026-12-13] - cap. X: MC-2 completo
+### Added
+- **Cap. X** «Capitolo decimo» - «Si tratta del soggillo, che Dio pone all'anima doppo sposatosela
+  con lui» - §§ 183–195 (13 paragrafi), cc. 182r–183v, rubrica unica. Apre su 182r (facciata
+  condivisa con la chiusa del cap. IX: nessun nuovo pb), nuove carte 182v, 183r, 183v (richiami: che, come, stato).
+  - Genetico: correzioni currente calamo (impronta -e-→-o- ×2, buonissime, annichilatione),
+    cancellature (un'anima⟨,⟩!, ⟨nella⟩, ⟨?⟩ ×2, illeggibile), aggiunte (imagine -a-, le, cioè…vuolere).
+  - Stati: term/@ref a unione, matrimonio-spirituale, oblivione-sonno, contemplazione-infusa, quiete,
+    annichilimento, trasformazione.
+  - Lezione = interpretativa: E→O, coi→voi, poni→trovi, gloria→gratia, andano→andamo, guardano→guardamo,
+    anche→onde, in catena→incatena, ecc.
+  - Due letture verificate sull'autografo: §192 «tiene» → siane; §183 «fior di» → fuor di.
+### Changed
+- MC-2 completo: cartulazione 168r→183v (32/32); guardia cartulazione verde pieno. Totale 120 §.
+
 ## [2026-12-12] - nota al testo, uniformità delle section, pulizia del teiHeader
 ### Added
 - **Nota al testo di MC-2** (`docs/Nota-al-testo.md`): versione discorsiva dei criteri di
