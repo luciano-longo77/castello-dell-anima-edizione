@@ -2,6 +2,9 @@
 
 Registro **tecnico, generato automaticamente** dall'XML a ogni aggiornamento: elenca in modo esaustivo le variazioni strutturali (capitoli, paragrafi, carte, conteggi di elementi). Non sostituisce `CHANGELOG.md` curato a mano, che aggiunge le motivazioni ecdotiche; serve a garantire che nessun cambiamento sfugga.
 
+## [2026-12-13] — fatti (auto)
+- Nessuna modifica strutturale rilevata.
+
 ## [2026-12-12] — fatti (auto)
 - Nessuna modifica strutturale rilevata.
 

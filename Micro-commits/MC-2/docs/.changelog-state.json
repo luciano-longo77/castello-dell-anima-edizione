@@ -279,9 +279,60 @@
         "lb_break_no": 45,
         "term_ref": 13
       }
+    },
+    "10": {
+      "paragraphs": [
+        "183",
+        "184",
+        "185",
+        "186",
+        "187",
+        "188",
+        "189",
+        "190",
+        "191",
+        "192",
+        "193",
+        "194",
+        "195"
+      ],
+      "p_count": 13,
+      "carte": [
+        "182v",
+        "183r",
+        "183v"
+      ],
+      "elements": {
+        "choice": 59,
+        "orig": 57,
+        "reg": 57,
+        "abbr": 2,
+        "expan": 2,
+        "sic": 0,
+        "corr": 0,
+        "app": 9,
+        "lem": 9,
+        "rdg": 9,
+        "del": 9,
+        "add": 7,
+        "subst": 4,
+        "retrace": 0,
+        "supplied": 0,
+        "gap": 3,
+        "unclear": 0,
+        "quote": 0,
+        "bibl": 0,
+        "foreign": 0,
+        "note": 0,
+        "pb": 3,
+        "fw": 3,
+        "lb": 101,
+        "lb_break_no": 33,
+        "term_ref": 12
+      }
     }
   },
-  "xml_ids_text": 145,
-  "sha256_text": "51767df0ed1debae",
+  "xml_ids_text": 162,
+  "sha256_text": "a999eee7ba605282",
   "sha256_header": "49860160a41dea00"
 }
