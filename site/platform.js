@@ -77,7 +77,7 @@ function highlightXML(x){ // x già HTML-escaped
 /* ---------- Markdown → HTML (sottoinsieme GFM) ---------- */
 function inline(t,docDir){
   // codice inline prima di tutto
-  const codes=[]; t=t.replace(/`([^`]+)`/g,(m,c)=>{codes.push(c);return ""+(codes.length-1)+"";});
+  const codes=[]; t=t.replace(/`([^`]+)`/g,(m,c)=>{codes.push(c);return ""+(codes.length-1)+"";});
   t=esc(t);
   // immagini ![alt](src)
   t=t.replace(/!\[([^\]]*)\]\(([^)\s]+)(?:\s+&quot;[^&]*&quot;)?\)/g,(m,alt,src)=>{
@@ -102,7 +102,7 @@ function inline(t,docDir){
      .replace(/\*([^*\n]+?)\*/g,'<em>$1</em>')
      .replace(/(^|[\s(>])_([^_\n]+?)_(?=[\s).,;:!?<]|$)/g,'$1<em>$2</em>');
   // ripristina codice inline
-  t=t.replace(/(\d+)/g,(m,i)=>'<code>'+esc(codes[+i])+'</code>');
+  t=t.replace(/(\d+)/g,(m,i)=>'<code>'+esc(codes[+i])+'</code>');
   return t;
 }
 function mdToHtml(src,docPath){
