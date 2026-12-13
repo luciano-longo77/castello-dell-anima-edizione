@@ -285,13 +285,21 @@ Il repository è organizzato su due piani: i **modelli TEI generici** dell'edizi
 │   └── README.md
 └── Micro-commits/                # I micro-commit dell'edizione (MC-1…MC-8)
     ├── README.md                 #   piano editoriale e roadmap
-    └── MC-1/                     #   Commit 1 — Libro III, capp. I–V
+    ├── MC-1/                     #   Commit 1 — Libro III, capp. I–V
+    │   ├── README.md             #     introduzione sintetica e cartulazione del MC
+    │   ├── data/                 #     fonte autorevole: TEI-Header.xml, castello-anima-text.xml, ODD/RNG
+    │   │   └── release/          #       master risolto (XInclude), XSLT di pubblicazione, checksum
+    │   ├── docs/                 #     documentazione critica (introduzione, cartulazione, autorità e decisioni editoriali)
+    │   ├── tests/                #     suite di regressione (gli input errati devono essere respinti)
+    │   ├── output/               #     prototipi di visualizzazione (lettura, teiHeader, cartulazione)
+    │   └── tool/                 #     viewer-stati-mistici.html (ricerca degli stati mistici)
+    └── MC-2/                     #   Commit 2 — Libro III, capp. VI–X (nucleo sponsale)
         ├── README.md             #     introduzione sintetica e cartulazione del MC
         ├── data/                 #     fonte autorevole: TEI-Header.xml, castello-anima-text.xml, ODD/RNG
-        │   └── release/          #       master risolto (XInclude), XSLT di pubblicazione, checksum
-        ├── docs/                 #     documentazione critica (introduzione, cartulazione, autorità e decisioni editoriali)
+        │   └── release/          #       master risolto (XInclude), XSLT, checksum (SHA256SUMS.txt)
+        ├── docs/                 #     documentazione critica (introduzione, nota al testo, cartulazione, autorità, decisioni)
         ├── tests/                #     suite di regressione (gli input errati devono essere respinti)
-        ├── output/               #     prototipi di visualizzazione (lettura, teiHeader, cartulazione)
+        ├── output/               #     viste di visualizzazione (lettura, teiHeader, cartulazione)
         └── tool/                 #     viewer-stati-mistici.html (ricerca degli stati mistici)
 ```
 
@@ -305,6 +313,11 @@ I 17 stati-mistici dell'edizione sono pubblicati in **SKOS** in [`vocab/castello
 
 - **[Testo dell'edizione](https://luciano-longo77.github.io/castello-dell-anima-edizione/Micro-commits/MC-1/output/castello-anima-lettura.html)** — lettura a fronte (diplomatico ⇄ interpretativo), apparato genetico, stati mistici, ricerca.
 - **[Descrizione dell'edizione (teiHeader)](https://luciano-longo77.github.io/castello-dell-anima-edizione/Micro-commits/MC-1/output/castello-anima-teiHeader.html)** — metadati completi del `teiHeader`.
+
+## 📖 Leggi l'edizione (MC-2)
+
+- **[Testo dell'edizione](https://luciano-longo77.github.io/castello-dell-anima-edizione/Micro-commits/MC-2/output/castello-anima-lettura.html)** — lettura a fronte (diplomatico ⇄ interpretativo), apparato genetico, stati mistici, ricerca.
+- **[Descrizione dell'edizione (teiHeader)](https://luciano-longo77.github.io/castello-dell-anima-edizione/Micro-commits/MC-2/output/castello-anima-teiHeader.html)** — metadati completi del `teiHeader`.
 
 ---
 
