@@ -1,0 +1,68 @@
+# (MC2) Micro‑progetto di Edizione Critica Digitale
+## Registro delle decisioni editoriali — *Editorial Decision Log*
+**Edizione critica digitale del *Castello dell'anima*** · **ms. Palermo, BCP, 2 Qq E 29**
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey?logo=creativecommons)](https://creativecommons.org/licenses/by/4.0/)
+![TEI P5](https://img.shields.io/badge/TEI-P5-blueviolet?logo=xml)
+![Micro-commit](https://img.shields.io/badge/Micro--commit-MC2-informational)
+
+## A cosa serve questo documento
+
+Questo registro elenca le **decisioni editoriali sostanziali** prese nel MC‑2 (capp. VI–X), con motivazione e luogo (§). Completa i criteri generali di [`Autorita-editoriali.md`](Autorita-editoriali.md) (lo *statuto* di ogni marcatura) e la [`Nota-al-testo.md`](Nota-al-testo.md) (i criteri di trascrizione), dando conto delle scelte di MC‑2. Il censimento puntuale delle regolarizzazioni è in [`censimento-reg.md`](censimento-reg.md).
+
+## Principi applicati
+
+- **`orig` = forma del manoscritto** (dato documentario); **`reg` = regolarizzazione**. La morfologia e il lessico d'autrice non si modernizzano: resta la forma d'autrice.
+- **Accentazione e grafia minima** (accento grave/acuto, *j/i*, scempie/doppie di modesto rilievo) **normalizzate tacitamente** sul livello interpretativo, senza marcatura puntuale (dichiarato nell'`editorialDecl`).
+- Il nesso latineggiante **`-ti-` (‑*tione*) non si normalizza** in ‑*zione*.
+- Ogni integrazione o congettura editoriale è **esplicita e attribuita** (`@resp`, `@cert`); il dato non è mai soppresso.
+
+## 1. Regola «lezione = interpretativa»
+
+Dove la trascrizione interpretativa **diverge dalla diplomatica in una lezione** (parola o morfema diverso), la lezione interpretativa è portata nel livello `<reg>`, mentre la forma d'autrice resta in `<orig>`; **non** si usa `sic`/`corr`. In MC‑2 i casi **sostanziali** sono **37** (VI 2 · VII 0 · VIII 18 · IX 17), distinti dalle 299 normalizzazioni grafiche e dalle 21 abbreviazioni: l'elenco completo per capitolo e § è in [`censimento-reg.md`](censimento-reg.md). Esempi: *mi→vi, bene→beve, diverso→diserto, intendire→insolite, alla→ella, «la grandezza»→«le grandezze»* (cap. IX); *gloria→gratia, poni→trovi, E→O, coi→voi, andano→andamo* (cap. X).
+
+## 2. Letture verificate sull'autografo (correttive della trascrizione interpretativa)
+
+Due luoghi del cap. X dove la trascrizione interpretativa di partenza recava un refuso, corretto dopo **riscontro diretto sul manoscritto**:
+
+| § / luogo | Trascr. interpretativa (errata) | Lezione accolta (ms.) | Riscontro |
+|---|---|---|---|
+| X §192 (c. 182v) | *tiene* (con presunta correzione ‑e‑ su ‑a‑) | **siane** — nessuna correzione sul ms., al più lieve rivergatura a bassa certezza | autografo |
+| X §183 (c. 182r) | *fior di* | **fuor di** (= *privi di*) | autografo |
+
+## 3. Apparato genetico
+
+- **Correzioni *currente calamo*** rese con `<subst>` (del+add) dentro la `rdg`: p. es. cap. X *impronta* (‑e‑→‑o‑, ×2), *buonissime*, *annichilatione* (‑e‑→‑i‑); cap. IX *chiarezze* (‑a→‑e), *si* (‑e→‑i).
+- **Rivergature** (mano tarda T3) rese con `<retrace hand="#ink_3-dark" resp="#s-teresa">`, **fuori** apparato, testo invariato (24 occorrenze in MC‑2).
+- **`@varSeq`**: usato solo con ≥2 `<rdg>` concorrenti — in MC‑2 **0 casi**.
+- **`<supplied>`**: 25 integrazioni editoriali su guasto (`@reason="hole"` e, per il cap. IX, `@reason="abrasion"` su *d[e]l lambino*), con `@resp="#editor"` `@cert`.
+
+## 4. Lessico mistico — il «soggillo» (cap. X)
+
+Il **soggillo** (il sigillo con cui Dio «soggilla» l'anima‑sposa, cap. X) è codificato come `term/@ref="#matrimonio-spirituale"`: è un momento/segno del matrimonio spirituale, non un nuovo stato. I **17 stati** del vocabolario restano invariati (non se ne introducono di nuovi).
+
+## 5. Struttura — capitoli a doppia rubrica
+
+I capp. **VI** e **IX** contengono due sotto‑sezioni con rubrica propria, rese con `<div type="section" n="a"/"b">`:
+- **VI**: (a) *nudità dell'anima* §§73–100; (b) *bacio* §§101–107.
+- **IX**: (a) *passaggio alla Cella di Dio* §§161–169; (b) *stato di solitudine* §§170–182.
+
+I **salti d'autrice** nella numerazione (§§98–99 nel VI; §177 nel IX) sono conservati: 120 paragrafi effettivi su §§73–195.
+
+## 6. Modello e paratesto
+
+- **`listWit` a due gruppi**: *stati genetici dell'autografo* (Tb0–T4) vs *livello editoriale* (Tc). **Tc non è un testimone** ma la lezione costituita dall'editore.
+- **ODD**: etichetta interna aggiornata a «MC-2, capp. VI–X»; **regole invariate** rispetto a MC‑1 (lo schema `.rng` non si rigenera: il titolo è metadato, non grammatica).
+- **Release**: master risolto `data/release/castello-anima-MC2-completed.xml` (XInclude di header+text), XSLT e `makechecksums.sh` rietichettati per MC‑2.
+
+---
+## Licenza
+Creative Commons Attribution 4.0 International (**CC BY 4.0**).
+
+---
+
+## 👤 Curatore
+**Luciano Longo**
+- Contatti: <luciano.longo@dedalus.com>
+- ORCID: <https://orcid.org/0009-0005-7557-7546>
+- GitHub: <https://github.com/luciano-longo77>
