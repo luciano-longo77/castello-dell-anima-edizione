@@ -7,7 +7,7 @@
          <titleStmt>
             <title>Castello dell'anima — Specifica di codifica (ODD)</title>
             <title type="sub">Personalizzazione TEI P5 per l'edizione critica digitale del Libro III
-               (MC1)</title>
+               (MC-2)</title>
             <author>
                <name ref="#editor">Luciano Longo</name>
                <idno type="ORCID">https://orcid.org/0009-0005-7557-7546</idno>
@@ -56,8 +56,8 @@
          <div xml:id="scopo">
             <head>1. Scopo e ambito</head>
             <p>Questa specifica definisce e vincola formalmente il modello di codifica del
-               <title>Castello dell'anima</title> per il primo micro-commit (MC1, Libro III, capp.
-               I–V). Non è una semplice selezione di moduli TEI: rende <hi rend="italic">verificabili
+               <title>Castello dell'anima</title> per il micro-commit MC-2 (Libro III, capp.
+               VI–X). Non è una semplice selezione di moduli TEI: rende <hi rend="italic">verificabili
                a schema</hi> le decisioni editoriali dichiarate in prosa nel <gi>teiHeader</gi>, in
                particolare l'integrità della rete di puntatori interni (<att>ref</att>,
                <att>target</att>, <att>corresp</att>, <att>wit</att>, <att>hand</att>, <att>resp</att>,
