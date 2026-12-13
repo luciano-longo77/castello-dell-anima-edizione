@@ -19,6 +19,7 @@ const NAV = [
     {label:"Descrizione teiHeader (MC-2)", href:"../Micro-commits/MC-2/output/castello-anima-teiHeader.html"},
     {label:"Struttura del manoscritto (MC-2)", href:"../Micro-commits/MC-2/output/cartulazione/schema-carte.html"},
     {label:"Stati mistici (MC-2)", href:"../Micro-commits/MC-2/tool/viewer-stati-mistici.html"},
+    {label:"Stati mistici I–X (ricerca unificata)", href:"stati-mistici.html"},
     {label:"Vocabolario SKOS", href:"../vocab/"}
   ]},
   {label:"Modelli", menu:[
