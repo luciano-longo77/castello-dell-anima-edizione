@@ -246,8 +246,19 @@
       <xsl:if test="tei:argument">
         <aside class="argument"><xsl:apply-templates select="tei:argument/tei:p/node() | tei:argument/text()[normalize-space()]"/></aside>
       </xsl:if>
-      <xsl:apply-templates select="tei:p"/>
+      <xsl:apply-templates select="tei:p | tei:div[@type='section']"/>
     </section>
+  </xsl:template>
+
+  <!-- Sotto-sezioni con rubrica propria (capp. VI e IX): div[@type='section'] -->
+  <xsl:template match="tei:div[@type='section']">
+    <xsl:if test="tei:head">
+      <aside class="argument sect-rubric"><xsl:value-of select="normalize-space(tei:head)"/></aside>
+    </xsl:if>
+    <xsl:if test="tei:argument">
+      <aside class="argument"><xsl:apply-templates select="tei:argument/tei:p/node() | tei:argument/text()[normalize-space()]"/></aside>
+    </xsl:if>
+    <xsl:apply-templates select="tei:p"/>
   </xsl:template>
 
   <xsl:template match="tei:p">
