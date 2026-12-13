@@ -1182,6 +1182,15 @@
 
         </profileDesc>
         <revisionDesc status="candidate">
+            <change when="2026-12-13" who="#editor" ana="#fase-trascrizione">Codifica del cap. X «Si
+                tratta del soggillo, che Dio pone all'anima doppo sposatosela con lui» (§§ 183–195, cc.
+                182r–183v): il capitolo apre su 182r condivisa con la chiusa del cap. IX. Struttura
+                div/head/argument/p/pb/fw, trascrizione a due livelli, apparato genetico (del/add/subst,
+                gap/supplied), term/@ref agli stati (unione, matrimonio-spirituale, oblivione-sonno,
+                contemplazione-infusa, quiete, annichilimento, trasformazione). Completata la
+                cartulazione dell'MC-2 (168r–183v, 32 facciate). Due letture verificate sull'autografo,
+                correttive di refusi della trascrizione interpretativa: § 192 «siane» (non «tiene», sul
+                ms. nessuna correzione); § 183 «restano fuor di» (non «fior»).</change>
             <change when="2026-12-12" who="#editor" ana="#fase-revisione">Nota al testo di MC-2
                 (docs/Nota-al-testo.md) a corredo dell'editorialDecl; uniformati gli xml:id delle
                 sezioni interne (cap. VI: III-cap6-a/b; cap. IX: III-cap9-a/b); rimosso dal teiHeader
