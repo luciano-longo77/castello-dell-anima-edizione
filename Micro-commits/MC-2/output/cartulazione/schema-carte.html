@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libro III, capp. VI–X — Struttura del Manoscritto</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-ornament">
+            <span class="ornament-line"></span>
+            <span class="ornament-diamond"></span>
+            <span class="ornament-line"></span>
+        </div>
+        <p class="header-label">Struttura del Manoscritto · MC‑2</p>
+        <h1 class="header-title">Libro III, capp. VI–X</h1>
+        <p class="header-folio">Da <span>c. 168r</span> a <span>c. 183v</span> — 16 fogli (32 facciate)</p>
+    </header>
+
+    <nav class="nav-bar" id="navbar">
+        <a href="#cap6" class="nav-btn" data-target="cap6">Cap. VI</a>
+        <a href="#cap7" class="nav-btn" data-target="cap7">Cap. VII</a>
+        <a href="#cap8" class="nav-btn" data-target="cap8">Cap. VIII</a>
+        <a href="#cap9" class="nav-btn" data-target="cap9">Cap. IX</a>
+        <a href="#cap10" class="nav-btn" data-target="cap10">Cap. X</a>
+    </nav>
+
+    <div class="timeline-container" id="timeline">
+        <div class="timeline-progress">
+            <div class="timeline-progress-fill" id="progressFill"></div>
+        </div>
+
+        <button class="expand-all-btn" id="expandAllBtn" onclick="toggleAll()">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+            Espandi tutto
+        </button>
+
+        <div class="view-toggle">
+            <button class="view-btn active" id="viewDetail" onclick="setView('detail')" title="Vista dettagliata">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="8" y1="6" x2="21" y2="6"></line>
+                    <line x1="8" y1="12" x2="21" y2="12"></line>
+                    <line x1="8" y1="18" x2="21" y2="18"></line>
+                    <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                    <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                    <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                </svg>
+            </button>
+            <button class="view-btn" id="viewCompact" onclick="setView('compact')" title="Vista compatta">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="3" width="7" height="7"></rect>
+                    <rect x="3" y="14" width="7" height="7"></rect>
+                    <rect x="14" y="14" width="7" height="7"></rect>
+                </svg>
+            </button>
+        </div>
+
+        <!-- CAPITOLO VI -->
+        <div class="chapter-block" id="cap6" data-start="0.0" data-end="31.25">
+            <div class="chapter-header" onclick="toggleChapter(this)">
+                <span class="chapter-number">Capitolo VI</span>
+                <div class="chapter-title-group">
+                    <h2 class="chapter-title">«<em>Nudità dell’anima</em> + <em>Bacio</em>»</h2>
+                </div>
+                <div class="chapter-toggle">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </div>
+            </div>
+            <div class="folio-cards">
+                <div class="folio-grid">
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">168r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status start">Inizio capitolo</span>
+                            <span class="folio-desc">Rubrica «nudità dell’anima e bacio»; carta di confine con MC‑1 (ultima di MC‑1). Sezione (a) <em>nudità</em>, §§73–100.</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">168v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">169r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">169v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">170r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">170v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">171r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">171v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">172r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">172v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status end">Fine capitolo</span>
+                            <span class="folio-desc">Sezione (b) <em>bacio</em>, §§101–107; chiude il capitolo.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="folio-range">
+                <span class="folio-range-label">168r</span>
+                <div class="folio-range-bar">
+                    <div class="folio-range-fill" style="width: 0%" data-target="100"></div>
+                </div>
+                <span class="folio-range-label">172v</span>
+            </div>
+        </div>
+
+        <div class="chapter-divider">
+            <span class="divider-line"></span>
+            <span class="divider-dot"></span>
+            <span class="divider-line"></span>
+        </div>
+
+        <!-- CAPITOLO VII -->
+        <div class="chapter-block" id="cap7" data-start="31.25" data-end="46.875">
+            <div class="chapter-header" onclick="toggleChapter(this)">
+                <span class="chapter-number">Capitolo VII</span>
+                <div class="chapter-title-group">
+                    <h2 class="chapter-title">«<em>Matrimonio spirituale</em>»</h2>
+                </div>
+                <div class="chapter-toggle">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </div>
+            </div>
+            <div class="folio-cards">
+                <div class="folio-grid">
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">173r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status start">Inizio capitolo</span>
+                            <span class="folio-desc">«lo più alto e soblime stato»; §§108 sgg.</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">173v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">174r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">174v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">175r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status end">Fine capitolo</span>
+                            <span class="folio-desc">Annuncia la <em>cella secreta</em> (§131).</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="folio-range">
+                <span class="folio-range-label">173r</span>
+                <div class="folio-range-bar">
+                    <div class="folio-range-fill" style="width: 0%" data-target="50"></div>
+                </div>
+                <span class="folio-range-label">175r</span>
+            </div>
+        </div>
+
+        <div class="chapter-divider">
+            <span class="divider-line"></span>
+            <span class="divider-dot"></span>
+            <span class="divider-line"></span>
+        </div>
+
+        <!-- CAPITOLO VIII -->
+        <div class="chapter-block" id="cap8" data-start="46.875" data-end="75.0">
+            <div class="chapter-header" onclick="toggleChapter(this)">
+                <span class="chapter-number">Capitolo VIII</span>
+                <div class="chapter-title-group">
+                    <h2 class="chapter-title">«<em>Cella secreta</em>»</h2>
+                </div>
+                <div class="chapter-toggle">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </div>
+            </div>
+            <div class="folio-cards">
+                <div class="folio-grid">
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">175v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status start">Inizio capitolo</span>
+                            <span class="folio-desc">«secretum meum mihi»; §§132 sgg.</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">176r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">176v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">177r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">177v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">178r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">178v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">179r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">179v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status end">Fine capitolo</span>
+                            <span class="folio-desc">«mi taccio» (§160). Su questa carta apre anche il cap. IX (carta condivisa).</span>
+                            <div class="transition-badge">
+                                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                                Transizione al Cap. IX
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="folio-range">
+                <span class="folio-range-label">175v</span>
+                <div class="folio-range-bar">
+                    <div class="folio-range-fill" style="width: 0%" data-target="90"></div>
+                </div>
+                <span class="folio-range-label">179v</span>
+            </div>
+        </div>
+
+        <div class="chapter-divider">
+            <span class="divider-line"></span>
+            <span class="divider-dot"></span>
+            <span class="divider-line"></span>
+        </div>
+
+        <!-- CAPITOLO IX -->
+        <div class="chapter-block" id="cap9" data-start="75.0" data-end="90.625">
+            <div class="chapter-header" onclick="toggleChapter(this)">
+                <span class="chapter-number">Capitolo IX</span>
+                <div class="chapter-title-group">
+                    <h2 class="chapter-title">«<em>Passaggio alla Cella di Dio</em> + <em>Solitudine</em>»</h2>
+                </div>
+                <div class="chapter-toggle">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </div>
+            </div>
+            <div class="folio-cards">
+                <div class="folio-grid">
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">179v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status start">Inizio capitolo</span>
+                            <span class="folio-desc">Carta condivisa con la chiusa del cap. VIII (nessun nuovo <code>pb</code>). Sezione (a) <em>passaggio</em>, §§161–169.</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">180r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">180v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">181r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">181v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">182r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status end">Fine capitolo</span>
+                            <span class="folio-desc">Sezione (b) <em>solitudine</em>, §§170–182. Su questa carta apre anche il cap. X (carta condivisa).</span>
+                            <div class="transition-badge">
+                                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                                Transizione al Cap. X
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="folio-range">
+                <span class="folio-range-label">179v</span>
+                <div class="folio-range-bar">
+                    <div class="folio-range-fill" style="width: 0%" data-target="55"></div>
+                </div>
+                <span class="folio-range-label">182r</span>
+            </div>
+        </div>
+
+        <div class="chapter-divider">
+            <span class="divider-line"></span>
+            <span class="divider-dot"></span>
+            <span class="divider-line"></span>
+        </div>
+
+        <!-- CAPITOLO X -->
+        <div class="chapter-block" id="cap10" data-start="90.625" data-end="100.0">
+            <div class="chapter-header" onclick="toggleChapter(this)">
+                <span class="chapter-number">Capitolo X</span>
+                <div class="chapter-title-group">
+                    <h2 class="chapter-title">«<em>Soggillo</em> (sigillo sponsale)»</h2>
+                </div>
+                <div class="chapter-toggle">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </div>
+            </div>
+            <div class="folio-cards">
+                <div class="folio-grid">
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">182r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status start">Inizio capitolo</span>
+                            <span class="folio-desc">Carta condivisa con la chiusa del cap. IX (nessun nuovo <code>pb</code>). «soggillo… sopra il cuore»; §§183 sgg.</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">182v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">183r</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status mid">Sviluppo</span>
+                        </div>
+                    </div>
+                    <div class="folio-card">
+                        <div class="folio-marker">
+                            <span class="folio-marker-text">183v</span>
+                        </div>
+                        <div class="folio-body">
+                            <span class="folio-status end">Fine capitolo</span>
+                            <span class="folio-desc">Chiude MC‑2; cartulazione contigua 168r→183v (32/32 facciate).</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="folio-range">
+                <span class="folio-range-label">182r</span>
+                <div class="folio-range-bar">
+                    <div class="folio-range-fill" style="width: 0%" data-target="40"></div>
+                </div>
+                <span class="folio-range-label">183v</span>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-ornament">
+            <span class="ornament-line"></span>
+            <span class="ornament-diamond"></span>
+            <span class="ornament-line"></span>
+        </div>
+        <p class="footer-text">Struttura del Manoscritto — Libro III, capp. VI–X (MC‑2)</p>
+        <p class="footer-folio-summary">Da <span>c. 168r</span> a <span>c. 183v</span> · 5 capitoli · 16 fogli · 120 §§</p>
+    </footer>
+
+    <button class="scroll-top" id="scrollTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+</body>
+</html>
