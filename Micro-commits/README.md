@@ -30,7 +30,7 @@ L'edizione è suddivisa in 8 Micro-Commits (MC) tematici:
 | ID | Capitoli | Focus Tematico | Stato |
 | :--- | :--- | :--- | :--- |
 | **MC1** | III.1–5 | **Primi stati d'unione**: disposizione post‑notte, silentio, oblivione/sonno, scordanza, indifferenza. | 🟢 Completato · validato (jing 0 · guardia 172 id · NFC) · **pubblicato** ([DOI 10.5281/zenodo.22058563](https://zenodo.org/records/22058563)) |
-| **MC2** | III.6–10 | **Stabilizzazione**: otio e annichilimento. | 📅 Programmato |
+| **MC2** | III.6–10 | **Nucleo sponsale**: nudità e bacio, matrimonio spirituale, cella secreta, passaggio e solitudine, soggillo. | 🟢 Completato · validato in locale (xmllint+XInclude · guardie 234 id · NFC · regressione 9/9) · in attesa di deposito Zenodo |
 | **MC3** | III.11–15 | **Matrice sponsale I**: pace e quiete. | 📅 Programmato |
 | **MC4** | III.16–20 | **Matrice sponsale II**: liquefazione e bacio mistico. | 📅 Programmato |
 | **MC5** | III.21–24 | **Purificazioni passive**: aridità e "purghe". | 📅 Programmato |
@@ -44,6 +44,11 @@ L'edizione è suddivisa in 8 Micro-Commits (MC) tematici:
 
 - **[Testo dell'edizione](https://luciano-longo77.github.io/castello-dell-anima-edizione/Micro-commits/MC-1/output/castello-anima-lettura.html)** — lettura a fronte (diplomatico ⇄ interpretativo), apparato genetico, stati mistici, ricerca.
 - **[Descrizione dell'edizione (teiHeader)](https://luciano-longo77.github.io/castello-dell-anima-edizione/Micro-commits/MC-1/output/castello-anima-teiHeader.html)** — metadati completi del `teiHeader`.
+
+## 📖 Leggi l'edizione (MC-2)
+
+- **[Testo dell'edizione](https://luciano-longo77.github.io/castello-dell-anima-edizione/Micro-commits/MC-2/output/castello-anima-lettura.html)** — lettura a fronte (diplomatico ⇄ interpretativo), apparato genetico, stati mistici, ricerca.
+- **[Descrizione dell'edizione (teiHeader)](https://luciano-longo77.github.io/castello-dell-anima-edizione/Micro-commits/MC-2/output/castello-anima-teiHeader.html)** — metadati completi del `teiHeader`.
 
 ---
 
