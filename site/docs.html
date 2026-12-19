@@ -34,6 +34,8 @@
       <a href="?f=Micro-commits/MC-2/docs/Autorita-editoriali.md">Autorità editoriali</a>
       <a href="?f=Micro-commits/MC-2/docs/Decisioni-editoriali.md">Decisioni editoriali</a>
       <a href="?f=Micro-commits/MC-2/docs/censimento-reg.md">Censimento delle reg</a>
+      <a href="?f=Micro-commits/MC-2/docs/CHANGELOG.md">Registro delle modifiche</a>
+      <a href="?f=Micro-commits/MC-2/docs/CHANGELOG-auto.md">Registro tecnico automatico</a>
       <h3>Modelli di codifica</h3>
       <a href="?f=tei-model/README.md">Modelli — panoramica</a>
       <a href="?f=tei-model/header/README.md">Modello teiHeader — guida</a>
@@ -41,7 +43,7 @@
       <a href="?f=tei-model/text/README.md">Modello &lt;text&gt; — guida</a>
       <a href="?f=tei-model/text/model-text-diagramma.md">Modello &lt;text&gt; — diagramma</a>
       <h3>Validazione</h3>
-      <a href="?f=.github/workflows/README.md">Validazione (CI)</a>
+      <a href="https://github.com/luciano-longo77/castello-dell-anima-edizione/blob/main/.github/workflows/README.md" target="_blank" rel="noopener">Validazione (CI)</a>
       <a href="?f=Micro-commits/MC-1/tests/README.md">Suite di regressione (MC-1)</a>
       <a href="?f=Micro-commits/MC-2/tests/README.md">Suite di regressione (MC-2)</a>
       <h3>Vocabolario</h3>
@@ -64,13 +66,13 @@
 Platform.buildNav("docs");
 if(window.mermaid){try{mermaid.initialize({startOnLoad:false,securityLevel:"strict",theme:(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"default"});}catch(e){}}
 function renderMermaid(){if(window.mermaid){try{mermaid.run({querySelector:"#doc .mermaid"});}catch(e){}}}
-const KNOWN=[...document.querySelectorAll("#side a")].map(a=>decodeURIComponent(a.getAttribute("href").slice(3)));
+const KNOWN=[...document.querySelectorAll('#side a[href^="?f="]')].map(a=>decodeURIComponent(a.getAttribute("href").slice(3)));
 function currentF(){
   const p=new URLSearchParams(location.search); let f=p.get("f")||"README.md";
   return KNOWN.includes(f)?f:"README.md";
 }
 function markActive(f){
-  document.querySelectorAll("#side a").forEach(a=>{
+  document.querySelectorAll('#side a[href^="?f="]').forEach(a=>{
     a.classList.toggle("active", decodeURIComponent(a.getAttribute("href").slice(3))===f);
   });
 }
@@ -82,7 +84,7 @@ function load(){
   fetch("../"+f).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(t=>{
     doc.innerHTML=Platform.mdToHtml(t,f);
     renderMermaid();
-    if(location.hash){const el=document.getElementById(location.hash.slice(1)); if(el)el.scrollIntoView();}
+    if(location.hash){let id=location.hash.slice(1); try{id=decodeURIComponent(id);}catch(e){} const el=document.getElementById(id); if(el)el.scrollIntoView();}
   }).catch(e=>{doc.innerHTML='<p class="err">Impossibile caricare <code>'+f+'</code> ('+e.message+'). La piattaforma va servita via HTTP (GitHub Pages), non aperta da file://.</p>';});
 }
 window.addEventListener("popstate",load);

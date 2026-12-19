@@ -93,9 +93,10 @@ function inline(t,docDir){
       const r=resolvePath(docDir,pure);
       if(r===null){h=href;}
       else if(/\.md$/i.test(pure)){h="docs.html?f="+encodeURIComponent(r)+frag;}
+      else if(isDirLink(pure)){h=GH_TREE+r+frag; ext=true;} // Pages non elenca le cartelle: si aprono su GitHub
       else{h="../"+r+frag;}
     }
-    const tgt=ext&&!href.startsWith("#")?' target="_blank" rel="noopener"':'';
+    const tgt=ext&&!h.startsWith("#")?' target="_blank" rel="noopener"':'';
     return '<a href="'+h+'"'+tgt+'>'+txt+'</a>';
   });
   // bold (anche con corsivo annidato), poi corsivo
@@ -106,8 +107,17 @@ function inline(t,docDir){
   t=t.replace(/(\d+)/g,(m,i)=>'<code>'+esc(codes[+i])+'</code>');
   return t;
 }
+const GH_TREE="https://github.com/luciano-longo77/castello-dell-anima-edizione/tree/main/";
+// cartella = finisce con "/" o ultimo segmento senza estensione (GitHub reindirizza tree→blob per i file, es. LICENSE)
+function isDirLink(p){const seg=p.split("/").pop(); return seg===""||seg==="."||seg===".."||seg.indexOf(".")<0;}
+// id dei titoli come GitHub (github-slugger): testo reso, minuscole, via la punteggiatura, spazi → trattini
+function slug(html){
+  const txt=html.replace(/<[^>]*>/g,"").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,"&");
+  return txt.toLowerCase().replace(/[^\p{L}\p{M}\p{N}\p{Pc} -]/gu,"").replace(/ /g,"-");
+}
 function mdToHtml(src,docPath){
   const docDir=dirname(docPath||"");
+  const seen={};
   src=src.replace(/\r\n?/g,"\n");
   const lines=src.split("\n"); let out=[]; let i=0;
   const isTableSep=s=>/^\s*\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)+\|?\s*$/.test(s);
@@ -120,7 +130,9 @@ function mdToHtml(src,docPath){
       out.push('<pre><code>'+esc(buf.join("\n"))+'</code></pre>'); continue; }
     // heading
     const h=l.match(/^(#{1,6})\s+(.*)$/);
-    if(h){ const n=h[1].length; out.push('<h'+n+'>'+inline(h[2].trim(),docDir)+'</h'+n+'>'); i++; continue; }
+    if(h){ const n=h[1].length, body=inline(h[2].trim(),docDir);
+      const base=slug(inline(h[2].replace(/\s+#+\s*$/,"").trim(),docDir)), k=seen[base]||0; seen[base]=k+1;
+      out.push('<h'+n+' id="'+esc(k?base+"-"+k:base)+'">'+body+'</h'+n+'>'); i++; continue; }
     // hr
     if(/^\s*([-*_])(\s*\1){2,}\s*$/.test(l)){ out.push('<hr>'); i++; continue; }
     // table (riga con | seguita da separatore)

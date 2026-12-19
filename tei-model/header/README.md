@@ -191,7 +191,7 @@ e consultabili solo in modalità off-line autorizzata.
 ## Risorse
 
 - [Linee guida TEI P5](https://tei-c.org/release/doc/tei-p5-doc/it/html/)
-- [Scheda manoscritto](https://opac.comune.palermo.it) (Biblioteca Comunale di Palermo)
+- [Scheda manoscritto](https://librarsi.comune.palermo.it/it/catalogo/ricerca-avanzata) (Biblioteca Comunale di Palermo)
 
 ---
 
