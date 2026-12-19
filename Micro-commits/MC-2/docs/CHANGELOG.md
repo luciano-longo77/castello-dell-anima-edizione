@@ -7,7 +7,7 @@ BCP 2 Qq E 29).
 **Ambito MC-2:** capitoli **VI–X**, cc. **168r–183v** (32 facciate).
 **Stato:** capp. VI–X codificati e validati — **MC-2 completo**; cartulazione 168r–183v (32/32 facciate).
 
-Il formato segue [Keep a Changelog](https://keepachangelog.com/it/1.1.0/), adattato al modello a
+Il formato segue [Keep a Changelog](https://keepachangelog.com/it-IT/1.1.0/), adattato al modello a
 micro-commit FAIR. Le date corrispondono ai commit su `main`. Convenzioni di validazione:
 NFC → `xmllint` (ben formato, `--xinclude`) → `jing` contro `castello-anima-odd.rng` (in CI) →
 guardia puntatori → guardia apparato (retrace/varSeq/corr + cartulazione). La guardia **cartulazione**
