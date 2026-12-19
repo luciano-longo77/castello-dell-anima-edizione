@@ -116,6 +116,7 @@ function mdToHtml(src,docPath){
     // code fence
     const fence=l.match(/^\s{0,3}```\s*([\w-]*)\s*$/);
     if(fence){ i++; const buf=[]; while(i<lines.length&&!/^\s{0,3}```\s*$/.test(lines[i])){buf.push(lines[i]);i++;} i++;
+      if(fence[1].toLowerCase()==="mermaid"){ out.push('<pre class="mermaid">'+esc(buf.join("\n"))+'</pre>'); continue; }
       out.push('<pre><code>'+esc(buf.join("\n"))+'</code></pre>'); continue; }
     // heading
     const h=l.match(/^(#{1,6})\s+(.*)$/);

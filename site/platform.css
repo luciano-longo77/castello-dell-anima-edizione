@@ -101,6 +101,8 @@ pre.code .ln{display:inline-block;width:3em;color:var(--com);text-align:right;pa
 .md th{background:var(--side);font-weight:600}
 .md img{max-width:100%;height:auto;vertical-align:middle}
 .md hr{border:0;border-top:1px solid var(--rule);margin:1.4rem 0}
+.md .mermaid{margin:1.3rem 0;text-align:center;overflow-x:auto}
+.md .mermaid svg{max-width:100%;height:auto}
 .crumb{color:var(--muted);font-size:.85rem;margin:0 0 .6rem}
 
 footer.pfoot{border-top:1px solid var(--rule);margin-top:3rem;padding:1.6rem 0 2.6rem;color:var(--muted);font-size:.85rem}

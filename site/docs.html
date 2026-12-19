@@ -58,9 +58,12 @@
   <div class="wrap"><p>I documenti sono resi dai file <code>.md</code> reali del repository. In caso di divergenza fa fede il TEI conforme allo schema ODD. · <a href="index.html">Home</a></p></div>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.0/dist/mermaid.min.js"></script>
 <script src="platform.js"></script>
 <script>
 Platform.buildNav("docs");
+if(window.mermaid){try{mermaid.initialize({startOnLoad:false,securityLevel:"strict",theme:(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"default"});}catch(e){}}
+function renderMermaid(){if(window.mermaid){try{mermaid.run({querySelector:"#doc .mermaid"});}catch(e){}}}
 const KNOWN=[...document.querySelectorAll("#side a")].map(a=>decodeURIComponent(a.getAttribute("href").slice(3)));
 function currentF(){
   const p=new URLSearchParams(location.search); let f=p.get("f")||"README.md";
@@ -78,6 +81,7 @@ function load(){
   doc.textContent="Caricamento…";
   fetch("../"+f).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(t=>{
     doc.innerHTML=Platform.mdToHtml(t,f);
+    renderMermaid();
     if(location.hash){const el=document.getElementById(location.hash.slice(1)); if(el)el.scrollIntoView();}
   }).catch(e=>{doc.innerHTML='<p class="err">Impossibile caricare <code>'+f+'</code> ('+e.message+'). La piattaforma va servita via HTTP (GitHub Pages), non aperta da file://.</p>';});
 }
