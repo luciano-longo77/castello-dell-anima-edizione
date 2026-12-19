@@ -18,7 +18,7 @@
 - [5. Mappa della foliazione (carte 158r–168r)](#5-mappa-della-foliazione-carte-158r168r)
 ---
 
-## 1. Descrizione del micro‑commit
+## 1. Descrizione del micro-commit
 
 Il **Micro‑Commit 1** (MC1) comprende i **primi cinque capitoli** del **Libro III** del *Castello dell’anima*, trasmessi nel manoscritto autografo *2 Qq E 29* alle carte **158r–168r**.
 
@@ -49,23 +49,23 @@ Il micro‑commit comprende integralmente le carte:
 * **Carte:** 158r
 * **Contenuto:** Titolo del libro e paragrafi introduttivi.
 
-### Capitolo I - Disposizione lasciata dalla notte dello spirito
+### Capitolo I – Disposizione lasciata dalla notte dello spirito
 * **Carte:** 158r–159r 
 * **Paragrafi:** §§ 3–12 (10 paragrafi) 
 
-### Capitolo II - Silentio
+### Capitolo II – Silentio
 * **Carte:** 159v–162r
 * **Paragrafi:** §§ 13–33 (21 paragrafi)
 
-### Capitolo III - Oblivione / Sonno
+### Capitolo III – Oblivione / Sonno
 * **Carte:** 162r–164v 
 * **Paragrafi:** §§ 34–47 (14 paragrafi)
 
-### Capitolo IV - Scordanza
+### Capitolo IV – Scordanza
 * **Carte:** 164v–165v
 * **Paragrafi:** §§ 48–55 (8 paragrafi) 
 
-### Capitolo V - Indifferenza
+### Capitolo V – Indifferenza
 * **Carte:** 166r–168r
 * **Paragrafi:** §§ 56–72 (17 paragrafi)
 

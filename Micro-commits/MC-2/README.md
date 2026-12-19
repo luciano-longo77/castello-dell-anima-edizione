@@ -18,7 +18,7 @@
 - [5. Mappa della foliazione (carte 168r–183v)](#5-mappa-della-foliazione-carte-168r183v)
 ---
 
-## 1. Descrizione del micro‑commit
+## 1. Descrizione del micro-commit
 
 Il **Micro‑Commit 2** (MC2) comprende i **capitoli VI–X** del **Libro III** del *Castello dell’anima*, trasmessi nel manoscritto autografo *2 Qq E 29* alle carte **168r–183v**.
 
@@ -45,25 +45,25 @@ Il micro‑commit comprende integralmente le carte:
 
 > **Numerazione continua d’autrice.** I paragrafi corrono da §73 a §195 sull’intero MC‑2 e non si azzerano a inizio capitolo. L’autrice salta due numeri: **§§98–99** (cap. VI) e **§177** (cap. IX); i paragrafi effettivi sono **120**. Le carte condivise ai confini (179v fra VIII e IX, 182r fra IX e X) compaiono in entrambi i capitoli: il `<pb>` è reso nel capitolo dove la carta inizia. **168r** è inoltre la carta di confine con MC‑1.
 
-### Capitolo VI - Nudità dell'anima e bacio
+### Capitolo VI – Nudità dell'anima e bacio
 * **Carte:** 168r–172v
 * **Paragrafi:** §§ 73–107 (33 effettivi; saltati §§98–99)
 * **Due sezioni** (`div type="section"`): (a) *nudità* §§73–100; (b) *bacio* §§101–107.
 
-### Capitolo VII - Matrimonio spirituale
+### Capitolo VII – Matrimonio spirituale
 * **Carte:** 173r–175r
 * **Paragrafi:** §§ 108–131 (24)
 
-### Capitolo VIII - Cella secreta
+### Capitolo VIII – Cella secreta
 * **Carte:** 175v–179v
 * **Paragrafi:** §§ 132–160 (29)
 
-### Capitolo IX - Passaggio alla cella di Dio e solitudine
+### Capitolo IX – Passaggio alla cella di Dio e solitudine
 * **Carte:** 179v–182r
 * **Paragrafi:** §§ 161–182 (21 effettivi; saltato §177)
 * **Due sezioni** (`div type="section"`): (a) *passaggio* §§161–169; (b) *solitudine* §§170–182.
 
-### Capitolo X - Soggillo
+### Capitolo X – Soggillo
 * **Carte:** 182r–183v
 * **Paragrafi:** §§ 183–195 (13)
 

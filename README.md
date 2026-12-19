@@ -22,7 +22,7 @@
     - [Strutturazione del testo](#strutturazione-del-testo)
     - [Note filologiche](#note-filologiche)
   - [Analisi delle correzioni e aggiunte](#analisi-delle-correzioni-e-aggiunte)
-  - [Pubblicazione open access](#pubblicazione-open-access)
+  - [Pubblicazione open access](#pubblicazione-open-access-archiviazione-e-citazione)
 - [Workflow TEI](#workflow-tei)
 - [Conclusione](#conclusione)
 - [Struttura del repository](#struttura-del-repository)
