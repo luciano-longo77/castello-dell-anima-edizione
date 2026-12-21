@@ -2,9 +2,9 @@
 
 Revisione del livello interpretativo (`reg`): le `reg` assolvono **due funzioni distinte**, qui separate per la verifica ecdotica (regola «lezione = interpretativa»; la forma d'autrice resta sempre in `orig`, nessun `sic`/`corr`).
 
-- **Normalizzazioni grafiche** (reversibili, non toccano la sostanza): **299** casi - accenti di servizio (à→a, ò→o, hò→ho, hà→a, fà→fa, sò→so, nò→no, stà→sta), maiuscole (Divina→divina, Mar→mar…), separazione/univerbazione ed elisione (de'i→dei, in nanzi→innanzi).
-- **Abbreviazioni sciolte** (`abbr`/`expan`): **21** casi (dunq(ue)→dunque, d(etto)→detto…).
-- **Lezioni sostanziali** (la `reg` corregge o aggiunge testo): **37** casi, sotto per capitolo e §. Colonna *tipo* = ipotesi automatica, da rifinire a mano.
+- **Normalizzazioni grafiche** (reversibili, non toccano la sostanza): **347** casi - accenti di servizio (à→a, ò→o, hò→ho, hà→a, fà→fa, sò→so, nò→no, stà→sta), maiuscole (Divina→divina, Mar→mar…), separazione/univerbazione ed elisione (de'i→dei, in nanzi→innanzi).
+- **Abbreviazioni sciolte** (`abbr`/`expan`): **23** casi (dunq(ue)→dunque, d(etto)→detto…).
+- **Lezioni sostanziali** (la `reg` corregge o aggiunge testo): **46** casi, sotto per capitolo e §. Colonna *tipo* = ipotesi automatica, da rifinire a mano.
 
 ## Cap. VI - 2 lezioni sostanziali
 
@@ -62,3 +62,16 @@ _(nessuna: solo normalizzazioni grafiche)_
 | 179 | vedre | vedere | refuso/lettera |
 | 181 | congirasse | congiorasse | lezione diversa |
 
+## Cap. X - 9 lezioni sostanziali
+
+| § | diplomatica (`orig`) | interpretativa (`reg`) | tipo |
+|---|----------------------|------------------------|------|
+| 183 | E | O | lezione diversa |
+| 183 | coi | voi | refuso/lettera |
+| 184 | congiungere | congiongere | vocalismo (forma non standard, da riscontrare) |
+| 185 | poni | trovi | lezione diversa |
+| 188 | svegliare | svegliate | accordo/desinenza |
+| 189 | gloria | gratia | lezione diversa |
+| 190 | andano | andamo | accordo/desinenza |
+| 190 | guardano | guardamo | accordo/desinenza |
+| 190 | anche | onde | lezione diversa |

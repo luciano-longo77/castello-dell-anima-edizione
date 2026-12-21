@@ -30,14 +30,14 @@ In caso di divergenza fa fede il TEI conforme allo schema ODD in `data/`; questi
 | [`Header-README.md`](Header-README.md) | **Guida al `teiHeader`.** Che cosa contiene e come è organizzato (`fileDesc`/`encodingDesc`/`profileDesc`/`revisionDesc`); tag set core, vocabolario controllato degli stati e fonti; validazione e schema. |
 | [`teiText-README.md`](teiText-README.md) | **Guida al `<text>`.** Come è codificato il testo trascritto (`castello-anima-text.xml`): struttura `div`/`head`/`argument`/`p`/`pb`/`lb`/`fw` (con `div type="section"` per i capitoli a doppia rubrica, VI e IX), trascrizione a due livelli con `<choice>`, apparato genetico, `term/@ref` agli stati e intertesto; complementare di `Header-README.md`. |
 | [`Autorita-editoriali.md`](Autorita-editoriali.md) | **Mappa delle autorità editoriali.** Lo *statuto* di ogni marcatura — dato materiale / trascrizione / interpretazione / costituzione / annotazione; i cinque livelli di autorità; il prospetto elemento→statuto→`@resp`; stati genetici ≠ testimoni e Tc = costituzione editoriale; validazione tecnica ≠ filologica. |
-| [`Decisioni-editoriali.md`](Decisioni-editoriali.md) | **Registro delle decisioni editoriali** (*Editorial Decision Log*). Le scelte sostanziali del MC2 con motivazione e luogo (§): regola «lezione = interpretativa» (37 lezioni sostanziali, cfr. `censimento-reg.md`), normalizzazione tacita degli accenti, soggillo→#matrimonio-spirituale, le due letture verificate sull'autografo (§192 *siane*, §183 *restano fuor di*). |
+| [`Decisioni-editoriali.md`](Decisioni-editoriali.md) | **Registro delle decisioni editoriali** (*Editorial Decision Log*). Le scelte sostanziali del MC2 con motivazione e luogo (§): regola «lezione = interpretativa» (46 lezioni sostanziali, cfr. `censimento-reg.md`), normalizzazione tacita degli accenti, soggillo→#matrimonio-spirituale, le due letture verificate sull'autografo (§192 *siane*, §183 *restano fuor di*). |
 
 ### Documenti di supporto già presenti
 
 | File | Ruolo |
 |---|---|
 | [`Nota-al-testo.md`](Nota-al-testo.md) | criteri di trascrizione e costituzione del testo (prosa dell'`editorialDecl`) |
-| [`censimento-reg.md`](censimento-reg.md) | censimento delle `reg`: normalizzazioni grafiche vs 37 lezioni sostanziali |
+| [`censimento-reg.md`](censimento-reg.md) | censimento delle `reg`: normalizzazioni grafiche vs 46 lezioni sostanziali |
 | [`CHANGELOG.md`](CHANGELOG.md) · [`CHANGELOG-auto.md`](CHANGELOG-auto.md) | registro curato delle modifiche · registro tecnico automatico (fatti dall'XML) |
 
 ## Il modello in breve (comune ai documenti)

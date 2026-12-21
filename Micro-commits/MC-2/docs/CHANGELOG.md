@@ -14,6 +14,10 @@ guardia puntatori → guardia apparato (retrace/varSeq/corr + cartulazione). La 
 resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate atteso «MC incompleto».
 
 ---
+## [2026-12-21] - censimento esteso al cap. X
+### Changed
+- `censimento-reg.md`: aggiunta la sezione del **cap. X** (9 lezioni sostanziali) e aggiornati i totali di MC-2. Il livello interpretativo conta **393** `orig`/`reg` (di cui **347** normalizzazioni grafiche e **46** lezioni sostanziali) e **23** `abbr`/`expan`. Allineati ai nuovi totali anche `Introduzione-III,6-10.md`, `Decisioni-editoriali.md`, `Nota-al-testo.md` e `README.md`.
+
 ## [2026-12-13] - cap. X: MC-2 completo
 ### Added
 - **Cap. X** «Capitolo decimo» - «Si tratta del soggillo, che Dio pone all'anima doppo sposatosela
