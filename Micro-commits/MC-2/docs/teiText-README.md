@@ -65,7 +65,7 @@ In MC‑2 il `<body>` contiene il **Libro III, capp. VI–X** (non c’è proemi
 ## Layer 1 — filologico-grafico
 
 ### Trascrizione a due livelli (`<choice>`)
-La lezione diplomatica e la sua regolarizzazione coesistono, senza che l’una sostituisca l’altra (in MC‑2 se ne contano **866** coppie: **843** `orig`/`reg`, **23** `abbr`/`expan`, **0** `sic`/`corr`). Le `reg` assolvono due funzioni distinte — normalizzazioni grafiche reversibili e **lezioni sostanziali** (regola «lezione = interpretativa») — censite in [`censimento-reg.md`](censimento-reg.md).
+La lezione diplomatica e la sua regolarizzazione coesistono, senza che l’una sostituisca l’altra (in MC‑2 se ne contano **872** coppie: **849** `orig`/`reg`, **23** `abbr`/`expan`, **0** `sic`/`corr`). Le `reg` assolvono due funzioni distinte — normalizzazioni grafiche reversibili e **lezioni sostanziali** (regola «lezione = interpretativa») — censite in [`censimento-reg.md`](censimento-reg.md).
 
 ```xml
 <choice><orig>à</orig><reg resp="#editor">a</reg></choice>

@@ -3,6 +3,10 @@
 Registro **tecnico, generato automaticamente** dall'XML a ogni aggiornamento: elenca in modo esaustivo le variazioni strutturali (capitoli, paragrafi, carte, conteggi di elementi). Non sostituisce `CHANGELOG.md` curato a mano, che aggiunge le motivazioni ecdotiche; serve a garantire che nessun cambiamento sfugga.
 
 ## [2026-12-21] — fatti (auto)
+- **Cap. 6** — elementi: choice +4 (→284), orig +4 (→275), reg +4 (→275), supplied -2 (→15).
+- **Cap. 7** — elementi: add +1 (→12), app +1 (→18), choice +2 (→125), del +1 (→12), lem +1 (→18), orig +2 (→122), rdg +1 (→18), reg +2 (→122), subst +1 (→6).
+
+## [2026-12-21] — fatti (auto)
 - **Cap. 6** — elementi: choice +167 (→280), orig +167 (→271), reg +167 (→271).
 - **Cap. 7** — elementi: choice +68 (→123), orig +68 (→120), reg +68 (→120).
 - **Cap. 8** — elementi: choice +127 (→228), orig +127 (→222), reg +127 (→222).

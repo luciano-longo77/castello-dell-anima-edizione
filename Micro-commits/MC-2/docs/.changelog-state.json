@@ -54,9 +54,9 @@
         "172v"
       ],
       "elements": {
-        "choice": 280,
-        "orig": 271,
-        "reg": 271,
+        "choice": 284,
+        "orig": 275,
+        "reg": 275,
         "abbr": 9,
         "expan": 9,
         "sic": 0,
@@ -68,7 +68,7 @@
         "add": 18,
         "subst": 6,
         "retrace": 6,
-        "supplied": 17,
+        "supplied": 15,
         "gap": 7,
         "unclear": 7,
         "quote": 0,
@@ -118,19 +118,19 @@
         "175r"
       ],
       "elements": {
-        "choice": 123,
-        "orig": 120,
-        "reg": 120,
+        "choice": 125,
+        "orig": 122,
+        "reg": 122,
         "abbr": 3,
         "expan": 3,
         "sic": 0,
         "corr": 0,
-        "app": 17,
-        "lem": 17,
-        "rdg": 17,
-        "del": 11,
-        "add": 11,
-        "subst": 5,
+        "app": 18,
+        "lem": 18,
+        "rdg": 18,
+        "del": 12,
+        "add": 12,
+        "subst": 6,
         "retrace": 2,
         "supplied": 0,
         "gap": 0,
@@ -333,6 +333,6 @@
     }
   },
   "xml_ids_text": 162,
-  "sha256_text": "5da5d1e8eb672c68",
+  "sha256_text": "e467c48184e0a47e",
   "sha256_header": "7688e24635bab9af"
 }

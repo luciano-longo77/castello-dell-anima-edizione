@@ -2,11 +2,11 @@
 
 Revisione del livello interpretativo (`reg`): le `reg` assolvono **due funzioni distinte**, qui separate per la verifica ecdotica (regola «lezione = interpretativa»; la forma d'autrice resta sempre in `orig`, nessun `sic`/`corr`).
 
-- **Normalizzazioni grafiche** (reversibili, non toccano la sostanza): **750** casi - accenti di servizio (à→a, ò→o, hò→ho, hà→a, fà→fa, sò→so, nò→no, stà→sta), maiuscole (Divina→divina, Mar→mar…), separazione/univerbazione ed elisione (de'i→dei, in nanzi→innanzi).
+- **Normalizzazioni grafiche** (reversibili, non toccano la sostanza): **754** casi - accenti di servizio (à→a, ò→o, hò→ho, hà→a, fà→fa, sò→so, nò→no, stà→sta), maiuscole (Divina→divina, Mar→mar…), separazione/univerbazione ed elisione (de'i→dei, in nanzi→innanzi).
 - **Abbreviazioni sciolte** (`abbr`/`expan`): **23** casi (dunq(ue)→dunque, d(etto)→detto…).
-- **Lezioni sostanziali** (la `reg` corregge o aggiunge testo): **46** casi, sotto per capitolo e §. Colonna *tipo* = ipotesi automatica, da rifinire a mano.
+- **Lezioni sostanziali** (la `reg` corregge o aggiunge testo): **95** casi, sotto per capitolo e §. Colonna *tipo* = ipotesi automatica, da rifinire a mano.
 
-## Cap. VI - 39 lezioni sostanziali
+## Cap. VI - 41 lezioni sostanziali
 
 | § | diplomatica (`orig`) | interpretativa (`reg`) | tipo |
 |---|----------------------|------------------------|------|
@@ -16,7 +16,6 @@ Revisione del livello interpretativo (`reg`): le `reg` assolvono **due funzioni 
 | 74 | distrurra | distrutta | refuso/lettera |
 | 74 | l’habiti | habiti | lezione diversa |
 | 76 | intendare | intendere | accordo/desinenza |
-| 76 | siamo | siano | accordo/desinenza |
 | 78 | od | ad | accordo/desinenza |
 | 78 | appatui | appanni | refuso/lettera |
 | 80 | anche | onde | lezione diversa |
@@ -49,6 +48,9 @@ Revisione del livello interpretativo (`reg`): le `reg` assolvono **due funzioni 
 | 106 | di | si | accordo/desinenza |
 | 106 | fa | a | lezione diversa |
 | 107 | ponetendo | pretendo | refuso/lettera |
+| 76 | ha | a | lezione diversa |
+| 85 | dll’amato | dell’amato | refuso/lettera |
+| 80 | per dene[··]l | perdere il | lezione diversa (in margine, su lacuna) |
 
 ## Cap. VII - 7 lezioni sostanziali
 
@@ -126,14 +128,26 @@ Revisione del livello interpretativo (`reg`): le `reg` assolvono **due funzioni 
 
 ---
 
-## Luoghi da marcare a mano (4) — attraversano un `<supplied>` o un `<pb>`
+## Secondo giro — riscontri sull'autografo recepiti
 
-La marcatura automatica `<choice>` non è applicabile dove la parola attraversa una lettera integrata (`<supplied>`) o un cambio di carta (`<pb>`): questi quattro luoghi restano da marcare a mano. A marcatura completata i totali diventano **752** grafiche, **95** lezioni sostanziali, **847** `orig`/`reg`, **870** `choice`.
+I tre luoghi che attraversavano un `<supplied>` e §76 *annichilatione* sono chiusi sul riscontro dell'autografo.
 
-| § | diplomatica (`orig`) | interpretativa (`reg`) | tipo | motivo |
-|---|----------------------|------------------------|------|--------|
-| 82 | ne | né | grafico (accento) | «ne» a cavallo di un `<supplied>` |
-| 87 | scegliera | sceglierà | grafico (accento) | «a» finale è `<supplied>` |
-| 80 | per denerl | perdere il | refuso/lettera | «r» di «denerl» è `<supplied>` |
-| 85 | dll'amato amato | dell'amato | refuso/lettera (ripetizione di richiamo) | a cavallo del `<pb>` 170r |
+**Nuove `reg` (grafiche), già incluse nei 754:**
+
+| § | diplomatica (`orig`) | interpretativa (`reg`) | tipo |
+|---|----------------------|------------------------|------|
+| 82 | [n]e (con `<supplied>`) | né | grafico (accento) |
+| 76 | immodo | in modo | separazione/univerbazione |
+| 126 | un'esser | un essere | apocope/elisione |
+| 97 | dubij | dubii | grafico (j/ii) |
+
+Inoltre §80 *per dene[··]l → perdere il* è ora marcata come **lezione sostanziale** (sopra, tab. cap. VI).
+
+**Luoghi non marcati** (restano come in autografo, nessuna `reg`): §87 *sceglier[a]* conserva l'«a» integrata (`<supplied>`); §76 *annichilatione* conserva il `<supplied reason="hole">` (deciso sull'autografo: buco, non cancellatura).
+
+**Correzioni di lettura al diplomatico** (la trascrizione diplomatica leggeva o correggeva male l'autografo: si corregge il testo, non è `reg`): §76 «i primi m[ez]zi [de]l male» (non «volo»), spazio fra le due aggiunte marginali «…bene | in questi tempi…», «immodo» (non «innodo»), «siano» (non «siamo»), tolto il «che» dopo «poiche»; §80 «di [·]ra[·]ti» e la lacuna di due lettere in «dene[··]l» (non «r» integrata), parola poi marcata come lezione («per dene[··]l» → perdere il, tab. cap. VI); §87 «pe[·]» (lacuna, non «r» integrata), «uni» prima di «inferno», «arrivati» (non «[?]rrivoti»), «siamo» (non «si»); §97 tolto il primo «senza dubij» (dittografia), con il «dubij» superstite marcato dubij/dubii; §118 prima stesura *liqueefatte*, con la «e» corretta in «i» → *liquiefatte* (in apparato genetico, entrambe le occorrenze); §129 «fiammieggiare» e «cossì»; §131 «consomatione»; §135 «sintimento»; §139 tolto «però»; §143 tolto «detto»; §152 «posesso» (due volte); §190 «adormentate».
+
+**Totali a riscontro chiuso:** **754** grafiche, **95** lezioni sostanziali, **849** `orig`/`reg`, **872** `choice` (+ **23** `abbr`/`expan`), **94** `app`/`lem`/`rdg`.
+
+**Tratti regionali — scheda chiusa.** Il controllo sui tratti che la diplomatica può aver normalizzato (dittongo -ie-, vocali tipo *consoma-*/*sinti-*, scempie ipercorrette tipo *posesso*/*adormentate*, *cossì*) è chiuso senza interventi: per tutti i **18** luoghi candidati l'edizione reca la stessa forma italiana dell'XML.
 
