@@ -11,6 +11,7 @@ A ogni `push`/`pull_request` che tocca i dati (`Micro-commits/**/data/**`), i mo
 | File | Nome | Quando parte |
 |---|---|---|
 | `validate.yml` | **Validate MC** | modifiche a `Micro-commits/**/data/**`, a `tei-model/**`, al workflow o agli script; avvio manuale (`workflow_dispatch`) |
+| `changelog.yml` | **Changelog (fatti automatici)** | push che toccano `data/castello-anima-text.xml` o `TEI-Header.xml` di un MC non depositato; avvio manuale |
 
 Per ogni `Micro-commits/*/data/castello-anima-text.xml`, in sequenza:
 
@@ -46,6 +47,23 @@ cui quel micro-commit è stato validato e pubblicato: è parte della release, no
 accidentale. La CI valida sempre ogni testo **contro l'RNG che sta nella sua stessa cartella**, così
 un MC già rilasciato resta riproducibile anche se lo schema evolve in un MC successivo. Lo schema è
 generato dall'ODD (`castello-anima-odd.odd` → `.rng`); l'ODD è la fonte normativa.
+
+## Log dei fatti automatici (`changelog.yml`)
+
+Il workflow **Changelog (fatti automatici)** estrae con `tool/changelog.py` i «fatti» strutturali
+dell'XML (capitoli, paragrafi, carte, conteggi di elementi) e li scrive nel **riepilogo del run**,
+come promemoria di controllo. È di **sola lettura**: non committa e non fa push. I **micro-commit già
+depositati** (oggi `MC-1`) sono esclusi dal ciclo (variabile `DEPOSITATI` nel workflow).
+
+I file del log automatico — `docs/CHANGELOG-auto.md` e `docs/.changelog-state.json` — li aggiorna
+**chi prepara il commit**, lanciando in locale e includendoli nel commit:
+
+```bash
+python3.13 Micro-commits/MC-<n>/tool/changelog.py update Micro-commits/MC-<n>
+```
+
+`CHANGELOG-auto.md` è il registro **tecnico generato**: non sostituisce `CHANGELOG.md`, curato a mano
+con le motivazioni ecdotiche.
 
 ## Eseguire la validazione in locale (prima di committare)
 ```bash

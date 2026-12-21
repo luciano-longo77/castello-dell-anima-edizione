@@ -2,6 +2,13 @@
 
 Registro **tecnico, generato automaticamente** dall'XML a ogni aggiornamento: elenca in modo esaustivo le variazioni strutturali (capitoli, paragrafi, carte, conteggi di elementi). Non sostituisce `CHANGELOG.md` curato a mano, che aggiunge le motivazioni ecdotiche; serve a garantire che nessun cambiamento sfugga.
 
+## [2026-12-21] — fatti (auto)
+- **Cap. 6** — elementi: choice +167 (→280), orig +167 (→271), reg +167 (→271).
+- **Cap. 7** — elementi: choice +68 (→123), orig +68 (→120), reg +68 (→120).
+- **Cap. 8** — elementi: choice +127 (→228), orig +127 (→222), reg +127 (→222).
+- **Cap. 9** — elementi: choice +56 (→144), orig +56 (→141), reg +56 (→141).
+- **Cap. 10** — elementi: choice +32 (→91), orig +32 (→89), reg +32 (→89).
+
 ## [2026-12-13] — fatti (auto)
 - `TEI-Header.xml` modificato (sha 49860160a41dea00→7688e24635bab9af).
 

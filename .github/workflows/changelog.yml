@@ -1,14 +1,18 @@
 name: Changelog (fatti automatici)
 
-# A ogni push su main che tocca il testo o l'header di un MC, estrae i "fatti"
-# dall'XML (tool/changelog.py), li confronta con lo stato precedente e:
-#  - scrive il delta completo nel Summary del run (sempre visibile);
-#  - aggiorna Micro-commits/MC-*/docs/CHANGELOG-auto.md e .changelog-state.json
-#    e li committa con [skip ci] (nessun loop: il commit tocca solo docs/).
-# NON tocca il CHANGELOG.md curato a mano: quello resta all'editore per le note ecdotiche.
+# A ogni push su main che tocca il testo o l'header di un MC NON ancora depositato,
+# estrae i "fatti" strutturali dall'XML (tool/changelog.py) e li scrive nel riepilogo
+# del run (Summary), come promemoria di controllo. È un'esecuzione di SOLA LETTURA:
+#   - NON committa e NON fa push (permessi: contents: read);
+#   - NON tocca né CHANGELOG.md (curato a mano) né CHANGELOG-auto.md.
+# I MC già DEPOSITATI (immutabili) sono esclusi dal ciclo: elencarne le sigle nella
+# variabile DEPOSITATI del passo sotto (oggi: MC-1).
+# I file del log automatico — docs/CHANGELOG-auto.md e docs/.changelog-state.json — li
+# aggiorna CHI PREPARA IL COMMIT, lanciando in locale (e includendoli nel commit):
+#   python3.13 Micro-commits/MC-<n>/tool/changelog.py update Micro-commits/MC-<n>
 
 on:
-  workflow_dispatch: {}          # esecuzione manuale dalla scheda Actions (per provarla)
+  workflow_dispatch: {}
   push:
     branches: [ main ]
     paths:
@@ -17,41 +21,29 @@ on:
       - "Micro-commits/MC-2/tool/changelog.py"
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   changelog:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-        with:
-          fetch-depth: 0
       - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
       - name: Installa lxml
         run: pip install lxml
-      - name: Estrai i fatti e aggiorna il log automatico
+      - name: Estrai i fatti (solo riepilogo, niente commit)
         run: |
           set -euo pipefail
+          # MC già depositati (immutabili): esclusi dal ciclo. Aggiungere qui la sigla a deposito avvenuto.
+          DEPOSITATI="MC-1"
           for mc in Micro-commits/MC-*; do
+            name=$(basename "$mc")
+            case " $DEPOSITATI " in *" $name "*) echo "salto $name (depositato)"; continue ;; esac
             [ -f "$mc/data/castello-anima-text.xml" ] || continue
             echo "### $mc" >> "$GITHUB_STEP_SUMMARY"
             echo '```' >> "$GITHUB_STEP_SUMMARY"
-            python3 Micro-commits/MC-2/tool/changelog.py update "$mc" | tee -a "$GITHUB_STEP_SUMMARY"
+            python3 Micro-commits/MC-2/tool/changelog.py update "$mc" --dry | tee -a "$GITHUB_STEP_SUMMARY"
             echo '```' >> "$GITHUB_STEP_SUMMARY"
           done
-      - name: Committa il log-fatti se cambiato
-        run: |
-          set -euo pipefail
-          paths="Micro-commits/*/docs/CHANGELOG-auto.md Micro-commits/*/docs/.changelog-state.json"
-          if [ -n "$(git status --porcelain -- $paths)" ]; then
-            git config user.name "changelog-bot"
-            git config user.email "noreply@users.noreply.github.com"
-            git add -- $paths
-            git commit -m "docs(changelog): aggiorna i fatti automatici [skip ci]"
-            git push
-            echo "Log-fatti aggiornato e committato." >> "$GITHUB_STEP_SUMMARY"
-          else
-            echo "Nessuna variazione nei fatti: niente da committare." >> "$GITHUB_STEP_SUMMARY"
-          fi
