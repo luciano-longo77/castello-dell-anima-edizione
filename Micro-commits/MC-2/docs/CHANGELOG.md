@@ -14,6 +14,14 @@ guardia puntatori → guardia apparato (retrace/varSeq/corr + cartulazione). La 
 resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate atteso «MC incompleto».
 
 ---
+## [2026-12-21] - popover dell'apparato: riga che nomina l'operazione genetica
+### Changed
+- **`data/release/xslt/castello-anima.xsl`** (solo MC-2: l'XSL di MC-1 è un file distinto e **non** è toccato): il popover dell'apparato genetico ora apre con una **riga che nomina l'operazione**, ricavata dalla codifica — *Aggiunta* con la posizione da `@place` (interlinea superiore/inferiore, margine destro/sinistro/inferiore), *Cancellatura* (e *Cancellatura di lettere illeggibili* se contiene `gap`/`unclear`), *Sostituzione (cancellatura e aggiunta)* per `subst`, *Ripasso* per `retrace`; in ogni caso **mano e inchiostro** da `@hand` secondo le `handNote` della testata (es. «prima mano» per `#ink_1`, «inchiostro tardivo, più scuro» per `#ink_3-dark`). Se l'operazione contiene `supplied` o `gap` si aggiunge «integrazione editoriale per lacuna» o «lettere illeggibili cancellate».
+- Verificato su cinque popover reali: **§76** (aggiunta marginale con «per» in interlinea e cancellatura illeggibile), **§118** (sostituzione *e→i*), **§129** (cancellatura di prima mano), **§82** (aggiunta in interlinea superiore), e il **ripasso** (retrace, p. es. §92/§135).
+- Nessuna modifica ai dati: `castello-anima-text.xml` e il master invariati. Rigenerati `castello-anima-lettura.html` e `SHA256SUMS.txt`.
+### Note
+- Le etichette di mano/inchiostro sintetizzano le `handNote` della testata (`handDesc`); per pilotarle da un campo esplicito basterebbe aggiungere un `<label>` a ciascuna `handNote` e leggerlo dall'XSL.
+
 ## [2026-12-21] - ultimi due riscontri: perciò univerbato, annichilatione ricodificata
 ### Changed
 - **§149 *perciò*** (cap. VIII, c. 177v): era una separazione `<choice><orig>per ciò</orig><reg>perciò</reg></choice>`, ma è una sola parola spezzata a fine riga; tolta la `choice` e codificato `per<lb break="no"/>ciò` (lo spazio nella diplomatica era un refuso). Una normalizzazione grafica in meno.

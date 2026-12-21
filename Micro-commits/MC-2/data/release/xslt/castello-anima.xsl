@@ -305,12 +305,70 @@
         >Ms.: «<xsl:value-of select="normalize-space(tei:sic)"/>» → Testo: «<xsl:value-of select="normalize-space(tei:corr)"/>»</span></span>
   </xsl:template>
 
+  <!-- etichette del popover: mano/inchiostro (sintesi delle handNote della testata) e posizione (@place) -->
+  <xsl:template name="hand-label">
+    <xsl:param name="h"/>
+    <xsl:variable name="id" select="translate($h,'#','')"/>
+    <xsl:choose>
+      <xsl:when test="$id='ink_1'">prima mano</xsl:when>
+      <xsl:when test="$id='ink_2'">mano autografa, seconda campagna a inchiostro</xsl:when>
+      <xsl:when test="$id='ink_3-dark'">inchiostro tardivo, più scuro</xsl:when>
+      <xsl:when test="$id='pencil_1'">matita, fase tardiva</xsl:when>
+      <xsl:when test="$id='ink_4-external'">mano esterna</xsl:when>
+      <xsl:otherwise><xsl:value-of select="$id"/></xsl:otherwise>
+    </xsl:choose>
+  </xsl:template>
+
+  <xsl:template name="place-label">
+    <xsl:param name="pl"/>
+    <xsl:choose>
+      <xsl:when test="$pl='supralinear'">in interlinea superiore</xsl:when>
+      <xsl:when test="$pl='sublinear' or $pl='infralinear'">in interlinea inferiore</xsl:when>
+      <xsl:when test="$pl='margin-right'">in margine destro</xsl:when>
+      <xsl:when test="$pl='margin-left'">in margine sinistro</xsl:when>
+      <xsl:when test="$pl='margin'">in margine</xsl:when>
+      <xsl:when test="$pl='bottom'">in margine inferiore</xsl:when>
+      <xsl:otherwise/>
+    </xsl:choose>
+  </xsl:template>
+
+  <!-- riga-operazione del popover: ricava l'operazione genetica dalla codifica -->
+  <xsl:template name="gen-op">
+    <xsl:variable name="subst" select=".//tei:subst"/>
+    <xsl:variable name="add" select=".//tei:add"/>
+    <xsl:variable name="del" select=".//tei:del"/>
+    <xsl:choose>
+      <xsl:when test="$subst">
+        <xsl:text>Sostituzione (cancellatura e aggiunta)</xsl:text>
+        <xsl:variable name="h" select="($subst//tei:add/@hand | $subst//tei:del/@hand)[1]"/>
+        <xsl:if test="$h"><xsl:text> — </xsl:text><xsl:call-template name="hand-label"><xsl:with-param name="h" select="string($h)"/></xsl:call-template></xsl:if>
+      </xsl:when>
+      <xsl:when test="$add">
+        <xsl:text>Aggiunta</xsl:text>
+        <xsl:variable name="pl"><xsl:call-template name="place-label"><xsl:with-param name="pl" select="string($add[1]/@place)"/></xsl:call-template></xsl:variable>
+        <xsl:if test="normalize-space($pl)!=''"><xsl:text> </xsl:text><xsl:value-of select="$pl"/></xsl:if>
+        <xsl:if test="$add[1]/@hand"><xsl:text> — </xsl:text><xsl:call-template name="hand-label"><xsl:with-param name="h" select="string($add[1]/@hand)"/></xsl:call-template></xsl:if>
+      </xsl:when>
+      <xsl:when test="$del">
+        <xsl:choose>
+          <xsl:when test="$del[.//tei:gap or .//tei:unclear]"><xsl:text>Cancellatura di lettere illeggibili</xsl:text></xsl:when>
+          <xsl:otherwise><xsl:text>Cancellatura</xsl:text></xsl:otherwise>
+        </xsl:choose>
+        <xsl:if test="$del[1]/@hand"><xsl:text> — </xsl:text><xsl:call-template name="hand-label"><xsl:with-param name="h" select="string($del[1]/@hand)"/></xsl:call-template></xsl:if>
+      </xsl:when>
+      <xsl:otherwise><xsl:text>Variante di prima stesura</xsl:text></xsl:otherwise>
+    </xsl:choose>
+    <xsl:if test="$add and $del[.//tei:gap or .//tei:unclear]"><xsl:text>; con lettere illeggibili cancellate</xsl:text></xsl:if>
+    <xsl:if test="$add[string(@place)='supralinear'] and string($add[1]/@place)!='supralinear'"><xsl:text>; con aggiunta in interlinea superiore</xsl:text></xsl:if>
+    <xsl:if test=".//tei:supplied"><xsl:text>; integrazione editoriale per lacuna</xsl:text></xsl:if>
+  </xsl:template>
+
   <!-- ===================== APPARATO GENETICO: marcatore in-testo ===================== -->
   <xsl:template match="tei:app">
     <span class="lemwrap"><xsl:apply-templates select="tei:lem/node()"/><xsl:if test="tei:rdg"
       ><sup class="appmark trg" tabindex="0"><xsl:value-of select="count(preceding::tei:app)+1"/><span
           class="pc" hidden="hidden"><b>Apparato genetico · §<xsl:value-of
-              select="ancestor::tei:p/@n"/></b>Testo (Tc): <i><xsl:apply-templates
+              select="ancestor::tei:p/@n"/></b><span class="genop"><xsl:call-template name="gen-op"/></span>Testo (Tc): <i><xsl:apply-templates
               select="tei:lem/node()" mode="plain"/></i><br/>Stato genetico (Tb0): <span
               class="gen-state"><xsl:apply-templates select="tei:rdg/node()"/></span></span></sup></xsl:if></span>
   </xsl:template>
@@ -337,8 +395,7 @@
   <xsl:template match="tei:del"><del class="del"><xsl:apply-templates/></del></xsl:template>
   <xsl:template match="tei:add"><span class="add" title="aggiunta"><xsl:apply-templates/></span></xsl:template>
   <xsl:template match="tei:subst"><xsl:apply-templates/></xsl:template>
-  <xsl:template match="tei:retrace"><span class="retrace"
-      title="rivergatura: ripasso a inchiostro, testo invariato"><xsl:apply-templates/></span></xsl:template>
+  <xsl:template match="tei:retrace"><span class="retrace"><xsl:attribute name="title"><xsl:text>Ripasso (rivergatura), testo invariato — </xsl:text><xsl:call-template name="hand-label"><xsl:with-param name="h" select="string(@hand)"/></xsl:call-template></xsl:attribute><xsl:apply-templates/></span></xsl:template>
   <xsl:template match="tei:gap"><span class="gap" title="guasto: illeggibile">⟨…⟩</span></xsl:template>
   <xsl:template match="tei:unclear"><span class="unclear" title="lettura incerta"><xsl:apply-templates/></span></xsl:template>
   <xsl:template match="tei:supplied"><span class="supplied"
@@ -520,6 +577,7 @@ body.show-stati .term:hover{background:var(--term-b)}
 .popover b{color:var(--accent2);font-size:.82em;font-variant:small-caps;letter-spacing:.03em;
   display:block;margin-bottom:.3rem}
 .popover i{color:var(--accent)}
+.popover .genop{display:block;margin:-.1rem 0 .4rem;font-weight:600;color:var(--fg);font-size:.86em}
 .popover .del{color:var(--del)} .popover .add{background:var(--add)}
 /* ricerca */
 .search-wrap{display:inline-flex;align-items:center;gap:.3rem}
