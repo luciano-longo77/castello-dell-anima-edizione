@@ -1,5 +1,5 @@
-65f289b9aebbbe5648619bf9ccebb2957b0504956b888716796c950389e1b9d1  castello-anima-MC2-completed.xml
-06319c82ac0de4f5d43ef9010abe3c8ad32b20b6cacb0b6e84a1d9cc3000a0fd  ../../output/castello-anima-lettura.html
+47524f7d5e93e786a1b76f534ff980126d2f02312ca6c6affdd9e4d21bbfcb1c  castello-anima-MC2-completed.xml
+534eca7f49fbcd12b3ab0f6c3a011d09bacb196dbe9f75e8a1db56243ef47c60  ../../output/castello-anima-lettura.html
 e2d8945c6666097d51a914e7b6dcb9d25d59ab497af71d8eb19454d1a0e0f057  ../../output/castello-anima-teiHeader.html
 a0d6d083db75b1a960810e209e4a8499214a780aa5ec1d6399beae7e728f20b5  ../../output/teiHeader_viewer.html
 f84d01cdbf32134d297cb584d7115007f4ea349db50cc928946502f127af4483  ../../output/cartulazione/schema-carte.html

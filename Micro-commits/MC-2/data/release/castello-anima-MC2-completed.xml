@@ -2097,11 +2097,11 @@
                      <orig>à</orig>
                      <reg resp="#editor">a</reg>
                   </choice><lb/>pieno della futura gloria, <choice><orig>poiche</orig><reg resp="#editor">poiché</reg></choice> vive l’anima in una vita di Dio,
-                  tal<lb break="no"/>mente, che può dire con San Paolo Nico <cit>
-                     <quote xml:lang="lat">ego sed non ego, vivit ve<lb break="no"/>ro in me
+                  tal<lb break="no"/>mente, che può dire con San Paolo <cit>
+                     <quote xml:lang="lat">Nico ego sed non ego, nimis ve<lb break="no"/>ro in me
                         Christus</quote>
                      <bibl corresp="#bible-vulgate">Gal 2,20</bibl>
-                  </cit>. Da questa hora in poi resta l’anima con sicurtà,<lb/>data dallo suo sposo,
+                  </cit><note type="source" place="foot" resp="#editor">Teresa cita a memoria, in forma deformata, Gal 2,20; la Vulgata legge «Vivo autem, iam non ego: vivit vero in me Christus».</note>. Da questa hora in poi resta l’anima con sicurtà,<lb/>data dallo suo sposo,
                   che mai più si separerà ella di Dio, a Dio dà <choice><orig>Lei</orig><reg resp="#editor">lei</reg></choice>, e<lb/>questo <choice><orig>con parerci</orig><reg resp="#editor">conparerci</reg></choice> cosa
                   impossibile, <choice><orig>poiche</orig><reg resp="#editor">poiché</reg></choice> conosce, che non è più separabi<lb break="no"/>le, essendo ella <app>
                      <lem wit="#txt-c"><add hand="#ink_1" resp="#s-teresa" place="supralinear">come</add></lem>

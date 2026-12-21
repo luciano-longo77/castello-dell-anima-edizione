@@ -138,7 +138,7 @@
         "quote": 2,
         "bibl": 1,
         "foreign": 0,
-        "note": 5,
+        "note": 6,
         "pb": 5,
         "fw": 5,
         "lb": 151,
@@ -333,6 +333,6 @@
     }
   },
   "xml_ids_text": 162,
-  "sha256_text": "ef497897d7b74a10",
+  "sha256_text": "aa88382f20774856",
   "sha256_header": "7688e24635bab9af"
 }

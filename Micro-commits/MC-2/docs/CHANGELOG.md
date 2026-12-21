@@ -14,6 +14,13 @@ guardia puntatori → guardia apparato (retrace/varSeq/corr + cartulazione). La 
 resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate atteso «MC incompleto».
 
 ---
+## [2026-12-21] - §114: citazione di Gal 2,20 riletta sull'autografo
+### Changed
+- **§114** (cap. VII, c. 173v): riscontro sull'autografo, che legge «può dire con San Paolo Nico ego sed non ego, nimis ve/ro in me Christus». «Nico» entra nel `<quote>`, cioè la citazione comincia con «Nico ego sed non ego» e «San Paolo» resta fuori. Nel `<quote>` *vivit* diventa **«nimis»** (`nimis ve<lb break="no"/>ro`), senza `choice`: è la lezione d'autrice e vale in tutti e due i livelli. Il `<bibl>` Gal 2,20 resta.
+- Aggiunta una **nota di fonte** dopo il `</cit>`, sul modello di MC-1 (`<note type="source" place="foot">`, senza `@n`), con `resp="#editor"`: Teresa cita a memoria, in forma deformata; la Vulgata legge «Vivo autem, iam non ego: vivit vero in me Christus». Le note materiali e la loro numerazione non cambiano.
+- **Conteggi**: `choice` e apparato invariati; `<note>` da 16 a **17** (16 materiali + 1 di fonte).
+- Rigenerati il master di release, `castello-anima-lettura.html` e `SHA256SUMS.txt` (cambiano solo le righe del master e della lettura); aggiornato `Decisioni-editoriali.md` §2.
+
 ## [2026-12-21] - popover dell'apparato: riga che nomina l'operazione genetica
 ### Changed
 - **`data/release/xslt/castello-anima.xsl`** (solo MC-2: l'XSL di MC-1 è un file distinto e **non** è toccato): il popover dell'apparato genetico ora apre con una **riga che nomina l'operazione**, ricavata dalla codifica — *Aggiunta* con la posizione da `@place` (interlinea superiore/inferiore, margine destro/sinistro/inferiore), *Cancellatura* (e *Cancellatura di lettere illeggibili* se contiene `gap`/`unclear`), *Sostituzione (cancellatura e aggiunta)* per `subst`, *Ripasso* per `retrace`; in ogni caso **mano e inchiostro** da `@hand` secondo le `handNote` della testata (es. «prima mano» per `#ink_1`, «inchiostro tardivo, più scuro» per `#ink_3-dark`). Se l'operazione contiene `supplied` o `gap` si aggiunge «integrazione editoriale per lacuna» o «lettere illeggibili cancellate».
