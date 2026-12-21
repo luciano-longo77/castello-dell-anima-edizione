@@ -90,7 +90,7 @@
                            stessa</rdg>
                      </app>
                      <app>
-                        <lem wit="#txt-c"><add hand="#ink_3-dark" resp="#s-teresa" place="margin-right">ciò è l’anni<supplied reason="hole" resp="#editor" cert="medium">chi</supplied>latione che<lb/>fece in Dio,<lb/>ma
+                        <lem wit="#txt-c"><add hand="#ink_3-dark" resp="#s-teresa" place="margin-right">ciò è <add hand="#ink_3-dark" resp="#s-teresa" place="supralinear">per</add> l’annic<del hand="#ink_3-dark" resp="#s-teresa"><gap reason="illegible" quantity="1" unit="char"/></del>hilatione che<lb/>fece in Dio,<lb/>ma
                               non<lb/><choice><orig>perche</orig><reg resp="#editor">perché</reg></choice> in<lb/>lei non re<lb break="no"/>sti il fomi<lb break="no"/>to del pec<lb break="no"/>cato se be<lb break="no"/>ne</add> <add hand="#ink_3-dark" resp="#s-teresa" place="bottom">in
                               questi tempi viene tanto supeditato di questa <choice><orig>Divina</orig><reg resp="#editor">divina</reg></choice> <gap reason="illegible"/>ne che<lb/>quasi non s’ha l’anima <choice><orig>intendare</orig><reg resp="#editor">intendere</reg></choice> i
                               primi m<supplied reason="hole" resp="#editor" cert="medium">ez</supplied>zi
@@ -1393,10 +1393,7 @@
                   </choice> lei, per matrionio spirituale, e cossì gli<lb/>mandava alcune gioe, e lettere, e queste lettere erano le <choice><orig>Divine</orig><reg resp="#editor">divine</reg></choice><lb/>notitie, che di <choice><orig>se</orig><reg resp="#editor">sé</reg></choice> inviava allo intelletto, e poi fattosi vicino <app>
                      <lem wit="#txt-c">alla</lem>
                      <rdg wit="#txt-b0"><del hand="#ink_1" resp="#s-teresa">d</del>alla</rdg>
-                  </app> spos<supplied reason="hole" resp="#editor" cert="high">a</supplied><lb/>non v’è più bisogno di queste notitie per lo intelletto, ma parla egli<lb/>stesso bocca con bocca con l’anima, cioè sostanza con sostanza, e <choice>
-                     <orig>per<lb/>ciò</orig>
-                     <reg resp="#editor">perciò</reg>
-                  </choice> cessa la sospensione delle potenze.</p>
+                  </app> spos<supplied reason="hole" resp="#editor" cert="high">a</supplied><lb/>non v’è più bisogno di queste notitie per lo intelletto, ma parla egli<lb/>stesso bocca con bocca con l’anima, cioè sostanza con sostanza, e per<lb break="no"/>ciò cessa la sospensione delle potenze.</p>
 
                <p n="150" xml:id="III-cap8-p150">Hor sopposto quanto sopra s’è detto<lb/>viene Dio ad habitare nel fondo dell’anima, ch’è la cella, con<lb/>gloria, e Maestà di sposo, dove per un con<retrace hand="#ink_3-dark" resp="#s-teresa">tinuo</retrace> <retrace hand="#ink_3-dark" resp="#s-teresa">co</retrace>ntatto, che l’anima<lb/><app>
                      <lem wit="#txt-c"/>

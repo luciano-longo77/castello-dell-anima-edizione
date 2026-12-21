@@ -64,12 +64,12 @@
         "app": 33,
         "lem": 33,
         "rdg": 33,
-        "del": 24,
-        "add": 18,
+        "del": 25,
+        "add": 19,
         "subst": 6,
         "retrace": 6,
-        "supplied": 15,
-        "gap": 7,
+        "supplied": 14,
+        "gap": 8,
         "unclear": 7,
         "quote": 0,
         "bibl": 0,
@@ -191,9 +191,9 @@
         "179v"
       ],
       "elements": {
-        "choice": 228,
-        "orig": 222,
-        "reg": 222,
+        "choice": 227,
+        "orig": 221,
+        "reg": 221,
         "abbr": 6,
         "expan": 6,
         "sic": 0,
@@ -215,7 +215,7 @@
         "pb": 9,
         "fw": 8,
         "lb": 250,
-        "lb_break_no": 81,
+        "lb_break_no": 82,
         "term_ref": 8
       }
     },
@@ -333,6 +333,6 @@
     }
   },
   "xml_ids_text": 162,
-  "sha256_text": "e467c48184e0a47e",
+  "sha256_text": "ef497897d7b74a10",
   "sha256_header": "7688e24635bab9af"
 }

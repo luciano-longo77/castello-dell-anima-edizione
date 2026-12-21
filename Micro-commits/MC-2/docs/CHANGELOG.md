@@ -14,6 +14,13 @@ guardia puntatori → guardia apparato (retrace/varSeq/corr + cartulazione). La 
 resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate atteso «MC incompleto».
 
 ---
+## [2026-12-21] - ultimi due riscontri: perciò univerbato, annichilatione ricodificata
+### Changed
+- **§149 *perciò*** (cap. VIII, c. 177v): era una separazione `<choice><orig>per ciò</orig><reg>perciò</reg></choice>`, ma è una sola parola spezzata a fine riga; tolta la `choice` e codificato `per<lb break="no"/>ciò` (lo spazio nella diplomatica era un refuso). Una normalizzazione grafica in meno.
+- **§76 *annichilatione*** (cap. VI, margine c. 168r): **rettifica** della decisione precedente. Non è un buco ma una **lettera illeggibile cancellata**, resa `l'annic<del hand="#ink_3-dark" resp="#s-teresa"><gap reason="illegible" quantity="1" unit="char"/></del>hilatione` al posto dell'integrazione `<supplied reason="hole">chi</supplied>`; inoltre il **«per» in interlinea superiore**, prima assente, è aggiunto con `<add hand="#ink_3-dark" resp="#s-teresa" place="supralinear">per</add>`. L'interpretativo legge «ciò è per l'annichilatione» (il nesso *-tione* non si tocca).
+- **Conteggi** (da `4639f82`): `choice` da 872 a **871**, `orig`/`reg` da 849 a **848** (grafiche da 754 a **753**, lezioni sostanziali **95** invariate); `<supplied>` da 23 a **22**, `<gap>` da 19 a **20**, `<del>`/`<add>` +1 ciascuno; apparato `app`/`lem`/`rdg` **94**. Diplomatico (prima stesura) modificato solo a §149.
+- Rigenerati il master di release, `castello-anima-lettura.html` e `SHA256SUMS.txt` (6/6); aggiornati `censimento-reg.md`, `Decisioni-editoriali.md`, `Introduzione-III,6-10.md`, `teiText-README.md`.
+
 ## [2026-12-21] - secondo giro: riscontri sull'autografo, chiusura delle marcature sospese
 ### Changed
 - **Marcature chiuse** dopo il primo giro, sul confronto con l'edizione a stampa (Casapullo 2015) e sul riscontro diretto dell'autografo: §85 *dll'amato→dell'amato* (il secondo «amato» è il richiamo `fw type="catch"`, lasciato), §76 *ha→a* in «ha mortificarsi», §128 *quì→qui*; e tre nuovi `orig`/`reg` grafici — §82 *[n]e→né* (con il `<supplied reason="hole">` dentro `<orig>`), §76 *immodo→in modo* (separazione), §126 *un'esser→un essere* (apocope/elisione); §80 *per dene[··]l→perdere il* (lezione sostanziale) e §97 *dubij→dubii* (grafico).

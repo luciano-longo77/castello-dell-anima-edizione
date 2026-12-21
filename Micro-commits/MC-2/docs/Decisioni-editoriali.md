@@ -19,7 +19,7 @@ Questo registro elenca le **decisioni editoriali sostanziali** prese nel MC‑2 
 
 ## 1. Regola «lezione = interpretativa»
 
-Dove la trascrizione interpretativa **diverge dalla diplomatica in una lezione** (parola o morfema diverso), la lezione interpretativa è portata nel livello `<reg>`, mentre la forma d'autrice resta in `<orig>`; **non** si usa `sic`/`corr`. In MC‑2 i casi **sostanziali** sono **95** (VI 41 · VII 7 · VIII 19 · IX 17 · X 11), distinti dalle 754 normalizzazioni grafiche e dalle 23 abbreviazioni: l'elenco completo per capitolo e § è in [`censimento-reg.md`](censimento-reg.md). Esempi: *mi→vi, bene→beve, diverso→diserto, intendire→insolite, alla→ella, «la grandezza»→«le grandezze»* (cap. IX); *gloria→gratia, poni→trovi, E→O, coi→voi, andano→andamo* (cap. X).
+Dove la trascrizione interpretativa **diverge dalla diplomatica in una lezione** (parola o morfema diverso), la lezione interpretativa è portata nel livello `<reg>`, mentre la forma d'autrice resta in `<orig>`; **non** si usa `sic`/`corr`. In MC‑2 i casi **sostanziali** sono **95** (VI 41 · VII 7 · VIII 19 · IX 17 · X 11), distinti dalle 753 normalizzazioni grafiche e dalle 23 abbreviazioni: l'elenco completo per capitolo e § è in [`censimento-reg.md`](censimento-reg.md). Esempi: *mi→vi, bene→beve, diverso→diserto, intendire→insolite, alla→ella, «la grandezza»→«le grandezze»* (cap. IX); *gloria→gratia, poni→trovi, E→O, coi→voi, andano→andamo* (cap. X).
 
 ## 2. Letture verificate sull'autografo (correttive della trascrizione interpretativa)
 
@@ -30,14 +30,14 @@ Due luoghi del cap. X dove la trascrizione interpretativa di partenza recava un 
 | X §192 (c. 182v) | *tiene* (con presunta correzione ‑e‑ su ‑a‑) | **siane** — nessuna correzione sul ms., al più lieve rivergatura a bassa certezza | autografo |
 | X §183 (c. 182r) | *fior di* | **fuor di** (= *privi di*) | autografo |
 
-Il **secondo giro di riscontro** sull'autografo ha corretto, sempre per lettura diretta del ms., un ulteriore gruppo di luoghi del livello diplomatico (la trascrizione di partenza leggeva o normalizzava male l'autografo): fra gli altri §76 «i primi m[ez]zi [de]l male» (non «volo») e «immodo» (non «innodo»), §129 «fiammieggiare» e «cossì», §131 «consomatione», §135 «sintimento», §152 «posesso» (×2), §190 «adormentate», oltre a dittografie rimosse (§97 «senza dubij», §139 «però», §143 «detto») e a lacune ridefinite (§80, §87 «pe[·]»), con §87 «siamo» (non «si») e «arrivati»; la lezione §80 *per dene[··]l → perdere il* e il «dubii» superstite di §97 sono poi marcati con `orig`/`reg`. Restano **come in autografo**, senza marcatura, §87 *sceglier[a]* (l'«a» integrata) e §76 *annichilatione* (il `<supplied reason="hole">`: buco, non cancellatura). L'elenco completo è nel footer di [`censimento-reg.md`](censimento-reg.md).
+Il **secondo giro di riscontro** sull'autografo ha corretto, sempre per lettura diretta del ms., un ulteriore gruppo di luoghi del livello diplomatico (la trascrizione di partenza leggeva o normalizzava male l'autografo): fra gli altri §76 «i primi m[ez]zi [de]l male» (non «volo») e «immodo» (non «innodo»), §129 «fiammieggiare» e «cossì», §131 «consomatione», §135 «sintimento», §152 «posesso» (×2), §190 «adormentate», oltre a dittografie rimosse (§97 «senza dubij», §139 «però», §143 «detto») e a lacune ridefinite (§80, §87 «pe[·]»), con §87 «siamo» (non «si») e «arrivati»; la lezione §80 *per dene[··]l → perdere il* e il «dubii» superstite di §97 sono poi marcati con `orig`/`reg`. Resta **come in autografo**, senza marcatura, §87 *sceglier[a]* (l'«a» integrata). Due ritocchi successivi: §149 *perciò* non è separazione ma parola spezzata a capo (`per<lb break="no"/>ciò`, tolta la `choice`); §76 *annichilatione* non è un buco ma una lettera illeggibile cancellata (`<del><gap reason="illegible"/></del>`), con il «per» aggiunto in interlinea. L'elenco completo è nel footer di [`censimento-reg.md`](censimento-reg.md).
 
 ## 3. Apparato genetico
 
 - **Correzioni *currente calamo*** rese con `<subst>` (del+add) dentro la `rdg`: p. es. cap. X *impronta* (‑e‑→‑o‑, ×2), *buonissime*, *annichilatione* (‑e‑→‑i‑); cap. VII *liquiefatte* (prima stesura *liqueefatte*, ‑e‑→‑i‑, ×2); cap. IX *chiarezze* (‑a→‑e), *si* (‑e→‑i).
 - **Rivergature** (mano tarda T3) rese con `<retrace hand="#ink_3-dark" resp="#s-teresa">`, **fuori** apparato, testo invariato (24 occorrenze in MC‑2).
 - **`@varSeq`**: usato solo con ≥2 `<rdg>` concorrenti — in MC‑2 **0 casi**.
-- **`<supplied>`**: 23 integrazioni editoriali su guasto (`@reason="hole"` e, per il cap. IX, `@reason="abrasion"` su *d[e]l lambino*), con `@resp="#editor"` `@cert`; i guasti **non integrati** sono resi con `<gap>` (19 casi: `@reason="hole"` per i buchi di §80 e §87, `@reason="illegible"` altrove).
+- **`<supplied>`**: 22 integrazioni editoriali su guasto (`@reason="hole"` e, per il cap. IX, `@reason="abrasion"` su *d[e]l lambino*), con `@resp="#editor"` `@cert`; i guasti **non integrati** sono resi con `<gap>` (20 casi: `@reason="hole"` per i buchi di §80 e §87, `@reason="illegible"` altrove).
 
 ## 4. Lessico mistico — il «soggillo» (cap. X)
 

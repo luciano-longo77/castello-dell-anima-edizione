@@ -2,7 +2,7 @@
 
 Revisione del livello interpretativo (`reg`): le `reg` assolvono **due funzioni distinte**, qui separate per la verifica ecdotica (regola «lezione = interpretativa»; la forma d'autrice resta sempre in `orig`, nessun `sic`/`corr`).
 
-- **Normalizzazioni grafiche** (reversibili, non toccano la sostanza): **754** casi - accenti di servizio (à→a, ò→o, hò→ho, hà→a, fà→fa, sò→so, nò→no, stà→sta), maiuscole (Divina→divina, Mar→mar…), separazione/univerbazione ed elisione (de'i→dei, in nanzi→innanzi).
+- **Normalizzazioni grafiche** (reversibili, non toccano la sostanza): **753** casi - accenti di servizio (à→a, ò→o, hò→ho, hà→a, fà→fa, sò→so, nò→no, stà→sta), maiuscole (Divina→divina, Mar→mar…), separazione/univerbazione ed elisione (de'i→dei, in nanzi→innanzi).
 - **Abbreviazioni sciolte** (`abbr`/`expan`): **23** casi (dunq(ue)→dunque, d(etto)→detto…).
 - **Lezioni sostanziali** (la `reg` corregge o aggiunge testo): **95** casi, sotto per capitolo e §. Colonna *tipo* = ipotesi automatica, da rifinire a mano.
 
@@ -132,7 +132,7 @@ Revisione del livello interpretativo (`reg`): le `reg` assolvono **due funzioni 
 
 I tre luoghi che attraversavano un `<supplied>` e §76 *annichilatione* sono chiusi sul riscontro dell'autografo.
 
-**Nuove `reg` (grafiche), già incluse nei 754:**
+**Nuove `reg` (grafiche), già incluse nei 753:**
 
 | § | diplomatica (`orig`) | interpretativa (`reg`) | tipo |
 |---|----------------------|------------------------|------|
@@ -143,11 +143,13 @@ I tre luoghi che attraversavano un `<supplied>` e §76 *annichilatione* sono chi
 
 Inoltre §80 *per dene[··]l → perdere il* è ora marcata come **lezione sostanziale** (sopra, tab. cap. VI).
 
-**Luoghi non marcati** (restano come in autografo, nessuna `reg`): §87 *sceglier[a]* conserva l'«a» integrata (`<supplied>`); §76 *annichilatione* conserva il `<supplied reason="hole">` (deciso sull'autografo: buco, non cancellatura).
+**Luoghi non marcati** (restano come in autografo, nessuna `reg`): §87 *sceglier[a]* conserva l'«a» integrata (`<supplied>`).
 
 **Correzioni di lettura al diplomatico** (la trascrizione diplomatica leggeva o correggeva male l'autografo: si corregge il testo, non è `reg`): §76 «i primi m[ez]zi [de]l male» (non «volo»), spazio fra le due aggiunte marginali «…bene | in questi tempi…», «immodo» (non «innodo»), «siano» (non «siamo»), tolto il «che» dopo «poiche»; §80 «di [·]ra[·]ti» e la lacuna di due lettere in «dene[··]l» (non «r» integrata), parola poi marcata come lezione («per dene[··]l» → perdere il, tab. cap. VI); §87 «pe[·]» (lacuna, non «r» integrata), «uni» prima di «inferno», «arrivati» (non «[?]rrivoti»), «siamo» (non «si»); §97 tolto il primo «senza dubij» (dittografia), con il «dubij» superstite marcato dubij/dubii; §118 prima stesura *liqueefatte*, con la «e» corretta in «i» → *liquiefatte* (in apparato genetico, entrambe le occorrenze); §129 «fiammieggiare» e «cossì»; §131 «consomatione»; §135 «sintimento»; §139 tolto «però»; §143 tolto «detto»; §152 «posesso» (due volte); §190 «adormentate».
 
-**Totali a riscontro chiuso:** **754** grafiche, **95** lezioni sostanziali, **849** `orig`/`reg`, **872** `choice` (+ **23** `abbr`/`expan`), **94** `app`/`lem`/`rdg`.
+**Totali a riscontro chiuso:** **753** grafiche, **95** lezioni sostanziali, **848** `orig`/`reg`, **871** `choice` (+ **23** `abbr`/`expan`), **94** `app`/`lem`/`rdg`.
+
+**Ultimo riscontro (due luoghi).** §149 *perciò*: era parola spezzata a capo, non una separazione — tolta la `choice`, codificata `per<lb break="no"/>ciò` (una grafica in meno: 754→753). §76 *annichilatione* (margine c. 168r): non è un buco ma una **lettera illeggibile cancellata** — ricodificata `l'annic<del hand="#ink_3-dark"><gap reason="illegible" quantity="1" unit="char"/></del>hilatione` al posto dell'integrazione *chi*, e aggiunto il **«per» in interlinea** (`<add place="supralinear">`, stesso inchiostro del margine); l'interpretativo legge «ciò è per l'annichilatione».
 
 **Tratti regionali — scheda chiusa.** Il controllo sui tratti che la diplomatica può aver normalizzato (dittongo -ie-, vocali tipo *consoma-*/*sinti-*, scempie ipercorrette tipo *posesso*/*adormentate*, *cossì*) è chiuso senza interventi: per tutti i **18** luoghi candidati l'edizione reca la stessa forma italiana dell'XML.
 
