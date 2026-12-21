@@ -917,7 +917,7 @@
                     </category>
                 </taxonomy>
             </classDecl>
-            <schemaRef type="odd" url="castello-anima-odd.odd"/>
+            <schemaRef type="odd" url="../castello-anima-odd.odd"/>
         </encodingDesc>
 
         <profileDesc>
