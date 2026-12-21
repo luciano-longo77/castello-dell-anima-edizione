@@ -317,7 +317,11 @@
   <!-- versione "piana" del lemma per il popover (senza marcatore annidato) -->
   <xsl:template match="tei:app" mode="plain"><xsl:apply-templates select="tei:lem/node()" mode="plain"/></xsl:template>
   <xsl:template match="tei:choice" mode="plain"><xsl:apply-templates select="tei:reg/node()|tei:expan/node()|tei:corr/node()" mode="plain"/></xsl:template>
-  <xsl:template match="tei:lb|tei:pb|tei:fw|tei:note" mode="plain"/>
+  <xsl:template match="tei:pb|tei:fw|tei:note" mode="plain"/>
+  <xsl:template match="tei:lb" mode="plain"><xsl:if test="not(@break='no')"><xsl:text> </xsl:text></xsl:if></xsl:template>
+  <xsl:template match="tei:del" mode="plain"/>
+  <xsl:template match="tei:gap" mode="plain"><xsl:text>⟨…⟩</xsl:text></xsl:template>
+  <xsl:template match="tei:supplied" mode="plain"><xsl:apply-templates mode="plain"/></xsl:template>
   <xsl:template match="tei:term" mode="plain"><xsl:apply-templates mode="plain"/></xsl:template>
   <xsl:template match="text()" mode="plain"><xsl:value-of select="."/></xsl:template>
 
