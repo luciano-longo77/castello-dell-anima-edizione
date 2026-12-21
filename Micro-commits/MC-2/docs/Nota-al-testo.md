@@ -46,28 +46,26 @@ sull'autografo non si parla di «errore di copia»), `<sic>`/`<corr>`.
 
 ---
 
-## 3. Normalizzazione: tacita vs marcata
+## 3. Normalizzazione del livello interpretativo
 
-### 3.1 Normalizzata **tacitamente** (non marcata, dichiarata)
-Accentazione e minimi tratti ortografici seguono la grafia diplomatica dell'autografo e si intendono
-regolarizzati in modo non marcato sul livello interpretativo, per non appesantire la codifica:
+In coerenza con MC-1 (`teiText-README.md`, «Principi editoriali», punto 2) **non si applica alcuna
+normalizzazione tacita**: ogni regolarizzazione grafica del livello interpretativo è esplicitata e
+reversibile con `orig`/`reg` (o `abbr`/`expan`), con la forma d'autrice in `orig` e `@resp="#editor"`
+sulla `reg`. Nessun intervento tocca morfologia, lessico o sintassi dell'autografo.
 
-- accento grave/acuto delle forme «corrette» (p. es. *poiché, né, sé, è, perché, benché, quì, sì*);
-- alternanza *j/i*; scempie e doppie di modesto rilievo.
+### 3.1 Classi marcate
+- **accenti su forme polisillabiche**: *poiche→poiché, perche→perché, benche→benché, gia→già, puo→può*;
+- **accenti di servizio su monosillabi e forme grammaticali**: *à→a, ò→o, hò→ho, hà→ha, fà→fa, sò→so, nò→no, stà→sta, pùò→può*;
+- **`quì`→`qui`** (accento superfluo);
+- **omografi con valore grammaticale**, sciolti secondo la lezione interpretativa: *ne→né, se→sé, si→sì, da→dà, e→è* (e la correzione dell'ipercorrezione inversa, *sì→si, è→e*);
+- **maiuscole** reverenziali e di nome comune: *Io→io, Divina→divina, Divino→divino, Castello→castello, Cella→cella, Santa→santa, Mar→mar, Oceano→oceano, Contemplatione→contemplatione*;
+- **alternanza `j`/`i`**: *contrarij→contrarii, dubij→dubii, sij→sii, stij→stii*.
 
-La forma accentata di servizio è quella della trascrizione interpretativa di base. Nessun intervento
-tocca morfologia, lessico o sintassi dell'autografo.
+### 3.2 Separazione e univerbazione
+Classe marcata, come in MC-1, con `orig`/`reg`: *saper ciò→saperciò, poi che→poiché, sicome→sì come, fin che→finché, tal'anima→tal anima, altritanto→altri tanto, de'i→dei, in nanzi→innanzi*.
 
-### 3.2 Marcata con `<choice>`
-Sono invece esplicitate (reversibili) tramite `orig`/`reg` — o `abbr`/`expan`:
-
-- **maiuscole** (reverenziali e di nome comune): *Divina→divina, Divinità→divinità, Oceano→oceano,
-  Mar→mar, Castello→castello, Creature→creature, Ò→O*;
-- **accenti di servizio su monosillabi e forme grammaticali**: *à→a, ò→o, hò→ho, hà→ha, fà→fa, sò→so,
-  nò→no, stà→sta, pùò→può*;
-- **scioglimento delle abbreviazioni**: *dunq(ue)→dunque, d(etto)→detto, Contemplat(ion)e→contemplatione*;
-- **separazione / univerbazione / elisione**: *de'i→dei, in nanzi→innanzi, per dè→perdè,
-  saper ciò→saperciò, quelche→quel che, logode→lo gode*.
+### 3.3 Non toccato (come in MC-1)
+Restano invariati, senza marcatura: le forme con `h`- (*haver*) e le apocopi; le oscillazioni vocaliche; le doppie e scempie (*cossì*, *doppo*); il nesso `-tione` (*consomatione, contemplatione*: della maiuscola iniziale si tratta solo il caso, non il nesso).
 
 ---
 
@@ -75,8 +73,8 @@ Sono invece esplicitate (reversibili) tramite `orig`/`reg` — o `abbr`/`expan`:
 
 Dove la trascrizione interpretativa **diverge dalla diplomatica in una lezione** (parola o morfema
 diverso), la lezione interpretativa è portata nel livello `<reg>`, mentre la forma d'autrice resta in
-`<orig>`; **non** si ricorre a `sic`/`corr`. In MC-2 i casi sostanziali sono **46** (cap. VI 2, VII 0,
-VIII 18, IX 17, X 9): l'elenco completo, distinto dalle sole normalizzazioni grafiche, è in
+`<orig>`; **non** si ricorre a `sic`/`corr`. In MC-2 i casi sostanziali sono **93** (cap. VI 39, VII 7,
+VIII 19, IX 17, X 11): l'elenco completo, distinto dalle sole normalizzazioni grafiche, è in
 `censimento-reg.md`. Esempi: *mi→vi, bene→beve, diverso→diserto, intendire→insolite, tue→tre,
 alcuna→alcuno, «la grandezza»→«le grandezze»*. Anche le forme non standard dell'interpretativa, quando
 **verificate sull'autografo**, sono accolte in `reg` (cap. IX: *profondità→profundità §173,

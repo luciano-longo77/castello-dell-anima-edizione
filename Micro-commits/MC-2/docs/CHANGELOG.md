@@ -14,6 +14,15 @@ guardia puntatori → guardia apparato (retrace/varSeq/corr + cartulazione). La 
 resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate atteso «MC incompleto».
 
 ---
+## [2026-12-21] - marcatura esplicita del livello interpretativo (niente normalizzazione tacita)
+### Changed
+- **Soppressa la normalizzazione tacita** (ex §3.1 della *Nota al testo*), in coerenza con MC-1: ogni regolarizzazione del livello interpretativo è ora marcata con `orig`/`reg` (`@resp="#editor"`). Marcati **450** nuovi `<choice>` nel testo (accenti, `quì`, omografi *ne/né, se/sé, si/sì, da/dà, e/è*, maiuscole, alternanza `j/i`, separazione/univerbazione) e corretti **3** `reg` già presenti. Il livello interpretativo passa da **416** a **866** `<choice>`: **843** `orig`/`reg` (**750** normalizzazioni grafiche, **93** lezioni sostanziali) e **23** `abbr`/`expan`; il livello diplomatico resta invariato parola per parola.
+- `censimento-reg.md`: marcate **47** nuove lezioni di tipo (b) nelle tabelle per capitolo; il totale delle lezioni sostanziali per capitolo diventa così **VI 39, VII 7, VIII 19, IX 17, X 11** (= **93**), e i totali generali passano a **750** normalizzazioni grafiche e **93** lezioni sostanziali.
+- `Nota-al-testo.md` §3 riformulato (niente regolarizzazione tacita; classe di separazione/univerbazione). Conteggi allineati in `Introduzione-III,6-10.md`, `Decisioni-editoriali.md` e `teiText-README.md`.
+- Rigenerati il master di release (`castello-anima-MC2-completed.xml`), `castello-anima-lettura.html` e `SHA256SUMS.txt`.
+### Note
+- Restano da marcare a mano **4** luoghi che attraversano un `<supplied>` o un `<pb>` (§82 *ne→né*, §87 *scegliera→sceglierà*, §80 *per denerl→perdere il*, §85 *dll'amato amato→dell'amato*): a completamento, **870** `<choice>` / **847** `orig`/`reg`.
+
 ## [2026-12-21] - censimento esteso al cap. X
 ### Changed
 - `censimento-reg.md`: aggiunta la sezione del **cap. X** (9 lezioni sostanziali) e aggiornati i totali di MC-2. Il livello interpretativo conta **393** `orig`/`reg` (di cui **347** normalizzazioni grafiche e **46** lezioni sostanziali) e **23** `abbr`/`expan`. Allineati ai nuovi totali anche `Introduzione-III,6-10.md`, `Decisioni-editoriali.md`, `Nota-al-testo.md` e `README.md`.
