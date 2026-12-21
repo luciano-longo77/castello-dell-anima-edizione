@@ -2,7 +2,7 @@
 """
 Guardia apparato — controlli filologico-strutturali che jing (RELAX NG) non esegue.
 
-Verifica quattro invarianti del modello genetico. Le due sensibili al singolo
+Verifica cinque invarianti del modello genetico. Le due sensibili al singolo
 micro-commit — le mani/resp ammesse per <retrace> e la cartulazione attesa — sono
 lette da un file di configurazione accanto ai dati, cosicché il test valga per
 QUALSIASI micro-commit (MC-1, MC-2, …) senza costanti codificate al suo interno:
@@ -11,7 +11,8 @@ QUALSIASI micro-commit (MC-1, MC-2, …) senza costanti codificate al suo intern
      e sta FUORI da <app>.
   2. varSeq: @varSeq compare solo in un <app> con ≥2 <rdg> concorrenti. [model-level]
   3. corr: ogni <corr> porta @resp (intervento editoriale sempre attribuito). [model-level]
-  4. cartulazione: la sequenza dei <pb>/@n coincide con quella attesa dal config,
+  4. subst: ogni <subst> ha almeno un <add> e almeno un <del> o <surplus>. [model-level]
+  5. cartulazione: la sequenza dei <pb>/@n coincide con quella attesa dal config,
      ed è comunque monotòna, senza salti né duplicati.
 
 Configurazione (facoltativa ma raccomandata): un file `guardia.config.json` nella
@@ -114,6 +115,13 @@ for c in root.iter(q("corr")):
     if not c.get("resp"):
         errors.append(f"[corr] senza @resp: \"{(c.text or '').strip()[:24]}\"")
 
+# 3-bis) subst: almeno un <add> e almeno un <del>/<surplus>  [model-level, regola 44 dell'ODD]
+for s in root.iter(q("subst")):
+    kids = [etree.QName(k).localname for k in s if isinstance(k.tag, str)]
+    if not ("add" in kids and ({"del", "surplus"} & set(kids))):
+        errors.append(f"[subst] deve avere almeno un <add> e almeno un <del> o <surplus> "
+                      f"(trovati: {sorted(set(kids)) or 'nessun figlio'})")
+
 # 4) cartulazione
 pbs = [pb.get("n") for pb in root.iter(q("pb"))]
 try:
@@ -173,4 +181,5 @@ src = "config" if os.path.exists(cfg_path) else "default"
 print(f"Guardia apparato superata su {TEXT} [{src}]: {len(retraces)} retrace conformi "
       f"({'/'.join(sorted(hands_ok))} · {'/'.join(sorted(resp_ok))}, fuori app); "
       f"@varSeq disciplinato; {sum(1 for _ in root.iter(q('corr')))} corr con @resp; "
+      f"{sum(1 for _ in root.iter(q('subst')))} subst con add+del/surplus; "
       f"cartulazione {card}.")
