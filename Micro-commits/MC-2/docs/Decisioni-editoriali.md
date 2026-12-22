@@ -19,7 +19,7 @@ Questo registro elenca le **decisioni editoriali sostanziali** prese nel MC‑2 
 
 ## 1. Regola «lezione = interpretativa»
 
-Dove la trascrizione interpretativa **diverge dalla diplomatica in una lezione** (parola o morfema diverso), la lezione interpretativa è portata nel livello `<reg>`, mentre la forma d'autrice resta in `<orig>`; **non** si usa `sic`/`corr`. In MC‑2 i casi **sostanziali** sono **93** (VI 41 · VII 7 · VIII 19 · IX 17 · X 9), distinti dalle 751 normalizzazioni grafiche e dalle 23 abbreviazioni: l'elenco completo per capitolo e § è in [`censimento-reg.md`](censimento-reg.md). Esempi: *mi→vi, bene→beve, diverso→diserto, intendire→insolite, alla→ella, «la grandezza»→«le grandezze»* (cap. IX); *gloria→gratia, poni→trovi, E→O, coi→voi, andano→andamo* (cap. X).
+Dove la trascrizione interpretativa **diverge dalla diplomatica in una lezione** (parola o morfema diverso), la lezione interpretativa è portata nel livello `<reg>`, mentre la forma d'autrice resta in `<orig>`; **non** si usa `sic`/`corr`. In MC‑2 i casi **sostanziali** sono **93** (VI 41 · VII 7 · VIII 19 · IX 17 · X 9), distinti dalle 752 normalizzazioni grafiche e dalle 23 abbreviazioni: l'elenco completo per capitolo e § è in [`censimento-reg.md`](censimento-reg.md). Esempi: *mi→vi, bene→beve, diverso→diserto, intendire→insolite, alla→ella, «la grandezza»→«le grandezze»* (cap. IX); *gloria→gratia, poni→trovi, E→O, coi→voi, andano→andamo* (cap. X).
 
 ## 2. Letture verificate sull'autografo (correttive della trascrizione interpretativa)
 
@@ -27,7 +27,7 @@ Due luoghi del cap. X dove la trascrizione interpretativa di partenza recava un 
 
 | § / luogo | Trascr. interpretativa (errata) | Lezione accolta (ms.) | Riscontro |
 |---|---|---|---|
-| X §192 (c. 182v) | *tiene* (con presunta correzione ‑e‑ su ‑a‑) | **siane** — nessuna correzione sul ms., al più lieve rivergatura a bassa certezza | autografo |
+| X §192 (c. 183r) | *tiene* (con presunta correzione ‑e‑ su ‑a‑) | **siane** — nessuna correzione sul ms., al più lieve rivergatura a bassa certezza | autografo |
 | X §183 (c. 182r) | *fior di* | **fuor di** (= *privi di*) | autografo |
 
 Il **secondo giro di riscontro** sull'autografo ha corretto, sempre per lettura diretta del ms., un ulteriore gruppo di luoghi del livello diplomatico (la trascrizione di partenza leggeva o normalizzava male l'autografo): fra gli altri §76 «i primi m[ez]zi [de]l male» (non «volo») e «immodo» (non «innodo»), §129 «fiammieggiare» e «cossì», §131 «consomatione», §135 «sintimento», §152 «posesso» (×2), §190 «adormentate», oltre a dittografie rimosse (§97 «senza dubij», §139 «però», §143 «detto») e a lacune ridefinite (§80, §87 «pe[·]»), con §87 «siamo» (non «si») e «arrivati»; la lezione §80 *per dene[··]l → perdere il* e il «dubii» superstite di §97 sono poi marcati con `orig`/`reg`. Resta **come in autografo**, senza marcatura, §87 *sceglier[a]* (l'«a» integrata). Due ritocchi successivi: §149 *perciò* non è separazione ma parola spezzata a capo (`per<lb break="no"/>ciò`, tolta la `choice`); §76 *annichilatione* non è un buco ma una lettera illeggibile cancellata (`<del><gap reason="illegible"/></del>`), con il «per» aggiunto in interlinea. Un ultimo riscontro riguarda §114 (c. 173v), dove l'autografo legge «può dire con San Paolo Nico ego sed non ego, nimis vero in me Christus». La citazione di Gal 2,20 comincia con «Nico», che entra nel `<quote>`, e reca **«nimis»** dove la trascrizione aveva *vivit*. È la lezione d'autrice: resta in tutti e due i livelli, senza `choice`. Teresa cita a memoria, in forma deformata, e una nota di fonte (`note type="source"`, come in MC‑1) dà la lezione della Vulgata, «Vivo autem, iam non ego: vivit vero in me Christus». L'elenco completo è nel footer di [`censimento-reg.md`](censimento-reg.md).
@@ -54,7 +54,7 @@ I **salti d'autrice** nella numerazione (§§98–99 nel VI; §177 nel IX) sono 
 ## 6. Modello e paratesto
 
 - **`listWit` a due gruppi**: *stati genetici dell'autografo* (Tb0–T4) vs *livello editoriale* (Tc). **Tc non è un testimone** ma la lezione costituita dall'editore.
-- **ODD**: etichetta interna aggiornata a «MC-2, capp. VI–X»; **regole invariate** rispetto a MC‑1 (lo schema `.rng` non si rigenera: il titolo è metadato, non grammatica).
+- **ODD**: etichetta interna aggiornata a «MC-2, capp. VI–X»; la grammatica RELAX NG è **invariata** rispetto a MC‑1, mentre le regole Schematron passano da due a quattro: si aggiungono `stati-in-term` (`term/@ref` a una categoria di `#stati-mistici`) e `disciplina-retrace` (`@hand` e `@resp` presenti, fuori da `<app>`). Le quattro regole sono eseguite da `guardia_schematron.py`.
 - **Release**: master risolto `data/release/castello-anima-MC2-completed.xml` (XInclude di header+text), XSLT e `makechecksums.sh` rietichettati per MC‑2.
 
 ---

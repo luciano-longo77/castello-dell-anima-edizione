@@ -43,7 +43,7 @@ Il micro‑commit comprende integralmente le carte:
 
 ## 3. Struttura dei capitoli (con carte)
 
-> **Numerazione continua d’autrice.** I paragrafi corrono da §73 a §195 sull’intero MC‑2 e non si azzerano a inizio capitolo. L’autrice salta due numeri: **§§98–99** (cap. VI) e **§177** (cap. IX); i paragrafi effettivi sono **120**. Le carte condivise ai confini (179v fra VIII e IX, 182r fra IX e X) compaiono in entrambi i capitoli: il `<pb>` è reso nel capitolo dove la carta inizia. **168r** è inoltre la carta di confine con MC‑1.
+> **Numerazione dei paragrafi.** Nell’autografo i paragrafi sono numerati dall’autrice in modo continuo per tutto il libro; `@n` riproduce questa numerazione con i salti d’autrice conservati (§§98–99 nel cap. VI; §177 nel cap. IX); l’edizione a stampa (Casapullo 2015) numera invece i paragrafi per capitolo. In MC‑2: §§73–195, **120** paragrafi effettivi. Le carte condivise ai confini (179v fra VIII e IX, 182r fra IX e X) compaiono in entrambi i capitoli: il `<pb>` è reso nel capitolo dove la carta inizia. **168r** è inoltre la carta condivisa con MC‑1: vi stanno la chiusa del cap. V (§§71–72, in MC‑1) e l’avvio del cap. VI (dal §73, in MC‑2).
 
 ### Capitolo VI – Nudità dell'anima e bacio
 * **Carte:** 168r–172v

@@ -161,7 +161,7 @@
 
          <div xml:id="vincoli">
             <head>4. Vincoli semantici (Schematron)</head>
-            <p>Due regole rendono controllabile a schema la disciplina dei puntatori:</p>
+            <p>Quattro regole rendono controllabile a schema la disciplina dei puntatori e del ripasso:</p>
             <list type="ordered">
                <item><term>Integrità referenziale</term>: ogni puntatore interno <hi rend="italic"
                   >#…</hi> in <att>ana</att>, <att>who</att>, <att>corresp</att>, <att>target</att>,
@@ -173,10 +173,14 @@
                <item><term>Disciplina della tassonomia di lavoro</term>: in <gi>revisionDesc</gi>
                   ogni <gi>change</gi>/<att>ana</att> deve puntare a una categoria della tassonomia
                   <ident>fase</ident>.</item>
+               <item><term>Aggancio agli stati</term>: nel testo ogni <gi>term</gi>/<att>ref</att> deve
+                  puntare a una categoria della tassonomia <ident>stati-mistici</ident>.</item>
+               <item><term>Disciplina del ripasso</term>: <gi>retrace</gi> porta sempre <att>hand</att> e
+                  <att>resp</att> e sta fuori da <gi>app</gi>.</item>
             </list>
-            <p>La regola 1 intercetta la classe di errori corretta nel micro-commit (puntatori con
-               <hi rend="italic">#</hi> mancante, categorie non dichiarate, sigle di testimone o mano
-               non definite in <gi>listWit</gi>/<gi>handDesc</gi>).</p>
+            <p>La regola 1 intercetta i puntatori a identificatori non dichiarati. Le sigle di testimone
+               e di mano (<att>wit</att>, <att>hand</att>) non rientrano nel suo perimetro: le verifica la
+               guardia Python dei puntatori (<ident>guardia_puntatori.py</ident>).</p>
          </div>
 
          <div xml:id="schema">

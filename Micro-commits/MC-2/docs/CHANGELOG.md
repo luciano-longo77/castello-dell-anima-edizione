@@ -14,6 +14,22 @@ guardia puntatori → guardia apparato (retrace/varSeq/corr + cartulazione). La 
 resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate atteso «MC incompleto».
 
 ---
+## [2026-12-22] - preparazione del rilascio MC-2 (Zenodo, 28 dicembre 2026)
+### Added
+- **`guardia_schematron.py`** (`.github/workflows/`): esegue con Saxon le quattro regole Schematron dell'ODD, che `jing` non esegue. È chiamata da `scripts/validate.sh` e dalla CI, anche sul master. Sui dati dà lo stesso esito delle guardie Python; queste coprono in più `@wit`/`@hand`, la mano del `retrace`, `@varSeq`, `corr`, `subst` e la cartulazione. Quattro casi nuovi in `tests/run_regression.py` (uno positivo, tre negativi): 16 in tutto.
+### Changed
+- **`TEI-Header.xml`**: data di pubblicazione al 28 dicembre 2026 (era quella di MC-1, 16 agosto 2026); il `refsDecl` dichiara che i `pb` non recano `@facs`; nuova `<change>`.
+- **§77** (cap. VI, c. 168v): *laci dissimo→lacidissimo* marcato con `orig`/`reg` (separazione/univerbazione, come in MC-1). Normalizzazioni grafiche 751→752, `orig`/`reg` 844→845, `choice` 867→868, allineate nei documenti.
+- **Numerazione dei paragrafi**: nell'autografo è dell'autrice, continua per tutto il libro; `@n` la riproduce con i salti d'autrice conservati (§§98–99; §177), mentre l'edizione a stampa numera per capitolo. Corretti `Nota-al-testo.md` §7 e `TEI-Header.xml` (che la dicevano assente dal manoscritto), i `README.md`, `Struttura-cartulazione.md`, `teiText-README.md` e `Introduzione-III,6-10.md` §4.1.
+- **`castello-anima-odd.odd`** §4: la prosa descrive tutte e quattro le regole Schematron e ne precisa il perimetro. Lo schema `.rng` è invariato.
+- **Metadati di rilascio** portati a MC-2: `.zenodo.json` (descrizione in italiano e in inglese), `CITATION.cff`, `sitemap.xml`, citazione nel `README.md` e nel portale. Il DOI di versione è un segnaposto (`10.5281/zenodo.XXXXXXXX`) da riempire dopo il deposito.
+- **c. 168r**: `README.md`, `Struttura-cartulazione.md` e portale dicono in modo esplicito che la carta è condivisa fra MC-1 (chiusa del cap. V, §§71–72) e MC-2 (avvio del cap. VI, §73).
+- Rigenerati il master, le pagine di lettura, i visualizzatori e `SHA256SUMS.txt`.
+### Fixed
+- **`Introduzione-III,6-10.md`**: dodici luoghi riportati alla lettera dell'XML (§§73, 75, 111, 132, 134, 142–145, 182, 184, 190; *comparationi*). Nel §4.4 gli esempi tratti da luoghi esterni a MC-2 recano ora libro, capitolo e paragrafo (*liberibitrio*, II, XXI, §100 e III, XXXIX, §6; «son donna, e senza lettere», II, VIII, §23).
+- **`Decisioni-editoriali.md`**: §192 è a c. 183r (non 182v); le regole Schematron di MC-2 sono quattro, due più di MC-1 (non «invariate»). Stessa correzione in `Header-README.md`, dove la tabella degli stati indica ora i capitoli effettivi.
+- `Struttura-cartulazione.md`: rubrica del cap. IX con il punto e virgola dell'XML. `Nota-al-testo.md`: *fin, che→finché* e §9 sulla cartulazione, ormai completa.
+
 ## [2026-12-22] - visualizzatori degli stati: cambi di riga
 ### Fixed
 - `tool/viewer-stati-mistici.html` e `site/stati-mistici.html`: la funzione `readText` ignorava `<lb/>` e attaccava le parole («del bacioche»); ora l'a capo vale uno spazio e `<lb break="no"/>` lascia unita la parola. Aggiornata la riga del visualizzatore in `SHA256SUMS.txt`. Dati TEI invariati.

@@ -62,7 +62,7 @@ Di conseguenza, in `<app>`, il rapporto `lem (Tc) ↔ rdg (Tb0)` **non** è «le
 
 ## Che cosa la validazione garantisce (e che cosa no)
 
-La CI verifica la **coerenza strutturale e referenziale** — ben formato, schema RELAX NG, puntatori risolti (`guardia_puntatori`), `retrace`/`@varSeq`/cartulazione conformi (`guardia_apparato`). **Non** verifica la **correttezza filologica** delle scelte. Vale quindi:
+La CI verifica la **coerenza strutturale e referenziale** — ben formato, schema RELAX NG, puntatori risolti (`guardia_puntatori`), `retrace`/`@varSeq`/cartulazione conformi (`guardia_apparato`), regole Schematron dell'ODD (`guardia_schematron`). **Non** verifica la **correttezza filologica** delle scelte. Vale quindi:
 
 > **validazione tecnica ≠ validazione filologica.** La prima è automatica e garantita; la seconda è responsabilità dell'editore ed è documentata qui, nei [`Decisioni-editoriali.md`](Decisioni-editoriali.md) e nella [`Nota-al-testo.md`](Nota-al-testo.md).
 

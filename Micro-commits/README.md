@@ -30,7 +30,7 @@ L'edizione è suddivisa in 8 Micro-Commits (MC) tematici:
 | ID | Capitoli | Focus Tematico | Stato |
 | :--- | :--- | :--- | :--- |
 | **MC1** | III.1–5 | **Primi stati d'unione**: disposizione post‑notte, silentio, oblivione/sonno, scordanza, indifferenza. | 🟢 Completato · validato (jing 0 · guardia 172 id · NFC) · **pubblicato** ([DOI 10.5281/zenodo.22058563](https://zenodo.org/records/22058563)) |
-| **MC2** | III.6–10 | **Nucleo sponsale**: nudità e bacio, matrimonio spirituale, cella secreta, passaggio e solitudine, soggillo. | 🟢 Completato · validato in locale (xmllint+XInclude · guardie 234 id · NFC · regressione 9/9) · in attesa di deposito Zenodo |
+| **MC2** | III.6–10 | **Nucleo sponsale**: nudità e bacio, matrimonio spirituale, cella secreta, passaggio e solitudine, soggillo. | 🟢 Completato · validato (jing 0 · guardia 234 id · Schematron 4 regole · NFC · regressione 16/16) · rilascio 28/12/2026 (DOI `10.5281/zenodo.XXXXXXXX`, **segnaposto**) |
 | **MC3** | III.11–15 | **Matrice sponsale I**: pace e quiete. | 📅 Programmato |
 | **MC4** | III.16–20 | **Matrice sponsale II**: liquefazione e bacio mistico. | 📅 Programmato |
 | **MC5** | III.21–24 | **Purificazioni passive**: aridità e "purghe". | 📅 Programmato |
@@ -72,7 +72,7 @@ La codifica TEI e la documentazione sono rilasciate sotto licenza **Creative Com
 **Citazione suggerita:**
 > Longo, Luciano. (2026). *Il Castello dell’anima — Libro III: Edizione Critica Digitale (Micro-commits)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22058562
 
-(*concept DOI*, rimanda sempre all’ultima versione; il DOI della versione MC-1 è `10.5281/zenodo.22058563`.)
+(*concept DOI*, rimanda sempre all’ultima versione; il DOI della versione MC-1 è `10.5281/zenodo.22058563`; quello di MC-2, `10.5281/zenodo.XXXXXXXX`, è un **segnaposto** da riempire dopo il deposito.)
 
 ---
 

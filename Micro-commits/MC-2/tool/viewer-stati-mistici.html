@@ -82,7 +82,7 @@ body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:
             </titleStmt>
             <publicationStmt>
                 <publisher>Luciano Longo</publisher>
-                <date when="2026-08-16"/>
+                <date when="2026-12-28"/>
                 <idno type="digital_edition">Edizione digitale con annotazione semantica</idno>
                 <availability status="free">
                     <p>Le riproduzioni digitali degli autografi possono essere consultate solo in
@@ -700,9 +700,8 @@ body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:
                     &lt;pb&gt; secondo la foliazione originale (es. “158r”, “158v”). I riferimenti
                     ai capitoli si basano su &lt;div type="chapter"&gt; e quelli ai paragrafi su
                     &lt;p&gt;, numerati editorialmente quando necessario. </p>
-                <p> La corrispondenza fra testo e immagini del manoscritto è dichiarata tramite
-                    l’attributo @facs sugli elementi &lt;pb&gt;, che rinviano alle riproduzioni
-                    digitali delle carte; i rinvii interni utilizzano l’attributo @target per
+                <p> Le riproduzioni digitali del manoscritto non sono incluse: nessun &lt;pb&gt; reca
+                    l’attributo @facs, che lo schema pure ammette; i rinvii interni utilizzano l’attributo @target per
                     puntare a identificatori univoci all’interno del documento. </p>
 
             </refsDecl>
@@ -735,9 +734,10 @@ body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:
                 <p> La DTD e il modello adottato integrano i moduli TEI relativi a linking,
                     analysis, transcrizione e critica del testo, in accordo con il tagset TEI P5. </p>
 
-                <p> La numerazione dei paragrafi non è presente nel manoscritto: quando introdotta,
-                    costituisce integrazione editoriale ed è resa tramite l’attributo @n su
-                    &lt;p&gt;. </p>
+                <p> Nell’autografo i paragrafi sono numerati dall’autrice in modo continuo per
+                    tutto il libro; l’attributo @n su &lt;p&gt; riproduce questa numerazione con i
+                    salti d’autrice conservati (§§ 98–99 nel cap. VI; § 177 nel cap. IX); l’edizione a
+                    stampa (Casapullo 2015) numera invece i paragrafi per capitolo. </p>
 
                 <correction>
                     <p> Le correzioni autoriali sono rappresentate tramite &lt;del&gt;, &lt;add&gt;
@@ -1200,6 +1200,12 @@ body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:
 
         </profileDesc>
         <revisionDesc status="candidate">
+            <change when="2026-12-22" who="#editor" ana="#fase-validazione">Preparazione del rilascio di
+                MC-2: data di pubblicazione al 28 dicembre 2026 (era quella di MC-1); il refsDecl
+                dichiara che i pb non recano @facs; le regole Schematron dell'ODD sono eseguite dalla
+                validazione insieme alle guardie. Al § 77 «laci dissimo» è marcato con orig/reg
+                (lacidissimo), secondo la regola su separazione e univerbazione. L'editorialDecl dichiara che
+                @n riproduce la numerazione dei paragrafi d'autrice.</change>
             <change when="2026-12-22" who="#editor" ana="#fase-revisione">Aggiornata la dichiarazione di
                 normalizzazione dell'<hi rend="italic">editorialDecl</hi>: nessuna normalizzazione
                 tacita, ogni regolarizzazione del livello interpretativo è marcata con orig/reg
@@ -1397,7 +1403,8 @@ body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:
                      percepir cosa alcuna.</p>
 
                   <p n="77" xml:id="III-cap6-p77">Hor snudata l’anima di tutto il naturale<lb/>e di
-                     quanto prima havea, si vede deviner pura come un laci dis<lb break="no"/>simo
+                     quanto prima havea, si vede deviner pura come un
+                     <choice><orig>laci dis<lb break="no"/>simo</orig><reg resp="#editor">lacidissimo</reg></choice>
                      christallo, talmente, che doppo la vista di quei <app>
                         <lem wit="#txt-c">fili</lem>
                         <rdg wit="#txt-b0">f<subst>

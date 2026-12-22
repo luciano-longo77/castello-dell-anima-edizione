@@ -4,7 +4,7 @@
 
 <https://w3id.org/castello-edizione-vocab/> a skos:ConceptScheme ;
     dct:title "Castello dell'anima — vocabolario dell'edizione (stati mistici)"@it ;
-    dct:description "SKOS dei 17 stati-mistici del repo castello-dell-anima-edizione (MC-1); gemello di castello-anima-vocab."@it .
+    dct:description "SKOS dei 17 stati-mistici del repo castello-dell-anima-edizione (MC-1 e MC-2); gemello di castello-anima-vocab."@it .
 
 ed:silentio a skos:Concept ;
     skos:topConceptOf <https://w3id.org/castello-edizione-vocab/> ;

@@ -2,7 +2,7 @@
 
 Revisione del livello interpretativo (`reg`): le `reg` assolvono **due funzioni distinte**, qui separate per la verifica ecdotica (regola «lezione = interpretativa»; la forma d'autrice resta sempre in `orig`, nessun `sic`/`corr`).
 
-- **Normalizzazioni grafiche** (reversibili, non toccano la sostanza): **751** casi - accenti di servizio (à→a, ò→o, hò→ho, hà→a, fà→fa, sò→so, nò→no, stà→sta), maiuscole (Divina→divina, Mar→mar…), separazione/univerbazione ed elisione (de'i→dei, in nanzi→innanzi).
+- **Normalizzazioni grafiche** (reversibili, non toccano la sostanza): **752** casi - accenti di servizio (à→a, ò→o, hò→ho, hà→a, fà→fa, sò→so, nò→no, stà→sta), maiuscole (Divina→divina, Mar→mar…), separazione/univerbazione ed elisione (de'i→dei, in nanzi→innanzi).
 - **Abbreviazioni sciolte** (`abbr`/`expan`): **23** casi (dunq(ue)→dunque, d(etto)→detto…).
 - **Lezioni sostanziali** (la `reg` corregge o aggiunge testo): **93** casi, sotto per capitolo e §. Colonna *tipo* = ipotesi automatica, da rifinire a mano.
 
@@ -130,12 +130,13 @@ Revisione del livello interpretativo (`reg`): le `reg` assolvono **due funzioni 
 
 I tre luoghi che attraversavano un `<supplied>` e §76 *annichilatione* sono chiusi sul riscontro dell'autografo.
 
-**Nuove `reg` (grafiche), già incluse nei 751:**
+**Nuove `reg` (grafiche), già incluse nei 752:**
 
 | § | diplomatica (`orig`) | interpretativa (`reg`) | tipo |
 |---|----------------------|------------------------|------|
 | 82 | [n]e (con `<supplied>`) | né | grafico (accento) |
 | 76 | immodo | in modo | separazione/univerbazione |
+| 77 | laci dissimo | lacidissimo | separazione/univerbazione |
 | 126 | un'esser | un essere | apocope/elisione |
 | 97 | dubij | dubii | grafico (j/ii) |
 
@@ -145,11 +146,11 @@ Inoltre §80 *per dene[··]l → perdere il* è ora marcata come **lezione sost
 
 **Correzioni di lettura al diplomatico** (la trascrizione diplomatica leggeva o correggeva male l'autografo: si corregge il testo, non è `reg`): §76 «i primi m[ez]zi [de]l male» (non «volo»), spazio fra le due aggiunte marginali «…bene | in questi tempi…», «immodo» (non «innodo»), «siano» (non «siamo»), tolto il «che» dopo «poiche»; §80 «di [·]ra[·]ti» e la lacuna di due lettere in «dene[··]l» (non «r» integrata), parola poi marcata come lezione («per dene[··]l» → perdere il, tab. cap. VI); §87 «pe[·]» (lacuna, non «r» integrata), «uni» prima di «inferno», «arrivati» (non «[?]rrivoti»), «siamo» (non «si»); §97 tolto il primo «senza dubij» (dittografia), con il «dubij» superstite marcato dubij/dubii; §118 prima stesura *liqueefatte*, con la «e» corretta in «i» → *liquiefatte* (in apparato genetico, entrambe le occorrenze); §129 «fiammieggiare» e «cossì»; §131 «consomatione»; §135 «sintimento»; §139 tolto «però»; §143 tolto «detto»; §152 «posesso» (due volte); §190 «adormentate».
 
-**Totali a riscontro chiuso:** **751** grafiche, **93** lezioni sostanziali, **844** `orig`/`reg` e **23** `abbr`/`expan`, cioè **867** `choice`; **101** `app`/`lem`/`rdg`.
+**Totali a riscontro chiuso:** **752** grafiche, **93** lezioni sostanziali, **845** `orig`/`reg` e **23** `abbr`/`expan`, cioè **868** `choice`; **101** `app`/`lem`/`rdg`.
 
 **Ultimo riscontro (due luoghi).** §149 *perciò*: era parola spezzata a capo, non una separazione — tolta la `choice`, codificata `per<lb break="no"/>ciò` (una grafica in meno: 754→753). §76 *annichilatione* (margine c. 168r): non è un buco ma una **lettera illeggibile cancellata** — ricodificata `l'annic<del hand="#ink_3-dark"><gap reason="illegible" quantity="1" unit="char"/></del>hilatione` al posto dell'integrazione *chi*, e aggiunto il **«per» in interlinea** (`<add place="supralinear">`, stesso inchiostro del margine); l'interpretativo legge «ciò è per l'annichilatione».
 
-**Riscontro del 22 dicembre 2026.** §183 *fuor* e §192 *siane* sono la lezione dell'autografo e restano in tutti e due i livelli, senza `reg` (due lezioni sostanziali in meno: 95→93). §106 *à→è* e §140 *à→ha* avevano una `choice` dentro la `reg` di un'altra e contavano anche come grafiche (*à→a*): ridotte a una sola `choice`, restano fra le sostanziali (due grafiche in meno: 753→751).
+**Riscontro del 22 dicembre 2026.** §183 *fuor* e §192 *siane* sono la lezione dell'autografo e restano in tutti e due i livelli, senza `reg` (due lezioni sostanziali in meno: 95→93). §106 *à→è* e §140 *à→ha* avevano una `choice` dentro la `reg` di un'altra e contavano anche come grafiche (*à→a*): ridotte a una sola `choice`, restano fra le sostanziali (due grafiche in meno: 753→751). §77 *laci dissimo→lacidissimo*: separazione marcata con `orig`/`reg` (una grafica in più: 751→752).
 
 **Tratti regionali — scheda chiusa.** Il controllo sui tratti che la diplomatica può aver normalizzato (dittongo -ie-, vocali tipo *consoma-*/*sinti-*, scempie ipercorrette tipo *posesso*/*adormentate*, *cossì*) è chiuso senza interventi: per tutti i **18** luoghi candidati l'edizione reca la stessa forma italiana dell'XML.
 

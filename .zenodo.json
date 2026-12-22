@@ -1,11 +1,12 @@
 {
-  "title": "Il Castello dell'anima, Libro III — Edizione critica digitale TEI (MC-1)",
-  "description": "Edizione critica digitale TEI P5 del Libro III del trattato mistico «Il Castello dell'anima» di suor Teresa di San Geronimo (Anna La Longa, 1670–post 1703), condotta sull'autografo unico Palermo, Biblioteca Comunale, ms. 2 Qq E 29. Modello leggero a tre layer (filologico-grafico, mistico-dottrinale, intertestuale) su due livelli di trascrizione (diplomatico ⇄ interpretativo), con apparato genetico d'autrice, vocabolario controllato degli stati mistici e intertesto. Questa release (MC-1) copre il proemio e i capitoli I–V del Libro III (cc. 158r–168r). A cura di Luciano Longo.",
+  "title": "Il Castello dell'anima, Libro III — Edizione critica digitale TEI (MC-2)",
+  "description": "<p><strong>Italiano.</strong> Edizione critica digitale TEI P5 del Libro III del trattato mistico «Il Castello dell'anima» di suor Teresa di San Geronimo (Anna La Longa, 1670–post 1703), condotta sull'autografo unico Palermo, Biblioteca Comunale, ms. 2 Qq E 29. Il modello, leggero, ha tre layer (filologico-grafico, mistico-dottrinale, intertestuale) su due livelli di trascrizione (diplomatico e interpretativo), con apparato genetico d'autrice e vocabolario controllato degli stati mistici. La release MC-2 pubblica i capitoli VI–X (cc. 168r–183v, §§ 73–195, 120 paragrafi): nudità dell'anima e bacio, matrimonio spirituale, cella secreta, passaggio alla cella di Dio e solitudine, soggillo. Comprende il testo codificato, il teiHeader, lo schema ODD e RELAX NG, il master risolto, le pagine di lettura e la documentazione critica. Il deposito contiene anche MC-1 (proemio e capitoli I–V, cc. 158r–168r), invariato; la c. 168r è condivisa fra i due micro-commit. A cura di Luciano Longo.</p><p><strong>English.</strong> TEI P5 digital critical edition of Book III of the mystical treatise «Il Castello dell'anima» (The Castle of the Soul) by Sister Teresa di San Geronimo (Anna La Longa, 1670–after 1703), based on the only surviving autograph, Palermo, Biblioteca Comunale, MS 2 Qq E 29. The lightweight model has three layers (philological and graphic, mystical and doctrinal, intertextual) over two levels of transcription (diplomatic and interpretative), with a genetic apparatus of authorial variants and a controlled vocabulary of mystical states. Release MC-2 publishes chapters VI–X (ff. 168r–183v, §§ 73–195, 120 paragraphs): nakedness of the soul and kiss, spiritual marriage, secret cell, passage to the cell of God and solitude, and the soggillo (seal). It includes the encoded text, the teiHeader, the ODD and RELAX NG schema, the resolved master file, the reading pages and the critical documentation. The deposit also contains MC-1 (proem and chapters I–V, ff. 158r–168r), unchanged; f. 168r is shared by the two micro-commits. Edited by Luciano Longo.</p>",
   "upload_type": "dataset",
   "access_right": "open",
   "license": "cc-by-4.0",
   "language": "ita",
-  "version": "MC-1",
+  "version": "MC-2",
+  "publication_date": "2026-12-28",
   "creators": [
     {
       "name": "Longo, Luciano",

@@ -190,7 +190,7 @@ Le `witness` dichiarate sono **sette**: i sei livelli genetici (Tb0, Tb1, T1–T
 </div>
 ```
 
-L'unità testuale di riferimento è il paragrafo **`<p n="…">`**, mentre il lessico mistico è isolato da **`<term ref="…">`**. La numerazione dei paragrafi è **continua d'autrice** lungo tutto il micro-commit (proemio §§ 1–2, cap. I §§ 3–12, …): il primo paragrafo del cap. I è perciò `n="3"`, non `n="1"`.
+L'unità testuale di riferimento è il paragrafo **`<p n="…">`**, mentre il lessico mistico è isolato da **`<term ref="…">`**. Nell'autografo i paragrafi sono numerati dall'autrice in modo continuo per tutto il libro; `@n` riproduce questa numerazione con i salti d'autrice conservati (§§98–99 nel cap. VI; §177 nel cap. IX); l'edizione a stampa (Casapullo 2015) numera invece i paragrafi per capitolo. Nel Libro III il proemio ha i §§ 1–2, il cap. I i §§ 3–12, e così via: il primo paragrafo del cap. I è perciò `n="3"`, non `n="1"`.
 
 ### Note filologiche
 L’edizione include:
@@ -222,11 +222,11 @@ L’edizione è pubblicata in **open access** nei seguenti formati:
 
 **Archiviazione (Zenodo, DOI).** Ogni release a micro-commit (MC-1, MC-2, …) è archiviata su **Zenodo**, che le assegna un **DOI** citabile e versionato (un DOI per versione, più un *concept DOI* per l’insieme dell’opera). I metadati di citazione sono in [`CITATION.cff`](CITATION.cff) e [`.zenodo.json`](.zenodo.json).
 
-Per questa edizione: **concept DOI** (rimanda sempre all’ultima versione) `10.5281/zenodo.22058562`; **DOI della versione MC-1** `10.5281/zenodo.22058563`.
+Per questa edizione: **concept DOI** (rimanda sempre all’ultima versione) `10.5281/zenodo.22058562`; **DOI della versione MC-1** `10.5281/zenodo.22058563`; **DOI della versione MC-2** `10.5281/zenodo.XXXXXXXX` (**segnaposto**, da riempire dopo il deposito del 28 dicembre 2026).
 
 **Come citare (citazione consigliata):**
 
-> Longo, Luciano (a cura di), *Il Castello dell’anima, Libro III — Edizione critica digitale TEI (MC-1)*, 2026, CC BY 4.0. DOI: 10.5281/zenodo.22058563.
+> Longo, Luciano (a cura di), *Il Castello dell’anima, Libro III — Edizione critica digitale TEI (MC-2)*, 2026, CC BY 4.0. DOI: 10.5281/zenodo.XXXXXXXX [segnaposto].
 
 L’edizione digitale si fonda sull’autografo unico (Palermo, BCP, ms. 2 Qq E 29) e si affianca all’edizione a stampa di riferimento: R. Casapullo (a cura di), *Il Castello dell’anima*, Alessandria, Edizioni dell’Orso, 2015 (L. Longo per il Libro III).
 
@@ -269,10 +269,12 @@ Il repository è organizzato su due piani: i **modelli TEI generici** dell'edizi
 ├── scripts/                      # Utilità del repository
 │   └── validate.sh               #   validazione + regressione in un comando (CI in locale)
 ├── .github/workflows/            # CI di validazione del modello leggero
-│   ├── validate.yml              #   NFC → XInclude → jing → guardie → regressione → artefatti
+│   ├── validate.yml              #   NFC → XInclude → jing → guardie → Schematron → regressione → artefatti
+│   ├── changelog.yml             #   fatti automatici dall'XML (sola lettura)
 │   ├── guardia_nfc.py
 │   ├── guardia_puntatori.py
 │   ├── guardia_apparato.py
+│   ├── guardia_schematron.py     #   regole Schematron dell'ODD (Saxon)
 │   └── README.md
 ├── tei-model/                    # Modelli TEI generici dell'edizione (3 layer, 2 livelli)
 │   ├── README.md                 #   modello a 3 layer + diagramma d'insieme

@@ -27,8 +27,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
-      - name: Installa lxml
-        run: pip install lxml
+      - name: Installa lxml e saxonche
+        run: pip install lxml saxonche
       - name: Installa xmllint e jing
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libxml2-utils jing
       - name: Valida ogni micro-commit
@@ -53,13 +53,16 @@ jobs:
             python3 .github/workflows/guardia_puntatori.py "$TEXT"
             # 5) guardia apparato (retrace @hand/@resp, @varSeq, corr@resp, cartulazione)
             python3 .github/workflows/guardia_apparato.py "$TEXT"
-            # 6) master di release (l'artefatto archiviato con il DOI): stesso schema RNG
-            #    + integrità referenziale. Chiude il gate anche sul file citabile.
+            # 6) regole Schematron dell'ODD (Saxon: jing non le esegue)
+            python3 .github/workflows/guardia_schematron.py "$TEXT"
+            # 7) master di release (l'artefatto archiviato con il DOI): stesso schema RNG,
+            #    integrità referenziale e Schematron. Chiude il gate anche sul file citabile.
             for MASTER in "$DIR"/release/*completed.xml; do
               test -s "$MASTER" || continue
               echo "-- release: $MASTER"
               jing "$RNG" "$MASTER"
               python3 .github/workflows/guardia_puntatori.py "$MASTER"
+              python3 .github/workflows/guardia_schematron.py "$MASTER" "$DIR/castello-anima-odd.odd"
             done
             echo "::endgroup::"
           done

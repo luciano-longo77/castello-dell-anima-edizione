@@ -23,7 +23,7 @@ Sul piano fisico i due file restano **separati**: `castello-anima-text.xml` rich
 ## Cartulazione e struttura del Libro III
 
 - **Fascia materiale**: cc. **168r–183v** (32 facciate; i `<pb>` sono monotòni, senza salti né duplicati).
-- **Numerazione continua d’autrice**: §§ **73–195** sull’intero MC‑2 — VI §§73–107 · VII §§108–131 · VIII §§132–160 · IX §§161–182 · X §§183–195 — con **due salti d’autrice** (§§98–99 nel cap. VI; §177 nel cap. IX): **120 paragrafi effettivi**.
+- **Numerazione dei paragrafi**: nell’autografo i paragrafi sono numerati dall’autrice in modo continuo per tutto il libro; `@n` riproduce questa numerazione con i salti d’autrice conservati (§§98–99 nel cap. VI; §177 nel cap. IX); l’edizione a stampa (Casapullo 2015) numera invece i paragrafi per capitolo. In MC‑2: §§ **73–195** — VI §§73–107 · VII §§108–131 · VIII §§132–160 · IX §§161–182 · X §§183–195 —, **120 paragrafi effettivi**.
 - **Capitoli a doppia rubrica**: VI e IX usano `<div type="section" n="a"/"b">` per le due sotto‑sezioni interne.
 - L’autorità sulla cartulazione (tabella topografica, carte condivise ai confini) è [`Struttura-cartulazione.md`](Struttura-cartulazione.md).
 
@@ -65,7 +65,7 @@ In MC‑2 il `<body>` contiene il **Libro III, capp. VI–X** (non c’è proemi
 ## Layer 1 — filologico-grafico
 
 ### Trascrizione a due livelli (`<choice>`)
-La lezione diplomatica e la sua regolarizzazione coesistono, senza che l’una sostituisca l’altra (in MC‑2 se ne contano **867** coppie: **844** `orig`/`reg`, **23** `abbr`/`expan`, **0** `sic`/`corr`). Le `reg` assolvono due funzioni distinte — normalizzazioni grafiche reversibili e **lezioni sostanziali** (regola «lezione = interpretativa») — censite in [`censimento-reg.md`](censimento-reg.md).
+La lezione diplomatica e la sua regolarizzazione coesistono, senza che l’una sostituisca l’altra (in MC‑2 se ne contano **868** coppie: **845** `orig`/`reg`, **23** `abbr`/`expan`, **0** `sic`/`corr`). Le `reg` assolvono due funzioni distinte — normalizzazioni grafiche reversibili e **lezioni sostanziali** (regola «lezione = interpretativa») — censite in [`censimento-reg.md`](censimento-reg.md).
 
 ```xml
 <choice><orig>à</orig><reg resp="#editor">a</reg></choice>

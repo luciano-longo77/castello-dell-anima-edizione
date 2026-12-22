@@ -28,9 +28,14 @@ Per ogni `Micro-commits/*/data/castello-anima-text.xml`, in sequenza:
 5. **Guardia apparato** (`guardia_apparato.py`) — controlli *filologico-strutturali* del modello
    genetico che né `jing` né la guardia puntatori coprono: ogni `<retrace>` con `@hand="#ink_3-dark"`,
    `@resp="#s-teresa"` e fuori da `<app>`; `@varSeq` solo in un `<app>` con ≥2 `<rdg>`; ogni `<corr>`
-   con `@resp`; sequenza `<pb>/@n` = 158r…168r (21 facciate, monotòna, senza salti), coerente con
-   `docs/Struttura-cartulazione.md`. **Nota:** resta un controllo *strutturale*, non di correttezza
+   con `@resp`; ogni `<subst>` con `<add>` e `<del>`/`<surplus>`; sequenza `<pb>/@n` = intervallo di
+   `data/guardia.config.json` (MC-1: 158r…168r, 21 facciate; MC-2: 168r…183v, 32 facciate; monotòna,
+   senza salti), coerente con `docs/Struttura-cartulazione.md`. **Nota:** resta un controllo *strutturale*, non di correttezza
    filologica (un `corr` opinabile ma ben formato passa comunque).
+6. **Guardia Schematron** (`guardia_schematron.py`) — esegue con Saxon le regole Schematron lette
+   dall'ODD del micro-commit (due in MC-1, quattro in MC-2). Fa fede insieme alle guardie Python, che
+   coprono in più `@wit/@hand`, la mano del `<retrace>`, `@varSeq`, `corr`, `subst` e la cartulazione.
+7. **Master di release** (`data/release/*completed.xml`) — `jing`, guardia puntatori e guardia Schematron.
 
 > **Perché sul documento risolto.** Header e testo sono file separati uniti via XInclude: la
 > validazione (schema e puntatori) ha senso solo dopo la risoluzione dell'include, quando i
@@ -67,12 +72,16 @@ con le motivazioni ecdotiche.
 
 ## Eseguire la validazione in locale (prima di committare)
 ```bash
-pip install lxml
+pip install lxml saxonche
 sudo apt-get install -y libxml2-utils jing
+./scripts/validate.sh Micro-commits/MC-2   # tutto in un comando
+# oppure, passo per passo:
 DIR=Micro-commits/MC-1/data
 python3 .github/workflows/guardia_nfc.py "$DIR"
 xmllint --noout --xinclude "$DIR/castello-anima-text.xml"
 xmllint --nofixup-base-uris --xinclude "$DIR/castello-anima-text.xml" > resolved.xml
 jing "$DIR/castello-anima-odd.rng" resolved.xml
 python3 .github/workflows/guardia_puntatori.py "$DIR/castello-anima-text.xml"
+python3 .github/workflows/guardia_apparato.py "$DIR/castello-anima-text.xml"
+python3 .github/workflows/guardia_schematron.py "$DIR/castello-anima-text.xml"
 ```

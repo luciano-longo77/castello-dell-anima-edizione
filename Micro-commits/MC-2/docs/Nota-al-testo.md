@@ -62,7 +62,7 @@ sulla `reg`. Nessun intervento tocca morfologia, lessico o sintassi dell'autogra
 - **alternanza `j`/`i`**: *contrarij→contrarii, dubij→dubii, sij→sii, stij→stii*.
 
 ### 3.2 Separazione e univerbazione
-Classe marcata, come in MC-1, con `orig`/`reg`: *saper ciò→saperciò, poi che→poiché, sicome→sì come, fin che→finché, tal'anima→tal anima, altritanto→altri tanto, de'i→dei, in nanzi→innanzi*.
+Classe marcata, come in MC-1, con `orig`/`reg`: *saper ciò→saperciò, poi che→poiché, sicome→sì come, fin, che→finché, tal'anima→tal anima, altritanto→altri tanto, de'i→dei, in nanzi→innanzi*.
 
 ### 3.3 Non toccato (come in MC-1)
 Restano invariati, senza marcatura: le forme con `h`- (*haver*) e le apocopi; le oscillazioni vocaliche; le doppie e scempie (*cossì*, *doppo*); il nesso `-tione` (*consomatione, contemplatione*: della maiuscola iniziale si tratta solo il caso, non il nesso).
@@ -119,8 +119,10 @@ Le mani (`@hand`) rinviano ai `<handNote>` del `teiHeader`: `#ink_1`, `#ink_2`, 
   fine rigo). Edizione **facs-free**: nessun `@facs`.
 - **Struttura**: `<div type="chapter" n="…">` → `<head>`, `<argument>`, `<p n="…" xml:id="…">`; i
   capitoli con doppia rubrica interna usano `<div type="section" n="a"/"b">` (così cap. VI e cap. IX).
-- **Numerazione dei paragrafi**: `@n` su `<p>` è **integrazione editoriale** (non presente nel ms.); i
-  **salti d'autrice** nella numerazione sono conservati (cap. VI §§ 98–99; cap. IX § 177).
+- **Numerazione dei paragrafi**: nell'autografo i paragrafi sono numerati dall'autrice in modo continuo per
+  tutto il libro; `@n` riproduce questa numerazione con i salti d'autrice conservati (§§98–99 nel cap. VI;
+  §177 nel cap. IX); l'edizione a stampa (Casapullo 2015) numera invece i paragrafi per capitolo. In MC-2:
+  §§73–195, 120 paragrafi effettivi.
 - Punteggiatura riprodotta fedelmente; maiuscola d'inizio capoverso conservata.
 
 ---
@@ -140,8 +142,8 @@ lessico degli stati mistici è agganciato con `<term ref="#…">` al vocabolario
 Catena di controllo per ogni capitolo:
 **NFC** → `xmllint` (ben formato, `--xinclude`) → `jing` contro `castello-anima-odd.rng` (in CI) →
 **guardia puntatori** (`@wit/@hand/@resp/@ref/@target/@ana`, `term`/`change` risolti) →
-**guardia apparato** (retrace/`@varSeq`/`corr` + cartulazione). La guardia cartulazione resta in
-**avviso** finché l'intervallo 168r–183v non è completo (gate atteso «MC incompleto»).
+**guardia apparato** (retrace/`@varSeq`/`corr`/`subst` + cartulazione) → **guardia Schematron** (le quattro
+regole dell'ODD). L'intervallo 168r–183v è completo (32 facciate) e la guardia cartulazione lo verifica per intero.
 
 ---
 

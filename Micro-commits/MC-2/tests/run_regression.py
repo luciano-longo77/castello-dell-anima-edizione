@@ -8,11 +8,12 @@ da schema e guardie. Ogni test parte dai dati reali, applica UNA mutazione
 errata a runtime (i dati di release non vengono toccati) e verifica che il
 validatore competente FALLISCA (exit != 0). Include controlli positivi.
 
-Copre: guardia_apparato.py, guardia_puntatori.py e lo schema RELAX NG (jing).
+Copre: guardia_apparato.py, guardia_puntatori.py, guardia_schematron.py (regole
+dell'ODD) e lo schema RELAX NG (jing).
 
 Uso:   python3 Micro-commits/MC-2/tests/run_regression.py
 Exit:  0 se tutti i test eseguiti passano (buoni accettati, cattivi respinti); 1 altrimenti.
-Richiede: python3 + lxml, xmllint. jing e' opzionale: se assente, i due casi di
+Richiede: python3 + lxml + saxonche, xmllint. jing e' opzionale: se assente, i due casi di
           schema vengono SALTATI (non falliti) e la suite resta verde in locale;
           in CI, dove jing e' installato, i casi di schema vengono eseguiti.
 """
@@ -26,6 +27,7 @@ TEXT = os.path.join(DATA, "castello-anima-text.xml")
 HEADER = os.path.join(DATA, "TEI-Header.xml")
 CONFIG = os.path.join(DATA, "guardia.config.json")   # cartulazione 168r-183v (per-MC)
 RNG = os.path.join(DATA, "castello-anima-odd.rng")
+ODD = os.path.join(DATA, "castello-anima-odd.odd")
 GUARD = os.path.join(ROOT, ".github", "workflows")
 NS = "http://www.tei-c.org/ns/1.0"
 def q(n): return "{%s}%s" % (NS, n)
@@ -41,7 +43,7 @@ def run(cmd):
     r = subprocess.run(cmd, capture_output=True, text=True)
     return r.returncode
 
-def guardia(script, tree):
+def guardia(script, tree, *extra):
     """Serializza l'albero <text> in una tmpdir (con l'header per l'XInclude e il
     config per-MC della cartulazione), esegue la guardia, ritorna il return code."""
     d = tempfile.mkdtemp()
@@ -53,7 +55,7 @@ def guardia(script, tree):
         tree.write(p, encoding="utf-8", xml_declaration=True)
         # sys.executable: lo stesso interprete che esegue la suite (ha lxml),
         # robusto sia in locale sia in CI.
-        return run([sys.executable, os.path.join(GUARD, script), p])
+        return run([sys.executable, os.path.join(GUARD, script), p, *extra])
     finally:
         shutil.rmtree(d, ignore_errors=True)
 
@@ -79,6 +81,7 @@ def resolved_tree():
 # ============================ CONTROLLI POSITIVI ============================
 record("[+] guardia_apparato accetta il testo valido",  guardia("guardia_apparato.py",  text_tree()) == 0)
 record("[+] guardia_puntatori accetta il testo valido", guardia("guardia_puntatori.py", text_tree()) == 0)
+record("[+] guardia_schematron accetta il testo valido", guardia("guardia_schematron.py", text_tree(), ODD) == 0)
 if HAS_JING:
     record("[+] jing accetta il documento risolto valido",  jing(resolved_tree()) == 0)
 else:
@@ -126,6 +129,22 @@ record("[puntatori] term/@ref a stato inesistente viene respinto", guardia("guar
 t = text_tree(); r = t.getroot()
 r.find(".//" + q("rdg") + "[@wit]").set("wit", "#txt-999")
 record("[puntatori] @wit pendente viene respinto", guardia("guardia_puntatori.py", t) != 0)
+
+# ===================== NEGATIVI - regole Schematron dell'ODD ===============
+# 10) @corresp pendente (regola 1)
+t = text_tree(); r = t.getroot()
+r.find(".//" + q("bibl") + "[@corresp]").set("corresp", "#fonte-inventata")
+record("[schematron] @corresp pendente viene respinto", guardia("guardia_schematron.py", t, ODD) != 0)
+
+# 11) term/@ref a un xml:id esistente che non e' uno stato (regola 3)
+t = text_tree(); r = t.getroot()
+r.find(".//" + q("term") + "[@ref]").set("ref", "#editor")
+record("[schematron] term/@ref a id non-stato viene respinto", guardia("guardia_schematron.py", t, ODD) != 0)
+
+# 12) retrace collocato DENTRO <app> (regola 4)
+t = text_tree(); r = t.getroot()
+r.find(".//" + q("lem")).append(copy.deepcopy(r.find(".//" + q("retrace"))))
+record("[schematron] retrace dentro <app> viene respinto", guardia("guardia_schematron.py", t, ODD) != 0)
 
 # ========================= NEGATIVI - schema (jing) ========================
 if HAS_JING:

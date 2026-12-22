@@ -12,7 +12,7 @@
 
 Fascia di carte coperta dal MC2, dalla carta 168r alla carta 183v, senza interruzioni: **32 facciate** (`<pb>` monotòni, senza salti né duplicati).
 
-> **Numerazione dei paragrafi.** Vale la **numerazione continua d’autrice**: i §§ corrono da §73 a §195 sull’intero MC‑2, senza azzerarsi a inizio capitolo (VI §§73–107; VII §§108–131; VIII §§132–160; IX §§161–182; X §§183–195). L’autrice **salta** due numeri: **§§98–99** (nel cap. VI) e **§177** (nel cap. IX). I paragrafi **effettivi** sono quindi **120** (non 123). Le carte **condivise** ai confini compaiono in entrambi i capitoli: il `<pb>` è reso nel capitolo dove la carta *inizia* — **179v** fra VIII e IX, **182r** fra IX e X; **168r** è inoltre la carta di confine con MC‑1 (ultima di MC‑1, prima di MC‑2).
+> **Numerazione dei paragrafi.** Nell’autografo i paragrafi sono numerati dall’autrice in modo continuo per tutto il libro; `@n` riproduce questa numerazione con i salti d’autrice conservati (§§98–99 nel cap. VI; §177 nel cap. IX); l’edizione a stampa (Casapullo 2015) numera invece i paragrafi per capitolo. In MC‑2: §§73–195 (VI §§73–107; VII §§108–131; VIII §§132–160; IX §§161–182; X §§183–195), **120** paragrafi effettivi (non 123). Le carte **condivise** ai confini compaiono in entrambi i capitoli: il `<pb>` è reso nel capitolo dove la carta *inizia* — **179v** fra VIII e IX, **182r** fra IX e X; **168r** è inoltre la carta condivisa con MC‑1 (ultima di MC‑1, prima di MC‑2): vi stanno la chiusa del cap. V (fine del §71 e §72, in MC‑1) e l’avvio del cap. VI (dal §73, in MC‑2), e il suo `<pb>` è presente in entrambi i file.
 
 > **Capitoli a doppia rubrica.** I capp. **VI** e **IX** contengono due sotto‑sezioni con rubrica propria, rese con `<div type="section" n="a"/"b">`: VI → *nudità* (a) + *bacio* (b); IX → *passaggio* (a) + *solitudine* (b).
 
@@ -48,7 +48,7 @@ Fascia di carte coperta dal MC2, dalla carta 168r alla carta 183v, senza interru
 #### 2.3. Capitolo ottavo — *Si tratta della Cella secreta, che l’anima tiene nel fondo suo in questo stato di matrimonio spirituale*
 * **Carte:** 175v – 179v · **Paragrafi:** §§ 132–160 (29)
 
-#### 2.4. Capitolo nono — *Si tratta del passaggio, che fa l’anima dalla sua Cella a quella di Dio suo sposo* / *Stato di solitudine, che passa l’anima in questo tempo*
+#### 2.4. Capitolo nono — *Si tratta del passaggio, che fa l’anima dalla sua Cella a quella di Dio suo sposo* / *Stato di solitudine; che passa l’anima in questo tempo*
 * **Carte:** 179v – 182r · **Paragrafi:** §§ 161–182 (**21** effettivi; l’autrice salta §177)
 * **Due sezioni:** (a) *passaggio* §§161–169 (9 §); (b) *solitudine* §§170–182 (12 §)
 * Apre su **179v** (carta condivisa con la chiusa del cap. VIII: nessun nuovo `<pb>`).

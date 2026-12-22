@@ -1,14 +1,15 @@
 cff-version: 1.2.0
 message: "Se usi questa edizione, cita come segue."
-title: "Il Castello dell'anima, Libro III — Edizione critica digitale TEI (MC-1)"
+title: "Il Castello dell'anima, Libro III — Edizione critica digitale TEI (MC-2)"
 abstract: >-
   Edizione critica digitale TEI P5 del Libro III del trattato mistico
   «Il Castello dell'anima» di suor Teresa di San Geronimo (Anna La Longa,
   1670–post 1703), condotta sull'autografo unico Palermo, Biblioteca
   Comunale, ms. 2 Qq E 29. Modello leggero a tre layer (filologico-grafico,
   mistico-dottrinale, intertestuale) su due livelli di trascrizione
-  (diplomatico ⇄ interpretativo). Questa release (MC-1) copre il proemio e i
-  capitoli I–V del Libro III (cc. 158r–168r).
+  (diplomatico ⇄ interpretativo). Questa release (MC-2) aggiunge i capitoli
+  VI–X del Libro III (cc. 168r–183v) a quelli di MC-1 (proemio e capitoli I–V,
+  cc. 158r–168r); la c. 168r è condivisa fra i due micro-commit.
 type: dataset
 authors:
   - family-names: Longo
@@ -17,8 +18,8 @@ authors:
     email: luciano.longo@dedalus.com
     website: "https://luciano-longo77.github.io"
     # curatore ed editore dell'edizione digitale
-version: "MC-1"
-date-released: "2026-08-23"
+version: "MC-2"
+date-released: "2026-12-28"
 license: CC-BY-4.0
 repository-code: "https://github.com/luciano-longo77/castello-dell-anima-edizione"
 url: "https://github.com/luciano-longo77/castello-dell-anima-edizione"
@@ -30,6 +31,10 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.22058563"
     description: "DOI della versione MC-1"
+  # SEGNAPOSTO DOI MC-2: dopo il deposito Zenodo togliere «# » dalle tre righe e sostituire XXXXXXXX
+  # - type: doi
+  #   value: "10.5281/zenodo.XXXXXXXX"
+  #   description: "DOI della versione MC-2"
 keywords:
   - "Castello dell'anima"
   - "Teresa di San Geronimo"

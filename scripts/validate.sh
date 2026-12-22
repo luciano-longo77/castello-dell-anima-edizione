@@ -7,7 +7,7 @@
 # Uso:   ./scripts/validate.sh [DIR_MC]     (default: Micro-commits/MC-1)
 #        (eseguibile da qualunque cartella: la radice del repo è dedotta
 #         dalla posizione dello script)
-# Richiede: python3 + lxml, xmllint (libxml2-utils), jing.
+# Richiede: python3 + lxml + saxonche, xmllint (libxml2-utils), jing.
 # =====================================================================
 set -euo pipefail
 
@@ -47,7 +47,9 @@ echo "== 4) guardia puntatori =="
 python3 "$WF/guardia_puntatori.py" "$TEXT"
 echo "== 5) guardia apparato =="
 python3 "$WF/guardia_apparato.py" "$TEXT"
-echo "== 6) regressione (gli input errati vengono respinti) =="
+echo "== 6) regole Schematron dell'ODD =="
+python3 "$WF/guardia_schematron.py" "$TEXT"
+echo "== 7) regressione (gli input errati vengono respinti) =="
 if [ -f "$MC/tests/run_regression.py" ]; then
   python3 "$MC/tests/run_regression.py"
 else

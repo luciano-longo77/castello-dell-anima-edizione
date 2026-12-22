@@ -11,7 +11,7 @@
 
 ## A cosa serve questo documento
 
-Questo file spiega **cosa contiene il `teiHeader`**, **come è organizzato** e **quali obiettivi persegue** nel micro‑commit MC2 (Libro III, capp. VI–X). È guida di lettura per chi apre il file XML e promemoria di coerenza con MC1 (di cui MC2 **estende** la cartulazione e la numerazione dei §§, mantenendo invariati modello, schema e vocabolari).
+Questo file spiega **cosa contiene il `teiHeader`**, **come è organizzato** e **quali obiettivi persegue** nel micro‑commit MC2 (Libro III, capp. VI–X). È guida di lettura per chi apre il file XML e promemoria di coerenza con MC1 (di cui MC2 **estende** la cartulazione e la numerazione dei §§, mantenendo invariati modello, grammatica dello schema e vocabolari).
 
 Il `teiHeader` è distinto dal file dati del `<text>`: descrive *il modello*, non il contenuto trascritto. I due file restano **separati** e uniti via `<xi:include href="TEI-Header.xml" xpointer="element(/1/1)"/>`, così l’header è modellato una sola volta e i puntatori del testo risolvono a validazione.
 
@@ -58,12 +58,16 @@ Il `classDecl` dichiara i **17 stati mistici** come `taxonomy xml:id="stati-mist
 
 | Categoria (`xml:id`) | Attestato in MC2 |
 |---|:--:|
-| `nudita-anima`, `bacio` | ✓ (cap. VI) |
-| `matrimonio-spirituale` | ✓ (VII–X) |
-| `trasformazione`, `unione` | ✓ |
-| `cella-secreta`, `contemplazione-infusa` | ✓ (VIII–X) |
-| `annichilimento`, `deificazione` | ✓ (IX–X) |
-| `notte`, `quiete`, `oblivione-sonno` | ✓ |
+| `matrimonio-spirituale`, `quiete` | ✓ (VI–X) |
+| `unione` | ✓ (VI–VIII, X) |
+| `nudita-anima` | ✓ (VI) |
+| `bacio` | ✓ (VI, VII) |
+| `oblivione-sonno` | ✓ (VI, IX, X) |
+| `cella-secreta` | ✓ (VII–IX) |
+| `trasformazione`, `annichilimento` | ✓ (VII, IX, X) |
+| `notte` | ✓ (VIII, IX) |
+| `contemplazione-infusa` | ✓ (IX, X) |
+| `deificazione` | ✓ (IX) |
 | `silentio`, `otio`, `scordanza`, `indifferenza`, `purga` | — (attestati in MC1) |
 
 Le **fonti** (`<listBibl type="fontes">`): Vulgata (`#bible-vulgate`, bersaglio di *Gal 2,20* e *Ps 88,2*), Molinos (`#molinos-guida`), Ávila (`#avila-castello`). Resta il `<listBibl type="studi">` con la bibliografia critica, e la tassonomia di lavoro `fase`.
@@ -71,8 +75,8 @@ Le **fonti** (`<listBibl type="fontes">`): Vulgata (`#bible-vulgate`, bersaglio 
 ## Validazione e schema
 
 Modello formalizzato con metodologia ODD:
-- **`castello-anima-odd.odd`** — la specifica (documentazione, moduli, confine del tag set, Schematron). In MC2 l’etichetta interna è aggiornata a «MC-2, capp. VI–X»; le **regole** sono invariate rispetto a MC1.
-- **`castello-anima-odd.rng`** — lo schema compilato (RELAX NG + Schematron), invariato. Il file dati lo dichiara con due PI:
+- **`castello-anima-odd.odd`** — la specifica (documentazione, moduli, confine del tag set, Schematron). In MC2 l’etichetta interna è aggiornata a «MC-2, capp. VI–X»; la grammatica è invariata rispetto a MC1, e alle due regole Schematron di MC1 (integrità dei puntatori, tassonomia `fase`) se ne aggiungono due (`term/@ref` agli stati, disciplina di `<retrace>`).
+- **`castello-anima-odd.rng`** — lo schema compilato (RELAX NG + Schematron), con le stesse quattro regole dell’ODD. `jing` ne esegue la parte RELAX NG, `guardia_schematron.py` le regole Schematron. Il file dati lo dichiara con due PI:
 
 ```xml
 <?xml-model href="castello-anima-odd.rng" type="application/xml"
