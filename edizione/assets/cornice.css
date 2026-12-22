@@ -1,0 +1,161 @@
+/* Il Castello dell'anima: cornice comune delle pagine dell'edizione.
+   I colori si scrivono solo in :root; contrasti: python edizione/strumenti/controlla_contrasti.py */
+
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:200 900;font-display:swap;
+  src:url("fonts/SourceSerif4Variable-Roman.ttf.woff2") format("woff2")}
+@font-face{font-family:"Source Serif 4";font-style:italic;font-weight:200 900;font-display:swap;
+  src:url("fonts/SourceSerif4Variable-Italic.ttf.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:200 900;font-display:swap;
+  src:url("fonts/SourceSans3VF-Upright.ttf.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-style:italic;font-weight:200 900;font-display:swap;
+  src:url("fonts/SourceSans3VF-Italic.ttf.woff2") format("woff2")}
+
+:root{
+  /* struttura */
+  --fondo:#FFFFFF;
+  --fondo-testata:#F6F3EE;
+  --fondo-elenco:#EFEBE3;
+  --filetto:#E4DED3;
+  --filetto-forte:#CFC6B6;
+  --barra:#2A2320;
+  --barra-testo:#E9DFD2;
+  --chiaro:#FFFFFF;
+  --inchiostro:#1F1B16;
+  --secondario:#6A6154;
+  --seppia:#5A4632;
+  --accento:#6B2737;
+  --accento-scuro:#4A1A26;
+  /* fenomeni: solo dentro il testo e nel pannello */
+  --stato:#3F5F4B;
+  --variante:#7A4F22;
+  --aggiunta:#2F5E86;
+  --aggiunta-fondo:#E3EDF7;
+  --cancellatura:#A83232;
+  --integrazione-fondo:#EFE6D2;
+  /* tipografia */
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3","Segoe UI",Arial,sans-serif;
+  --c-minimo:.75rem;
+  --c-nota:.8125rem;
+  --c-piccolo:.875rem;
+  --c-base:.9375rem;
+  --c-corpo:1rem;
+  --c-testo:1.1875rem;
+  --c-titolo3:1.375rem;
+  --c-titolo2:1.5rem;
+  --c-titolo1:2.25rem;
+  /* spaziature */
+  --s1:.25rem;
+  --s2:.5rem;
+  --s3:.75rem;
+  --s4:1rem;
+  --s5:1.25rem;
+  --s6:2rem;
+  --s7:2.5rem;
+  --s8:3.5rem;
+  --larghezza:89rem;
+  --colonna:45rem;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;
+  background:var(--fondo);color:var(--inchiostro);font:400 var(--c-corpo)/1.55 var(--sans)}
+a{color:var(--accento)}
+a:hover{color:var(--accento-scuro)}
+:focus-visible{outline:2px solid var(--accento);outline-offset:2px}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.25}
+.fascia{width:100%;max-width:var(--larghezza);margin:0 auto;padding-left:var(--s6);padding-right:var(--s6)}
+
+.salta{position:absolute;left:-999rem;padding:var(--s3) var(--s4);background:var(--fondo)}
+.salta:focus{left:var(--s4);top:var(--s4);z-index:1}
+
+/* testata */
+.testata{background:var(--fondo-testata)}
+.testata>.fascia{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;
+  gap:var(--s2) var(--s6);padding-top:var(--s5);padding-bottom:var(--s4);line-height:normal}
+.opera{color:var(--inchiostro);font:600 var(--c-titolo2)/normal var(--serif);text-decoration:none}
+.opera span{font-weight:400;color:var(--secondario)}
+.rilascio{margin:0;font-size:var(--c-nota);color:var(--secondario)}
+.rilascio strong{color:var(--inchiostro)}
+.barra{background:var(--barra)}
+.barra .fascia{display:flex;flex-wrap:wrap;gap:0 1.75rem;font-size:var(--c-base)}
+.barra a{display:inline-flex;align-items:center;min-height:44px;color:var(--barra-testo);text-decoration:none}
+.barra a:hover{color:var(--chiaro);text-decoration:underline}
+.barra a:focus-visible{outline-color:var(--barra-testo);outline-offset:-2px}
+.barra a[aria-current=page]{color:var(--chiaro);font-weight:600;box-shadow:inset 0 -3px 0 var(--chiaro)}
+
+/* corpo */
+main{flex:1 0 auto;padding-top:var(--s7);padding-bottom:var(--s8)}
+main.documento>*{max-width:var(--colonna)}
+main.lettura{display:flex;flex-wrap:wrap;align-items:flex-start;gap:var(--s7)}
+.indice{flex:1 1 200px;max-width:220px;font-size:var(--c-base);line-height:normal}
+.indice ol,.indice ul{list-style:none;margin:0 0 var(--s5);padding:0}
+.indice a{display:block;padding:var(--s2) var(--s3);text-decoration:none}
+.indice a:hover{text-decoration:underline}
+.indice a[aria-current=page]{color:var(--inchiostro);font-weight:600;box-shadow:inset 3px 0 0 var(--accento)}
+.capitolo{flex:999 1 560px;min-width:0;max-width:var(--colonna)}
+.pannello{flex:1 1 280px;max-width:320px;display:flex;flex-direction:column;gap:1.5rem}
+
+.etichetta{margin:0;padding:6px var(--s4);background:var(--fondo-elenco);color:var(--seppia);
+  font:600 var(--c-minimo)/normal var(--sans);letter-spacing:.06em;text-transform:uppercase}
+.indice .etichetta{margin-bottom:var(--s2);padding:6px var(--s3)}
+
+.riquadro{border:1px solid var(--filetto);font-size:var(--c-piccolo)}
+.riquadro>div{padding:var(--s4)}
+.riquadro h3{margin:0 0 10px;font-size:var(--c-titolo3)}
+.riquadro p{margin:0 0 var(--s2)}
+.riquadro p:last-child{margin-bottom:0}
+.riquadro h3+p{font-size:var(--c-base)}
+.riquadro dl{display:grid;grid-template-columns:auto 1fr;gap:6px var(--s3);margin:var(--s3) 0 0}
+.riquadro dt{color:var(--secondario)}
+.riquadro dd{margin:0;font-family:var(--serif)}
+.indirizzo{color:var(--secondario);overflow-wrap:anywhere}
+
+.luogo{margin:0 0 var(--s1);font-size:var(--c-nota);color:var(--secondario)}
+h1{margin:0 0 var(--s2);font-size:var(--c-titolo1);line-height:1.2}
+.argomento{margin:0 0 var(--s5);color:var(--seppia);font:italic 400 var(--c-testo)/1.55 var(--serif)}
+
+.comandi{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s5);margin-bottom:1.75rem;padding:10px 0;
+  border:solid var(--filetto);border-width:1px 0}
+.viste{display:inline-flex;overflow:hidden;border:1px solid var(--filetto-forte);border-radius:4px}
+.viste button{min-height:44px;padding:0 var(--s4);border:0;background:var(--fondo);color:var(--inchiostro);
+  font:600 var(--c-piccolo)/normal var(--sans);cursor:pointer}
+.viste button[aria-pressed=true]{background:var(--accento);color:var(--chiaro)}
+.viste button:disabled{cursor:not-allowed}
+.viste button:focus-visible{outline-offset:-4px}
+.viste button[aria-pressed=true]:focus-visible{outline-color:var(--chiaro)}
+.legenda{display:flex;flex-wrap:wrap;gap:6px var(--s4);margin:0;padding:0;list-style:none;font-size:var(--c-nota)}
+
+.testo{font:400 var(--c-testo)/1.75 var(--serif)}
+.testo p{position:relative;margin:0 0 var(--s5);padding-left:3rem}
+.testo p:target{background:var(--fondo-testata)}
+.par{position:absolute;left:0;top:var(--s1);color:var(--secondario);font:400 var(--c-nota)/1.75 var(--sans);text-decoration:none}
+.par:hover{text-decoration:underline}
+
+/* fenomeni */
+.stato{color:var(--stato);border-bottom:2px dotted var(--stato)}
+.variante{color:var(--variante);border-bottom:1px solid var(--variante)}
+.aggiunta{color:var(--aggiunta);background:var(--aggiunta-fondo);padding:0 3px}
+/* aggiunte a margine (@place del TEI): fascia propria sotto il paragrafo; tutte le altre restano nel rigo */
+.aggiunta[data-place^=margin],.aggiunta[data-place=top],.aggiunta[data-place=bottom]{display:block;margin-top:var(--s2);padding:0 var(--s2)}
+.cancellatura{color:var(--cancellatura);text-decoration:line-through}
+.integrazione{background:var(--integrazione-fondo);padding:0 3px}
+.lacuna{color:var(--secondario)}
+.etichetta.di-variante{color:var(--variante)}
+
+.vicini{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s3);margin-top:var(--s7);padding-top:var(--s4);
+  border-top:1px solid var(--filetto);font-size:var(--c-base);font-weight:600}
+.vicini a{text-decoration:none}
+.vicini a:hover{text-decoration:underline}
+
+/* piè di pagina */
+.piede{background:var(--fondo-testata);border-top:1px solid var(--filetto);font-size:var(--c-nota);color:var(--secondario)}
+.piede .fascia{padding-top:var(--s5);padding-bottom:var(--s5)}
+.piede p{max-width:60rem;margin:0 0 var(--s3)}
+.piede ul{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s6);margin:0;padding:0;list-style:none}
+
+@media (max-width:40rem){
+  .fascia{padding-left:var(--s4);padding-right:var(--s4)}
+  .indice,.pannello{flex-basis:100%;max-width:none}
+}
