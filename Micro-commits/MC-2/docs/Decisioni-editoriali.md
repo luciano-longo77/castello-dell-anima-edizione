@@ -13,13 +13,13 @@ Questo registro elenca le **decisioni editoriali sostanziali** prese nel MC‑2 
 ## Principi applicati
 
 - **`orig` = forma del manoscritto** (dato documentario); **`reg` = regolarizzazione**. La morfologia e il lessico d'autrice non si modernizzano: resta la forma d'autrice.
-- **Accentazione e grafia minima** (accento grave/acuto, *j/i*, scempie/doppie di modesto rilievo) **normalizzate tacitamente** sul livello interpretativo, senza marcatura puntuale (dichiarato nell'`editorialDecl`).
+- **Nessuna normalizzazione tacita**: anche accenti, *j/i* e maiuscole sono regolarizzati sul livello interpretativo con `orig`/`reg` (dichiarato nell'`editorialDecl`); doppie e scempie e oscillazioni vocaliche restano come in autografo.
 - Il nesso latineggiante **`-ti-` (‑*tione*) non si normalizza** in ‑*zione*.
 - Ogni integrazione o congettura editoriale è **esplicita e attribuita** (`@resp`, `@cert`); il dato non è mai soppresso.
 
 ## 1. Regola «lezione = interpretativa»
 
-Dove la trascrizione interpretativa **diverge dalla diplomatica in una lezione** (parola o morfema diverso), la lezione interpretativa è portata nel livello `<reg>`, mentre la forma d'autrice resta in `<orig>`; **non** si usa `sic`/`corr`. In MC‑2 i casi **sostanziali** sono **95** (VI 41 · VII 7 · VIII 19 · IX 17 · X 11), distinti dalle 753 normalizzazioni grafiche e dalle 23 abbreviazioni: l'elenco completo per capitolo e § è in [`censimento-reg.md`](censimento-reg.md). Esempi: *mi→vi, bene→beve, diverso→diserto, intendire→insolite, alla→ella, «la grandezza»→«le grandezze»* (cap. IX); *gloria→gratia, poni→trovi, E→O, coi→voi, andano→andamo* (cap. X).
+Dove la trascrizione interpretativa **diverge dalla diplomatica in una lezione** (parola o morfema diverso), la lezione interpretativa è portata nel livello `<reg>`, mentre la forma d'autrice resta in `<orig>`; **non** si usa `sic`/`corr`. In MC‑2 i casi **sostanziali** sono **93** (VI 41 · VII 7 · VIII 19 · IX 17 · X 9), distinti dalle 751 normalizzazioni grafiche e dalle 23 abbreviazioni: l'elenco completo per capitolo e § è in [`censimento-reg.md`](censimento-reg.md). Esempi: *mi→vi, bene→beve, diverso→diserto, intendire→insolite, alla→ella, «la grandezza»→«le grandezze»* (cap. IX); *gloria→gratia, poni→trovi, E→O, coi→voi, andano→andamo* (cap. X).
 
 ## 2. Letture verificate sull'autografo (correttive della trascrizione interpretativa)
 
@@ -37,7 +37,7 @@ Il **secondo giro di riscontro** sull'autografo ha corretto, sempre per lettura 
 - **Correzioni *currente calamo*** rese con `<subst>` (del+add) dentro la `rdg`: p. es. cap. X *impronta* (‑e‑→‑o‑, ×2), *buonissime*, *annichilatione* (‑e‑→‑i‑); cap. VII *liquiefatte* (prima stesura *liqueefatte*, ‑e‑→‑i‑, ×2); cap. IX *chiarezze* (‑a→‑e), *si* (‑e→‑i).
 - **Rivergature** (mano tarda T3) rese con `<retrace hand="#ink_3-dark" resp="#s-teresa">`, **fuori** apparato, testo invariato (24 occorrenze in MC‑2).
 - **`@varSeq`**: usato solo con ≥2 `<rdg>` concorrenti — in MC‑2 **0 casi**.
-- **`<supplied>`**: 22 integrazioni editoriali su guasto (`@reason="hole"` e, per il cap. IX, `@reason="abrasion"` su *d[e]l lambino*), con `@resp="#editor"` `@cert`; i guasti **non integrati** sono resi con `<gap>` (20 casi: `@reason="hole"` per i buchi di §80 e §87, `@reason="illegible"` altrove).
+- **`<supplied>`**: 22 integrazioni editoriali su guasto (`@reason="hole"` e `@reason="abrasion"` ai §§76, 92 e 175, quest'ultimo su *d[e]l lambino*), con `@resp="#editor"` `@cert`; i guasti **non integrati** sono resi con `<gap>` (20 casi: `@reason="hole"` per i buchi di §80 e §87, `@reason="illegible"` altrove).
 
 ## 4. Lessico mistico — il «soggillo» (cap. X)
 

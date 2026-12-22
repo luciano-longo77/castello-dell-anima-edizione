@@ -54,9 +54,9 @@
         "172v"
       ],
       "elements": {
-        "choice": 284,
-        "orig": 275,
-        "reg": 275,
+        "choice": 283,
+        "orig": 274,
+        "reg": 274,
         "abbr": 9,
         "expan": 9,
         "sic": 0,
@@ -191,9 +191,9 @@
         "179v"
       ],
       "elements": {
-        "choice": 227,
-        "orig": 221,
-        "reg": 221,
+        "choice": 226,
+        "orig": 220,
+        "reg": 220,
         "abbr": 6,
         "expan": 6,
         "sic": 0,
@@ -259,9 +259,9 @@
         "expan": 3,
         "sic": 0,
         "corr": 0,
-        "app": 9,
-        "lem": 9,
-        "rdg": 9,
+        "app": 13,
+        "lem": 13,
+        "rdg": 13,
         "del": 10,
         "add": 8,
         "subst": 4,
@@ -303,16 +303,16 @@
         "183v"
       ],
       "elements": {
-        "choice": 91,
-        "orig": 89,
-        "reg": 89,
+        "choice": 89,
+        "orig": 87,
+        "reg": 87,
         "abbr": 2,
         "expan": 2,
         "sic": 0,
         "corr": 0,
-        "app": 9,
-        "lem": 9,
-        "rdg": 9,
+        "app": 12,
+        "lem": 12,
+        "rdg": 12,
         "del": 9,
         "add": 7,
         "subst": 4,
@@ -333,6 +333,6 @@
     }
   },
   "xml_ids_text": 162,
-  "sha256_text": "aa88382f20774856",
-  "sha256_header": "7688e24635bab9af"
+  "sha256_text": "e2d7941e36e0efb7",
+  "sha256_header": "dde7788202df8b02"
 }

@@ -65,7 +65,7 @@ In MC‑2 il `<body>` contiene il **Libro III, capp. VI–X** (non c’è proemi
 ## Layer 1 — filologico-grafico
 
 ### Trascrizione a due livelli (`<choice>`)
-La lezione diplomatica e la sua regolarizzazione coesistono, senza che l’una sostituisca l’altra (in MC‑2 se ne contano **871** coppie: **848** `orig`/`reg`, **23** `abbr`/`expan`, **0** `sic`/`corr`). Le `reg` assolvono due funzioni distinte — normalizzazioni grafiche reversibili e **lezioni sostanziali** (regola «lezione = interpretativa») — censite in [`censimento-reg.md`](censimento-reg.md).
+La lezione diplomatica e la sua regolarizzazione coesistono, senza che l’una sostituisca l’altra (in MC‑2 se ne contano **867** coppie: **844** `orig`/`reg`, **23** `abbr`/`expan`, **0** `sic`/`corr`). Le `reg` assolvono due funzioni distinte — normalizzazioni grafiche reversibili e **lezioni sostanziali** (regola «lezione = interpretativa») — censite in [`censimento-reg.md`](censimento-reg.md).
 
 ```xml
 <choice><orig>à</orig><reg resp="#editor">a</reg></choice>
@@ -73,10 +73,10 @@ La lezione diplomatica e la sua regolarizzazione coesistono, senza che l’una s
 ```
 
 ### Fenomeni materiali e correzioni autoriali
-Dentro l’apparato (`<app>`): `<del>`, `<add>` (`@place`/`@hand`/`@resp`), `<subst>`. Inline, **fuori** dall’apparato: `<retrace>` (rivergatura a inchiostro, mano `#ink_3-dark`, testo invariato; **24** occorrenze in MC‑2), `<unclear>`, `<gap>` (**19**), `<supplied>` (**25** integrazioni editoriali; `@reason="hole"|"abrasion"`).
+Dentro l’apparato (`<app>`): `<del>`, `<add>` (`@place`/`@hand`/`@resp`), `<subst>`. Inline, **fuori** dall’apparato: `<retrace>` (rivergatura a inchiostro, mano `#ink_3-dark`, testo invariato; **24** occorrenze in MC‑2), `<unclear>`, `<gap>` (**20**), `<supplied>` (**22** integrazioni editoriali; `@reason="hole"|"abrasion"`).
 
 ### Apparato genetico d’autrice
-Ogni `<app>` (**93** in MC‑2) ha un `<lem wit="#txt-c">` e **una sola** `<rdg wit="#txt-b0">`, con `<del>`/`<add>`/`<subst>` **dentro** la lettura; `@varSeq` si usa **solo** quando concorrono ≥2 `<rdg>` (**0 casi** in MC‑2). I blocchi marginali sono una `<rdg>` con `<add>` senza `<subst>`.
+Ogni `<app>` (**101** in MC‑2) ha un `<lem wit="#txt-c">` e **una sola** `<rdg wit="#txt-b0">`, con `<del>`/`<add>`/`<subst>` **dentro** la lettura; `@varSeq` si usa **solo** quando concorrono ≥2 `<rdg>` (**0 casi** in MC‑2). Le aggiunte marginali tarde (mano T3, `#ink_3-dark`) stanno nel `<lem>` come `<add>`, senza `<subst>`; la `<rdg wit="#txt-b0">` resta vuota, perché la prima stesura non le contiene.
 
 | `xml:id` | Livello genetico |
 |---|---|

@@ -73,8 +73,8 @@ Restano invariati, senza marcatura: le forme con `h`- (*haver*) e le apocopi; le
 
 Dove la trascrizione interpretativa **diverge dalla diplomatica in una lezione** (parola o morfema
 diverso), la lezione interpretativa è portata nel livello `<reg>`, mentre la forma d'autrice resta in
-`<orig>`; **non** si ricorre a `sic`/`corr`. In MC-2 i casi sostanziali sono **95** (cap. VI 41, VII 7,
-VIII 19, IX 17, X 11): l'elenco completo, distinto dalle sole normalizzazioni grafiche, è in
+`<orig>`; **non** si ricorre a `sic`/`corr`. In MC-2 i casi sostanziali sono **93** (cap. VI 41, VII 7,
+VIII 19, IX 17, X 9): l'elenco completo, distinto dalle sole normalizzazioni grafiche, è in
 `censimento-reg.md`. Esempi: *mi→vi, bene→beve, diverso→diserto, intendire→insolite, tue→tre,
 alcuna→alcuno, «la grandezza»→«le grandezze»*. Anche le forme non standard dell'interpretativa, quando
 **verificate sull'autografo**, sono accolte in `reg` (cap. IX: *profondità→profundità §173,
@@ -91,7 +91,8 @@ teologicamente sensibili:
   concorrono ≥2 `<rdg>`;
 - dentro la lettura: `<del>` (cancellature), `<add>` (aggiunte interlineari/marginali), `<subst>`
   (sostituzione come evento unico), con `@place`, `@hand`, `@resp`;
-- i blocchi marginali sono una `<rdg>` con `<add>` senza `<subst>`;
+- le aggiunte marginali tarde (mano T3, `#ink_3-dark`) stanno nel `<lem>` come `<add>`, senza `<subst>`;
+  la `<rdg wit="#txt-b0">` resta vuota, perché la prima stesura non le contiene;
 - **`<retrace>`** (rivergatura a inchiostro, testo invariato) è codificato **fuori** dall'apparato,
   con `@hand="#ink_3-dark"` (mano tarda T3) e `@resp="#s-teresa"`.
 

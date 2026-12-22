@@ -1,6 +1,6 @@
-47524f7d5e93e786a1b76f534ff980126d2f02312ca6c6affdd9e4d21bbfcb1c  castello-anima-MC2-completed.xml
-534eca7f49fbcd12b3ab0f6c3a011d09bacb196dbe9f75e8a1db56243ef47c60  ../../output/castello-anima-lettura.html
-e2d8945c6666097d51a914e7b6dcb9d25d59ab497af71d8eb19454d1a0e0f057  ../../output/castello-anima-teiHeader.html
-a0d6d083db75b1a960810e209e4a8499214a780aa5ec1d6399beae7e728f20b5  ../../output/teiHeader_viewer.html
+33b25ea3b6131e11d6c3ff79ed884d676cfa3c9cf8c58120b450d5393e49425b  castello-anima-MC2-completed.xml
+44ecfe7e853b827c32daea5618827378697be8c0b60fc17f1fad5043bc5b942c  ../../output/castello-anima-lettura.html
+07bdc277ff12027cba65c1c3713912bbae011363092da6a86dc04d25af292272  ../../output/castello-anima-teiHeader.html
+c28eb7c96657d9bf718a734ce6039523fdc9c03fc4483b1cd3859a28bd57cbce  ../../output/teiHeader_viewer.html
 f84d01cdbf32134d297cb584d7115007f4ea349db50cc928946502f127af4483  ../../output/cartulazione/schema-carte.html
-29e64ebec45bc1120ff0f7c6d69806d851161df8ee37ac14e217efe2208c1289  ../../tool/viewer-stati-mistici.html
+3cbbb36183feea80e393435089e7db52f70d63a1ec3bb1c3d74b74e062fe1537  ../../tool/viewer-stati-mistici.html

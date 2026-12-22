@@ -14,6 +14,33 @@ guardia puntatori → guardia apparato (retrace/varSeq/corr + cartulazione). La 
 resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate atteso «MC incompleto».
 
 ---
+## [2026-12-22] - visualizzatori degli stati: cambi di riga
+### Fixed
+- `tool/viewer-stati-mistici.html` e `site/stati-mistici.html`: la funzione `readText` ignorava `<lb/>` e attaccava le parole («del bacioche»); ora l'a capo vale uno spazio e `<lb break="no"/>` lascia unita la parola. Aggiornata la riga del visualizzatore in `SHA256SUMS.txt`. Dati TEI invariati.
+
+## [2026-12-22] - aggiunte marginali nei criteri, visualizzatori degli stati aggiornati
+### Changed
+- `Nota-al-testo.md` §5 e `teiText-README.md`: le aggiunte marginali tarde stanno nel `lem`, con la `rdg` di Tb0 vuota, come già nella codifica. `tool/viewer-stati-mistici.html` e `site/stati-mistici.html`: la copia incorporata di MC-2, ferma a prima del 21 dicembre, è sostituita con il master attuale; aggiornata la riga del visualizzatore in `SHA256SUMS.txt`. Dati TEI invariati.
+
+## [2026-12-22] - §183 e §192 secondo l'autografo, aggiunte in apparato, documenti allineati
+### Changed
+- **§183 *fuor*, §192 *siane***: tolte le due `choice` che nell'interpretativo davano *fior* e *tiene*, entrate con `b4d1c6d`; vale in tutti e due i livelli la lezione dell'autografo (`Decisioni-editoriali.md` §2).
+- **§106 *à→è*, §140 *à→ha***: ridotte a una sola `choice` quelle annidate; i due livelli non cambiano.
+- **Sette aggiunte portate in `app`/`lem`/`rdg`**: §169 *cui*, §174 *quasi*, §179 *volte* e *fà*, §188 *cioè… vuolere*, §190 *le* (mano tarda: `add` nel `lem`, `rdg` di Tb0 vuota, come §§87 e 119); §183 *imagine* (prima mano: `add` nella `rdg`, come §82). Nessun `add`, `del` o `subst` resta fuori dall'apparato.
+- **`TEI-Header.xml`**: l'`editorialDecl` dichiara che non c'è normalizzazione tacita, come la *Nota al testo* §3; nuova `<change>` nel `revisionDesc`.
+- **Conteggi**: `choice` da 871 a **867**, `orig`/`reg` da 848 a **844** (grafiche da 753 a **751**, lezioni sostanziali da 95 a **93**), `abbr`/`expan` **23**; `app`/`lem`/`rdg` da 94 a **101**; `add` **60**, `del` **76**, `subst` **30** e paragrafi **120** invariati. Il livello diplomatico non cambia.
+- Allineati `README.md`, `docs/README.md`, `Nota-al-testo.md`, `censimento-reg.md`, `Introduzione-III,6-10.md`, `Decisioni-editoriali.md`, `teiText-README.md` e `Header-README.md`: conteggi, normalizzazione tacita, §114 secondo l'autografo, §153 *Dico*, `supplied` per abrasione ai §§76, 92 e 175.
+- Rigenerati il master, `castello-anima-lettura.html`, `castello-anima-teiHeader.html`, `teiHeader_viewer.html` e `SHA256SUMS.txt`.
+
+## [2026-12-22] - verifica di MC-2: percorso dell'ODD nel master, fine riga
+### Fixed
+- **Master di release** (`castello-anima-MC2-completed.xml`, riga 920): `schemaRef/@url` riportato a `../castello-anima-odd.odd`. Il percorso, già corretto in `bea2bed`, era tornato a `castello-anima-odd.odd` con la rigenerazione di `b4d1c6d`; da `data/release/` l'ODD sta nella cartella superiore. È l'unica differenza fra il master e il testo risolto via XInclude.
+- `SHA256SUMS.txt`: aggiornata la sola riga del master.
+### Added
+- `.gitattributes` nella radice: fine riga LF per `*.sh` e `*.xml`, anche nelle copie di lavoro su Windows.
+### Note
+- Conteggi ricalcolati dall'XML: `choice` **871** (`orig`/`reg` **848**, `abbr`/`expan` **23**), `app`/`lem`/`rdg` **94**, `add` **60**, `del` **76**, `subst` **30**, paragrafi **120**; puntatori pendenti **0**. Testo e header invariati.
+
 ## [2026-12-21] - §114: citazione di Gal 2,20 riletta sull'autografo
 ### Changed
 - **§114** (cap. VII, c. 173v): riscontro sull'autografo, che legge «può dire con San Paolo Nico ego sed non ego, nimis ve/ro in me Christus». «Nico» entra nel `<quote>`, cioè la citazione comincia con «Nico ego sed non ego» e «San Paolo» resta fuori. Nel `<quote>` *vivit* diventa **«nimis»** (`nimis ve<lb break="no"/>ro`), senza `choice`: è la lezione d'autrice e vale in tutti e due i livelli. Il `<bibl>` Gal 2,20 resta.

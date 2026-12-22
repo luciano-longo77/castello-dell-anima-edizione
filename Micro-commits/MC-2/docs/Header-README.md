@@ -29,7 +29,7 @@ Metadati editoriali in senso stretto: titolo, autrice, curatore, licenza, e la d
 
 ### `encodingDesc`
 - `projectDesc`: obiettivi del modello (tre layer; due livelli; apparato genetico).
-- `editorialDecl`: criteri editoriali. In MC2 sono resi espliciti: **normalizzazione tacita** (non marcata) di accentazione e grafia minima (accento grave/acuto, *j/i*, scempie/doppie di modesto rilievo), che seguono la grafia diplomatica; marcate con `orig`/`reg`, `abbr`/`expan`, `app` solo le normalizzazioni di rilievo. Regola **«lezione = interpretativa»**. Rapporto operativo dei testimoni‑cardine (`lem @wit="#txt-c"` = testo costituito; `rdg @wit="#txt-b0"` = stato base). Distinzione delle due funzioni delle `reg` (grafiche vs sostanziali).
+- `editorialDecl`: criteri editoriali. In MC2 sono resi espliciti: **nessuna normalizzazione tacita**; ogni regolarizzazione del livello interpretativo, accenti e *j/i* compresi, è marcata con `orig`/`reg` (o `abbr`/`expan`). Regola **«lezione = interpretativa»**. Rapporto operativo dei testimoni‑cardine (`lem @wit="#txt-c"` = testo costituito; `rdg @wit="#txt-b0"` = stato base). Distinzione delle due funzioni delle `reg` (grafiche vs sostanziali).
 - `tagsDecl`: il "tag set core" (vedi sotto).
 - `classDecl`: il **vocabolario controllato degli stati mistici** (`taxonomy xml:id="stati-mistici"`), bersaglio di `term/@ref`.
 
@@ -83,7 +83,7 @@ Modello formalizzato con metodologia ODD:
 
 ## In sintesi
 
-Il `teiHeader` di MC2 estende quello di MC1 (stessa modellazione, cartulazione 168r–183v, §§73–195) e ne dichiara in forma verificabile e citabile le scelte: tag set a tre layer, trascrizione a due livelli con normalizzazione tacita dichiarata, vocabolario controllato degli stati, esclusione dell’annotazione multiassiale, licenza CC BY 4.0.
+Il `teiHeader` di MC2 estende quello di MC1 (stessa modellazione, cartulazione 168r–183v, §§73–195) e ne dichiara in forma verificabile e citabile le scelte: tag set a tre layer, trascrizione a due livelli con regolarizzazioni tutte marcate, vocabolario controllato degli stati, esclusione dell’annotazione multiassiale, licenza CC BY 4.0.
 
 ---
 ## Licenza

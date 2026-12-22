@@ -79,7 +79,7 @@ Il micro‑commit comprende integralmente le carte:
 | Capitolo | Stato mistico / Tema | Carte | Paragrafi | Note strutturali |
 | :--- | :--- | :--- | :--- | :--- |
 | **VI** | Nudità dell’anima + Bacio | 168r–172v | §§ 73–107 | Due rubriche (*nudità* / *bacio*). Apre su 168r (confine con MC‑1). L’anima «pura come un lacidissimo christallo». |
-| **VII** | Matrimonio spirituale | 173r–175r | §§ 108–131 | Le due statuette di cera che «si liquefanno insieme». *Vivit vero in me Christus* (Gal 2,20). |
+| **VII** | Matrimonio spirituale | 173r–175r | §§ 108–131 | Le due statuette di cera che «si liquefanno insieme». *Nimis vero in me Christus* (Gal 2,20). |
 | **VIII** | Cella secreta | 175v–179v | §§ 132–160 | *Secretum meum mihi*. Quadripartizione dell’anima; il «centro del Mare». Explicit: *mi taccio*. |
 | **IX** | Passaggio alla cella di Dio + Solitudine | 179v–182r | §§ 161–182 | Due rubriche. «L’anima habita in Dio». *Misericordias Domini* (Ps 88,2). |
 | **X** | Soggillo (sigillo sponsale) | 182r–183v | §§ 183–195 | Il *soggillo* sul cuore; la *catena* e la «totale libertà di spirito»; i tre gradi (incipienti/proficienti/perfetti). |
