@@ -25,7 +25,7 @@ Il progetto adotta una strategia di **rilascio granulare (Micro-commits)**. Ogni
 
 ## 2. Struttura del Libro III (Piano dei Rilasci)
 
-L'edizione è suddivisa in 8 Micro-Commits (MC) tematici:
+L'edizione è suddivisa in 8 micro-commit (MC) tematici:
 
 | ID | Capitoli | Focus Tematico | Stato |
 | :--- | :--- | :--- | :--- |

@@ -96,7 +96,7 @@ Il lessico degli stati mistici è isolato da `<term ref="…">`, agganciato al v
 <term ref="#matrimonio-spirituale">matrimonio spirituale</term>
 ```
 
-I termini di lessico non-stato restano `<term>` nudi.
+Un `<term>` senza `@ref` marca un termine tecnico del lessico mistico non riconducibile a uno stato del vocabolario, come in MC‑1 (38 casi: *potenze*, *sposo*, *travagli*…); in MC‑2 il caso è uno solo (§76, *passioni*). Le 98 occorrenze indicate sopra sono quelle con `@ref`, su 99 `<term>` complessivi nel testo.
 
 ---
 
