@@ -1,6 +1,7 @@
 # CI dell'edizione - validazione
 
-A ogni `push`/`pull_request` che tocca i dati (`Micro-commits/**/data/**`), i modelli generici
+A ogni `push`/`pull_request` che tocca i dati (`Micro-commits/**/data/**`), le suite di regressione
+(`Micro-commits/**/tests/**`), i modelli generici
 (`tei-model/**`) o il workflow, GitHub Actions verifica che ciascun micro-commit resti
 **ben formato, valido e coerente**.
 
@@ -10,7 +11,7 @@ A ogni `push`/`pull_request` che tocca i dati (`Micro-commits/**/data/**`), i mo
 
 | File | Nome | Quando parte |
 |---|---|---|
-| `validate.yml` | **Validate MC** | modifiche a `Micro-commits/**/data/**`, a `tei-model/**`, al workflow o agli script; avvio manuale (`workflow_dispatch`) |
+| `validate.yml` | **Validate MC** | modifiche a `Micro-commits/**/data/**`, a `Micro-commits/**/tests/**`, a `tei-model/**`, al workflow o agli script; avvio manuale (`workflow_dispatch`) |
 | `changelog.yml` | **Changelog (fatti automatici)** | push che toccano `data/castello-anima-text.xml` o `TEI-Header.xml` di un MC non depositato; avvio manuale |
 
 Per ogni `Micro-commits/*/data/castello-anima-text.xml`, in sequenza:
@@ -48,8 +49,8 @@ la cui conformità piena si controlla in oXygen, non in CI.
 
 ## Lo schema è uno *snapshot* per micro-commit
 Ogni `Micro-commits/MC-<n>/data/castello-anima-odd.rng` è una **copia congelata** dello schema con
-cui quel micro-commit è stato validato e pubblicato: è parte della release, non un duplicato
-accidentale. La CI valida sempre ogni testo **contro l'RNG che sta nella sua stessa cartella**, così
+cui quel micro-commit è stato validato e pubblicato: è parte della release.
+La CI valida sempre ogni testo **contro l'RNG che sta nella sua stessa cartella**, così
 un MC già rilasciato resta riproducibile anche se lo schema evolve in un MC successivo. Lo schema è
 generato dall'ODD (`castello-anima-odd.odd` → `.rng`); l'ODD è la fonte normativa.
 

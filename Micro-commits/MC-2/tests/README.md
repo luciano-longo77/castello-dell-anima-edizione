@@ -1,9 +1,8 @@
 # `tests/` — Regressione della validazione (MC-2)
 
-La CI (`.github/workflows/validate.yml`) dimostra che i **dati buoni passano**.
-Questa suite dimostra il complemento necessario a un'edizione affidabile: che gli
-**input sbagliati vengano respinti** da schema e guardie. Non basta che lo schema
-*accetti* il dataset corrente; deve anche *impedire* configurazioni errate.
+La CI (`.github/workflows/validate.yml`) verifica che i **dati buoni passino**.
+Questa suite verifica il caso opposto, cioè che gli **input sbagliati vengano respinti**
+da schema e guardie, per le mutazioni elencate sotto.
 
 ## Come funziona
 

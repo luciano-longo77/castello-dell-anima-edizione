@@ -13,11 +13,11 @@
 
 Questo file spiega **cosa contiene il `teiHeader`**, **come è organizzato** e **quali obiettivi persegue** nel micro‑commit MC2 (Libro III, capp. VI–X). È guida di lettura per chi apre il file XML e promemoria di coerenza con MC1 (di cui MC2 **estende** la cartulazione e la numerazione dei §§, mantenendo invariati modello, grammatica dello schema e vocabolari).
 
-Il `teiHeader` è distinto dal file dati del `<text>`: descrive *il modello*, non il contenuto trascritto. I due file restano **separati** e uniti via `<xi:include href="TEI-Header.xml" xpointer="element(/1/1)"/>`, così l’header è modellato una sola volta e i puntatori del testo risolvono a validazione.
+Il `teiHeader` è distinto dal file dati del `<text>`: descrive *il modello*, l’altro il contenuto trascritto. I due file restano **separati** e uniti via `<xi:include href="TEI-Header.xml" xpointer="element(/1/1)"/>`, così l’header è modellato una sola volta e i puntatori del testo risolvono a validazione.
 
 ## Perché un `teiHeader` così esteso
 
-Il `teiHeader` è deliberatamente ricco perché sostiene due funzioni insieme:
+Il `teiHeader` è esteso perché sostiene due funzioni:
 
 1. **Funzione descrittiva**: chi ha scritto cosa, quando, su quale supporto, con quali mani, sotto quale licenza (il `msDesc` dell’autografo resta quello dell’opera intera: non cambia fra MC1 e MC2).
 2. **Funzione interpretativa (leggera)**: dichiarare il **vocabolario controllato degli stati mistici** (`<classDecl>`) e le **fonti** (`<listBibl>`), bersagli di `term/@ref` e dei rimandi intertestuali.
@@ -87,7 +87,7 @@ Modello formalizzato con metodologia ODD:
 
 ## In sintesi
 
-Il `teiHeader` di MC2 estende quello di MC1 (stessa modellazione, cartulazione 168r–183v, §§73–195) e ne dichiara in forma verificabile e citabile le scelte: tag set a tre layer, trascrizione a due livelli con regolarizzazioni tutte marcate, vocabolario controllato degli stati, esclusione dell’annotazione multiassiale, licenza CC BY 4.0.
+Il `teiHeader` di MC2 estende quello di MC1 (stessa modellazione, cartulazione 168r–183v, §§73–195) e ne dichiara le scelte: tag set a tre layer, trascrizione a due livelli con regolarizzazioni tutte marcate, vocabolario controllato degli stati, esclusione dell’annotazione multiassiale, licenza CC BY 4.0.
 
 ---
 ## Licenza

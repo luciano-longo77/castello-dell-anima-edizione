@@ -8,7 +8,7 @@
 
 ## A cosa serve questo documento
 
-Questo registro elenca le **decisioni editoriali sostanziali** prese nel MC‑2 (capp. VI–X), con motivazione e luogo (§). Completa i criteri generali di [`Autorita-editoriali.md`](Autorita-editoriali.md) (lo *statuto* di ogni marcatura) e la [`Nota-al-testo.md`](Nota-al-testo.md) (i criteri di trascrizione), dando conto delle scelte di MC‑2. Il censimento puntuale delle regolarizzazioni è in [`censimento-reg.md`](censimento-reg.md).
+Questo registro elenca le **decisioni editoriali sostanziali** prese nel MC‑2 (capp. VI–X), con motivazione e luogo (§). Completa i criteri generali di [`Autorita-editoriali.md`](Autorita-editoriali.md) (lo *statuto* di ogni marcatura) e la [`Nota-al-testo.md`](Nota-al-testo.md) (i criteri di trascrizione). Il censimento puntuale delle regolarizzazioni è in [`censimento-reg.md`](censimento-reg.md).
 
 ## Principi applicati
 
@@ -30,7 +30,7 @@ Due luoghi del cap. X dove la trascrizione interpretativa di partenza recava un 
 | X §192 (c. 183r) | *tiene* (con presunta correzione ‑e‑ su ‑a‑) | **siane** — nessuna correzione sul ms., al più lieve rivergatura a bassa certezza | autografo |
 | X §183 (c. 182r) | *fior di* | **fuor di** (= *privi di*) | autografo |
 
-Il **secondo giro di riscontro** sull'autografo ha corretto, sempre per lettura diretta del ms., un ulteriore gruppo di luoghi del livello diplomatico (la trascrizione di partenza leggeva o normalizzava male l'autografo): fra gli altri §76 «i primi m[ez]zi [de]l male» (non «volo») e «immodo» (non «innodo»), §129 «fiammieggiare» e «cossì», §131 «consomatione», §135 «sintimento», §152 «posesso» (×2), §190 «adormentate», oltre a dittografie rimosse (§97 «senza dubij», §139 «però», §143 «detto») e a lacune ridefinite (§80, §87 «pe[·]»), con §87 «siamo» (non «si») e «arrivati»; la lezione §80 *per dene[··]l → perdere il* e il «dubii» superstite di §97 sono poi marcati con `orig`/`reg`. Resta **come in autografo**, senza marcatura, §87 *sceglier[a]* (l'«a» integrata). Due ritocchi successivi: §149 *perciò* non è separazione ma parola spezzata a capo (`per<lb break="no"/>ciò`, tolta la `choice`); §76 *annichilatione* non è un buco ma una lettera illeggibile cancellata (`<del><gap reason="illegible"/></del>`), con il «per» aggiunto in interlinea. Un ultimo riscontro riguarda §114 (c. 173v), dove l'autografo legge «può dire con San Paolo Nico ego sed non ego, nimis vero in me Christus». La citazione di Gal 2,20 comincia con «Nico», che entra nel `<quote>`, e reca **«nimis»** dove la trascrizione aveva *vivit*. È la lezione d'autrice: resta in tutti e due i livelli, senza `choice`. Teresa cita a memoria, in forma deformata, e una nota di fonte (`note type="source"`, come in MC‑1) dà la lezione della Vulgata, «Vivo autem, iam non ego: vivit vero in me Christus». L'elenco completo è nel footer di [`censimento-reg.md`](censimento-reg.md).
+Il **secondo giro di riscontro** sull'autografo ha corretto, sempre per lettura diretta del ms., un ulteriore gruppo di luoghi del livello diplomatico (la trascrizione di partenza leggeva o normalizzava male l'autografo): fra gli altri §76 «i primi m[ez]zi [de]l male» (non «volo») e «immodo» (non «innodo»), §129 «fiammieggiare» e «cossì», §131 «consomatione», §135 «sintimento», §152 «posesso» (×2), §190 «adormentate», oltre a dittografie rimosse (§97 «senza dubij», §139 «però», §143 «detto») e a lacune ridefinite (§80, §87 «pe[·]»), con §87 «siamo» (non «si») e «arrivati»; la lezione §80 *per dene[··]l → perdere il* e il «dubii» superstite di §97 sono poi marcati con `orig`/`reg`. Resta **come in autografo**, senza marcatura, §87 *sceglier[a]* (l'«a» integrata). Due ritocchi successivi: §149 *perciò*, prima reso come separazione, è parola spezzata a capo (`per<lb break="no"/>ciò`, tolta la `choice`); §76 *annichilatione*, prima reso con un buco, ha una lettera illeggibile cancellata (`<del><gap reason="illegible"/></del>`), con il «per» aggiunto in interlinea. Un ultimo riscontro riguarda §114 (c. 173v), dove l'autografo legge «può dire con San Paolo Nico ego sed non ego, nimis vero in me Christus». La citazione di Gal 2,20 comincia con «Nico», che entra nel `<quote>`, e reca **«nimis»** dove la trascrizione aveva *vivit*. È la lezione d'autrice: resta in tutti e due i livelli, senza `choice`. Teresa cita verosimilmente a memoria, in forma deformata, e una nota di fonte (`note type="source"`, come in MC‑1) dà la lezione della Vulgata, «Vivo autem, iam non ego: vivit vero in me Christus». L'elenco completo è nel footer di [`censimento-reg.md`](censimento-reg.md).
 
 ## 3. Apparato genetico
 
@@ -41,7 +41,7 @@ Il **secondo giro di riscontro** sull'autografo ha corretto, sempre per lettura 
 
 ## 4. Lessico mistico — il «soggillo» (cap. X)
 
-Il **soggillo** (il sigillo con cui Dio «soggilla» l'anima‑sposa, cap. X) è codificato come `term/@ref="#matrimonio-spirituale"`: è un momento/segno del matrimonio spirituale, non un nuovo stato. I **17 stati** del vocabolario restano invariati (non se ne introducono di nuovi).
+Il **soggillo** (il sigillo con cui Dio «soggilla» l'anima‑sposa, cap. X) è codificato come `term/@ref="#matrimonio-spirituale"`: è un momento/segno del matrimonio spirituale. I **17 stati** del vocabolario restano invariati.
 
 ## 5. Struttura — capitoli a doppia rubrica
 
@@ -53,7 +53,7 @@ I **salti d'autrice** nella numerazione (§§98–99 nel VI; §177 nel IX) sono 
 
 ## 6. Modello e paratesto
 
-- **`listWit` a due gruppi**: *stati genetici dell'autografo* (Tb0–T4) vs *livello editoriale* (Tc). **Tc non è un testimone** ma la lezione costituita dall'editore.
+- **`listWit` a due gruppi**: *stati genetici dell'autografo* (Tb0–T4) vs *livello editoriale* (Tc). **Tc è la lezione costituita dall'editore**, distinta dai testimoni.
 - **ODD**: etichetta interna aggiornata a «MC-2, capp. VI–X»; la grammatica RELAX NG è **invariata** rispetto a MC‑1, mentre le regole Schematron passano da due a quattro: si aggiungono `stati-in-term` (`term/@ref` a una categoria di `#stati-mistici`) e `disciplina-retrace` (`@hand` e `@resp` presenti, fuori da `<app>`). Le quattro regole sono eseguite da `guardia_schematron.py`.
 - **Release**: master risolto `data/release/castello-anima-MC2-completed.xml` (XInclude di header+text), XSLT e `makechecksums.sh` rietichettati per MC‑2.
 

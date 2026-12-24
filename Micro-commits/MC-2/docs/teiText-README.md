@@ -73,7 +73,7 @@ La lezione diplomatica e la sua regolarizzazione coesistono, senza che l’una s
 ```
 
 ### Fenomeni materiali e correzioni autoriali
-Dentro l’apparato (`<app>`): `<del>`, `<add>` (`@place`/`@hand`/`@resp`), `<subst>`. Inline, **fuori** dall’apparato: `<retrace>` (rivergatura a inchiostro, mano `#ink_3-dark`, testo invariato; **24** occorrenze in MC‑2), `<unclear>`, `<gap>` (**20**), `<supplied>` (**22** integrazioni editoriali; `@reason="hole"|"abrasion"`).
+Dentro l’apparato (`<app>`): `<del>` e `<add>` (`@hand`/`@resp`; `@place` su **30** `<add>` su **60**, quelle fuori da `<subst>`), `<subst>` (**30**, senza attributi). Inline, **fuori** dall’apparato: `<retrace>` (rivergatura a inchiostro, mano `#ink_3-dark`, testo invariato; **24** occorrenze in MC‑2), `<unclear>`, `<gap>` (**20**), `<supplied>` (**22** integrazioni editoriali; `@reason="hole"|"abrasion"`).
 
 ### Apparato genetico d’autrice
 Ogni `<app>` (**101** in MC‑2) ha un `<lem wit="#txt-c">` e **una sola** `<rdg wit="#txt-b0">`, con `<del>`/`<add>`/`<subst>` **dentro** la lettura; `@varSeq` si usa **solo** quando concorrono ≥2 `<rdg>` (**0 casi** in MC‑2). Le aggiunte marginali tarde (mano T3, `#ink_3-dark`) stanno nel `<lem>` come `<add>`, senza `<subst>`; la `<rdg wit="#txt-b0">` resta vuota, perché la prima stesura non le contiene.
@@ -114,9 +114,9 @@ In MC‑2 le citazioni esplicite in `<cit>` sono **2**: *Gal 2,20* (cap. VII) e 
 ## Principi editoriali
 
 1. **Unità di riferimento = paragrafo** (`<p n="…">`); non si usa `<seg>`.
-2. **Trascrizione diplomatico-conservativa a due livelli**: nessuna normalizzazione oltre quella dichiarata e reversibile via `<choice>`: anche accenti e minimi tratti ortografici sono marcati con `orig`/`reg`, senza regolarizzazione tacita (cfr. `editorialDecl` e [`Nota-al-testo.md`](Nota-al-testo.md)).
+2. **Trascrizione diplomatico-conservativa a due livelli**: nessuna normalizzazione oltre quella dichiarata e reversibile via `<choice>`; anche accenti e minimi tratti ortografici sono marcati con `orig`/`reg` (cfr. `editorialDecl` e [`Nota-al-testo.md`](Nota-al-testo.md)).
 3. **Apparato in situ** (parallel segmentation).
-4. **Fedeltà materiale**: `@place`/`@hand`/`@resp` su `<del>`/`<add>`/`<subst>` e su `<retrace>`; `<pb>`/`<lb>`/`<fw>`. Edizione **facs-free**: nessun `@facs`.
+4. **Fedeltà materiale**: `@hand`/`@resp` su `<del>`/`<add>` e su `<retrace>`; `@place` sulle `<add>` fuori da `<subst>`; `<pb>`/`<lb>`/`<fw>`. Edizione **facs-free**: nessun `@facs`.
 5. **Aggancio controllato**: `term/@ref` e `cit`/`bibl` puntano solo a identificatori dichiarati nel `teiHeader`.
 
 ---

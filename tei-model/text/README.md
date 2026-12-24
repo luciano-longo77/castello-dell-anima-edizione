@@ -21,7 +21,7 @@ Il corpo testuale adotta lo **stesso profilo leggero del `teiHeader`**, articola
 2. **Mistico-dottrinale** — lessico agganciato via `<term ref="…">` al **vocabolario controllato degli stati** dichiarato nel `teiHeader` (`taxonomy xml:id="stati-mistici"`).
 3. **Intertestuale** — citazioni e rimandi alle fonti (`<cit>`/`<quote>`/`<foreign>`/`<bibl>`, `<ref target="…">`).
 
-> **Nota sullo scope.** L'annotazione interpretativa multiassiale (`<seg>` con `@ana`, `<figure>`, `<spanGrp>`/`<span>`, `<rs>`, `<val>`, le catene semantiche `<linkGrp>`/`<link>` e l'indice d'impatto) **non** fa parte di questo modello: l'edizione adotta un modello leggero e tiene fuori tale sperimentazione interpretativa e computazionale. Qui **l'unità di riferimento è il paragrafo `<p n="…">`**, non il `<seg>`.
+> **Nota sullo scope.** L'annotazione interpretativa multiassiale (`<seg>` con `@ana`, `<figure>`, `<spanGrp>`/`<span>`, `<rs>`, `<val>`, le catene semantiche `<linkGrp>`/`<link>` e l'indice d'impatto) **non** fa parte di questo modello. Qui **l'unità di riferimento è il paragrafo `<p n="…">`**, non il `<seg>`.
 
 ---
 
@@ -77,10 +77,10 @@ La lezione diplomatica e la sua regolarizzazione coesistono, senza che l'una sos
 ```
 
 ### Fenomeni materiali e correzioni autoriali
-Dentro l'apparato (`<app>`): `<del>` (cancellature), `<add>` (aggiunte marginali/interlineari, con `@place`/`@hand`/`@resp`), `<subst>` (sostituzione come evento unico). Inline, **fuori** dall'apparato: `<retrace>` (rivergatura a inchiostro, mano `#ink_3-dark`, testo invariato), `<unclear>`, `<gap>`, `<supplied>`.
+Dentro l'apparato (`<app>`): `<del>` (cancellature), `<add>` (aggiunte marginali/interlineari), entrambi con `@hand`/`@resp`; `@place` sulle `<add>` di cui si registra la posizione; `<subst>` (sostituzione come evento unico), senza attributi. Inline, **fuori** dall'apparato: `<retrace>` (rivergatura a inchiostro, mano `#ink_3-dark`, testo invariato), `<unclear>`, `<gap>`, `<supplied>`.
 
 ### Apparato genetico d'autrice
-Ogni `<app>` ha un `<lem wit="#txt-c">` e **una sola** `<rdg wit="#txt-b0">`, con `<del>`/`<add>`/`<subst>` **dentro** la lettura; `@varSeq` si usa **solo** quando concorrono ≥2 `<rdg>` (0 casi in MC-1). I blocchi marginali sono una `<rdg>` con `<add>` senza `<subst>`.
+Ogni `<app>` ha un `<lem wit="#txt-c">` e **una sola** `<rdg wit="#txt-b0">`, con `<del>`/`<add>`/`<subst>` **dentro** la lettura; `@varSeq` si usa **solo** quando concorrono ≥2 `<rdg>` (0 casi in MC-1). Le aggiunte marginali stanno nel `<lem>` come `<add>`, senza `<subst>`, e la `<rdg>` resta vuota; in MC-1 stanno nella `<rdg>`, per una convenzione anteriore lasciata invariata.
 
 ```xml
 <app>
@@ -119,7 +119,7 @@ Il lessico degli stati mistici è isolato da `<term ref="…">`, agganciato al v
 <term ref="#notte">notte dello spirito</term>
 ```
 
-Questo consente di isolare *tutte* le occorrenze di uno stato (p. es. l'unione) indipendentemente dal capitolo. I termini di lessico non-stato restano `<term>` nudi.
+Questo consente di isolare le occorrenze marcate di uno stato (p. es. l'unione) indipendentemente dal capitolo. I termini di lessico non-stato restano `<term>` nudi.
 
 ---
 
@@ -128,12 +128,14 @@ Questo consente di isolare *tutte* le occorrenze di uno stato (p. es. l'unione) 
 ```xml
 <ref target="#avila-castello"/>   <!-- rimando a fonte -->
 <cit>
-  <quote xml:lang="la"><foreign xml:lang="la">…</foreign></quote>
+  <quote xml:lang="lat"><foreign xml:lang="lat">…</foreign></quote>
   <bibl corresp="#bible-vulgate"/>
 </cit>
 ```
 
 I bersagli (`#bible-vulgate`, `#molinos-guida`, `#avila-castello`) sono dichiarati in `<listBibl type="fontes">` **nel `teiHeader`** (`sourceDesc`).
+
+> **Codice del latino.** I dati di MC-1 e MC-2 usano `xml:lang="lat"`; il passaggio a `la` (codice BCP 47), già adottato nei modelli XML, avverrà per MC-1 e MC-2 insieme nel rilascio successivo.
 
 ---
 
@@ -142,7 +144,7 @@ I bersagli (`#bible-vulgate`, `#molinos-guida`, `#avila-castello`) sono dichiara
 1. **Unità di riferimento = paragrafo**: il testo è strutturato in `<p n="…">`; non si usa `<seg>` come unità di annotazione interpretativa.
 2. **Trascrizione diplomatico-conservativa**: nessuna normalizzazione oltre quella dichiarata e reversibile via `<choice>`.
 3. **Apparato in situ**: le varianti genetiche sono codificate nel flusso testuale (parallel segmentation).
-4. **Fedeltà materiale**: posizione, mano e fase sono preservate tramite `@place`/`@hand`/`@resp` su `<del>`/`<add>`/`<subst>` (dentro `<app>`) e su `<retrace>`, e tramite `<pb>`/`<lb>`/`<fw>`. Edizione **facs-free**: nessun `@facs` (immagini non autorizzate).
+4. **Fedeltà materiale**: posizione, mano e fase sono preservate tramite `@hand`/`@resp` su `<del>`/`<add>` (dentro `<app>`) e su `<retrace>`, `@place` su `<add>`, e tramite `<pb>`/`<lb>`/`<fw>`. Edizione **facs-free**: nessun `@facs` (immagini non autorizzate).
 5. **Aggancio controllato**: `term/@ref` e `ref/@target` puntano solo a identificatori dichiarati nel `teiHeader`.
 
 ---
@@ -152,7 +154,7 @@ I bersagli (`#bible-vulgate`, `#molinos-guida`, `#avila-castello`) sono dichiara
 ```bash
 # buona formazione
 xmllint --noout text-model.xml
-# validazione contro lo schema ODD di progetto (RELAX NG + Schematron)
+# validazione contro lo schema ODD di progetto (RELAX NG)
 java -jar jing.jar ../../Micro-commits/MC-1/data/castello-anima-odd.rng text-model.xml
 ```
 

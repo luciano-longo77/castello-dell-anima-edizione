@@ -8,7 +8,7 @@ Progetto di edizione critica digitale del **III libro** del *Castello dell’ani
 ---
 
 ## 1. Obiettivi e Metodologia
-Il progetto adotta una strategia di **rilascio granulare (Micro-commits)**. Ogni commit rappresenta un'unità dottrinale e materiale coerente, permettendo una revisione filologica puntuale e una citabilità dei dati secondo i principi **FAIR**.
+Il progetto adotta una strategia di **rilascio granulare (Micro-commits)**. Ogni commit pubblica un'unità dottrinale e materiale, rivista per gruppi di capitoli e citabile secondo i principi **FAIR**.
 
 ### Principi Editoriali
 * **Trascrizione a due livelli:**
@@ -17,7 +17,7 @@ Il progetto adotta una strategia di **rilascio granulare (Micro-commits)**. Ogni
 * **Modellazione TEI su tre layer:**
   - **(1)** filologico‑grafico - struttura (con `<lb>` per i cambi-riga, `@break="no"` a metà parola), trascrizione a due livelli (punteggiatura del ms su entrambi) e apparato genetico (`<app>`/`<lem>`/`<rdg>`, con `<del>`/`<add>`/`<subst>` dentro l'apparato; `@varSeq` solo con più letture concorrenti) e rivergature a inchiostro rese con `<retrace>` (mano `#ink_3-dark`, testo invariato, fuori apparato);
   - **(2)** mistico‑dottrinale - lessico agganciato via `<term ref>` a un vocabolario controllato degli stati;
-  - **(3)** intertestuale - `<cit>`/`<quote>`/`<bibl>` e `<ref>` per fonti e rimandi. Documenta la genesi del testo e le strategie prudenziali dell'autrice.
+  - **(3)** intertestuale - `<cit>`/`<quote>`/`<bibl>` e `<ref>` per fonti e rimandi. La codifica documenta la genesi del testo e le strategie prudenziali dell'autrice.
 
 * **Fuori scope:** la preparazione dei dati per analisi computazionali (NLP), l'annotazione interpretativa multiassiale e l'intertestualità assistita da IA non rientrano in questa edizione critica, che adotta un modello leggero.
 

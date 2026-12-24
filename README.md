@@ -45,15 +45,15 @@ Il Castello dell’anima articola il percorso di perfezione spirituale secondo t
 
 **Suor Teresa di San Geronimo** (Anna La Longa, 1670–post 1703), terziaria carmelitana palermitana, sviluppa la propria riflessione mistica in un contesto caratterizzato da forte sorveglianza dottrinale. A partire dalla fine del Seicento, temi quali l’**unione mistica**, la **quiete** e l’**otium delle potenze** erano considerati suscettibili di equivoci teologici e frequentemente associati al sospetto di quietismo.
 
-Nel **III libro**, tali tensioni emergono con particolare evidenza attraverso:
+Nel **III libro** a queste tensioni si possono ricondurre:
 
-- un incremento delle aggiunte marginali e interlineari;
+- aggiunte marginali e interlineari;
 - riscritture e precisazioni dottrinali;
 - dichiarazioni esplicite di adesione all’ortodossia cattolica.
 
 ### Struttura del trattato
 
-Il **III libro** è dedicato allo stadio delle **anime perfette** e rappresenta la sezione più densa dal punto di vista dottrinale e genetico. Per questo motivo è assunto come focus dell’edizione critica, con attenzione specifica alla stratificazione scrittoria e ai processi di revisione autoriale.
+Il **III libro** è dedicato allo stadio delle **anime perfette** ed è l’oggetto dell’edizione critica, con attenzione specifica alla stratificazione scrittoria e ai processi di revisione autoriale.
 
 ## Edizione digitale del III libro
 ### Trascrizione e digitalizzazione
@@ -62,7 +62,7 @@ Il lavoro editoriale si articola in due passaggi principali:
 
 1. **Trascrizione diplomatico-conservativa a due livelli** del manoscritto autografo. Il *livello documentario* conserva integralmente la patina linguistica del testo (oscillazioni diacritiche, grafiche e sintattiche, considerate parte costitutiva del dato autografo); accanto ad esso, un *livello editoriale* — regolarizzazione grafica, scioglimento delle abbreviazioni, correzione degli errori materiali — è codificato **in parallelo** tramite `<choice>` (`<orig>`/`<reg>`, `<abbr>`/`<expan>`, `<sic>`/`<corr>`), reversibile e attribuito (`@resp`/`@cert`), **senza mai sostituire** la lezione documentaria. Le due lezioni coesistono sullo stesso piano: la scelta del livello è demandata alla lettura o all'elaborazione a valle.
 
-2. **Codifica in XML‑TEI** (P5), finalizzata alla strutturazione, interrogabilità e versionabilità del testo, senza sovrapporre al testo base livelli interpretativi o normalizzanti.
+2. **Codifica in XML‑TEI** (P5), finalizzata alla strutturazione, interrogabilità e versionabilità del testo; i livelli interpretativi e normalizzanti restano distinti dal testo base.
 
 ### Elementi TEI utilizzati nella trascrizione
 
@@ -104,7 +104,7 @@ rimando a fonte
 
 citazione con fonte
 <cit>
-<quote xml:lang="la">…</quote>
+<quote xml:lang="lat">…</quote>
 <bibl/>
 </cit>   
                 
@@ -117,8 +117,8 @@ L’edizione adotta un approccio diplomatico‑conservativo, che:
 
 * preserva integralmente la patina linguistica dell’autografo;
 * conserva oscillazioni grafiche, diacritiche e morfosintattiche;
-* non opera alcuna normalizzazione linguistica o ortografica;
-* scioglie le abbreviazioni materiali esclusivamente per garantire la leggibilità del testo.
+* non opera alcuna normalizzazione tacita;
+* scioglie le abbreviazioni materiali esclusivamente per la leggibilità del testo.
 
 Le irregolarità linguistiche (italiano regionale siciliano, sintassi semicolta, interferenze latine) sono assunte come dati storici e sociolinguistici dell’autografo e non vengono corrette o interpretate nel testo base.
 
@@ -242,7 +242,7 @@ L’edizione digitale si fonda sull’autografo unico (Palermo, BCP, ms. 2 Qq E 
 8. Pubblicazione e documentazione metodologica
 
 ## Conclusione
-L’edizione critica digitale del III del *Castello dell’anima* mira a restituire il testo come processo stratificato, influenzato dal contesto storico‑dottrinale e dalle pratiche di autocontrollo. La separazione tra edizione critica e sperimentazione computazionale consente di coniugare rigore filologico e innovazione metodologica senza compromettere lo statuto del testo.
+L’edizione critica digitale del III libro del *Castello dell’anima* mira a restituire il testo come processo stratificato, influenzato dal contesto storico‑dottrinale e dalle pratiche di autocontrollo. La sperimentazione computazionale è tenuta separata dall’edizione critica e non interviene sul testo.
 
 ## Struttura del repository
 

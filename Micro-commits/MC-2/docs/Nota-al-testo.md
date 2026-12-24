@@ -14,7 +14,7 @@ codifica. Si veda anche, per MC-1, `../../MC-1/docs/Decisioni-editoriali.md`.
 ## 1. Fonte e testimoni
 
 La tradizione diretta è l'**autografo unico**: non vi è tradizione plurima. I testimoni dichiarati nel
-`teiHeader` (`sourceDesc/listWit`) non sono codici diversi, ma **stati genetici** (campagne scrittorie)
+`teiHeader` (`sourceDesc/listWit`) sono **stati genetici** (campagne scrittorie)
 del medesimo documento:
 
 | `xml:id` | Livello |
@@ -26,9 +26,8 @@ del medesimo documento:
 | `txt-c` | Tc — **testo critico costituito** dall'editore (`@resp="#editor"`), lemma dell'edizione |
 
 **Rapporto `#txt-c` ↔ `#txt-b0`.** Nell'apparato, `lem @wit="#txt-c"` reca la lezione del testo
-costituito (la forma accolta a testo); `rdg @wit="#txt-b0"` reca lo stato base dell'autografo. Tc non è
-un ulteriore stato materiale del manoscritto, ma la costituzione editoriale **sovrapposta** agli stati
-genetici Tb0–T4. Dove non c'è apparato, il testo a lettura coincide con l'ultima volontà grafica
+costituito (la forma accolta a testo); `rdg @wit="#txt-b0"` reca lo stato base dell'autografo. Tc è
+la costituzione editoriale, **sovrapposta** agli stati genetici Tb0–T4 e distinta da essi. Dove non c'è apparato, il testo a lettura coincide con l'ultima volontà grafica
 dell'autrice.
 
 ---
@@ -51,7 +50,7 @@ sull'autografo non si parla di «errore di copia»), `<sic>`/`<corr>`.
 In coerenza con MC-1 (`teiText-README.md`, «Principi editoriali», punto 2) **non si applica alcuna
 normalizzazione tacita**: ogni regolarizzazione grafica del livello interpretativo è esplicitata e
 reversibile con `orig`/`reg` (o `abbr`/`expan`), con la forma d'autrice in `orig` e `@resp="#editor"`
-sulla `reg`. Nessun intervento tocca morfologia, lessico o sintassi dell'autografo.
+sulla `reg`. Queste regolarizzazioni non toccano morfologia, lessico o sintassi.
 
 ### 3.1 Classi marcate
 - **accenti su forme polisillabiche**: *poiche→poiché, perche→perché, benche→benché, gia→già, puo→può*;
@@ -78,7 +77,7 @@ VIII 19, IX 17, X 9): l'elenco completo, distinto dalle sole normalizzazioni gra
 `censimento-reg.md`. Esempi: *mi→vi, bene→beve, diverso→diserto, intendire→insolite, tue→tre,
 alcuna→alcuno, «la grandezza»→«le grandezze»*. Anche le forme non standard dell'interpretativa, quando
 **verificate sull'autografo**, sono accolte in `reg` (cap. IX: *profondità→profundità §173,
-congirasse→congiorasse §181, «un altro»→«un'altro» §182*): l'interpretativa è la guida.
+congirasse→congiorasse §181, «un altro»→«un'altro» §182*).
 
 ---
 
@@ -89,8 +88,9 @@ teologicamente sensibili:
 
 - `<app>` con **un** `<lem wit="#txt-c">` e **una sola** `<rdg wit="#txt-b0">`; `@varSeq` solo quando
   concorrono ≥2 `<rdg>`;
-- dentro la lettura: `<del>` (cancellature), `<add>` (aggiunte interlineari/marginali), `<subst>`
-  (sostituzione come evento unico), con `@place`, `@hand`, `@resp`;
+- dentro la lettura: `<del>` (cancellature) e `<add>` (aggiunte interlineari/marginali), con `@hand` e
+  `@resp`; `<subst>` (sostituzione come evento unico), senza attributi; `@place` è sulle `<add>` fuori da
+  `<subst>` (30 su 60);
 - le aggiunte marginali tarde (mano T3, `#ink_3-dark`) stanno nel `<lem>` come `<add>`, senza `<subst>`;
   la `<rdg wit="#txt-b0">` resta vuota, perché la prima stesura non le contiene;
 - **`<retrace>`** (rivergatura a inchiostro, testo invariato) è codificato **fuori** dall'apparato,
@@ -139,7 +139,7 @@ lessico degli stati mistici è agganciato con `<term ref="#…">` al vocabolario
 
 ## 9. Validazione
 
-Catena di controllo per ogni capitolo:
+Catena di controllo del micro-commit:
 **NFC** → `xmllint` (ben formato, `--xinclude`) → `jing` contro `castello-anima-odd.rng` (in CI) →
 **guardia puntatori** (`@wit/@hand/@resp/@ref/@target/@ana`, `term`/`change` risolti) →
 **guardia apparato** (retrace/`@varSeq`/`corr`/`subst` + cartulazione) → **guardia Schematron** (le quattro

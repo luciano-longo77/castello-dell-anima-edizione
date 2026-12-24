@@ -22,7 +22,7 @@
 
 Il **Micro‑Commit 2** (MC2) comprende i **capitoli VI–X** del **Libro III** del *Castello dell’anima*, trasmessi nel manoscritto autografo *2 Qq E 29* alle carte **168r–183v**.
 
-Questa sezione è il nucleo sponsale dell’opera e descrive il passaggio dall’unione al matrimonio spirituale e alla sua consumazione:
+In questi capitoli l’autrice descrive il passaggio dall’unione al matrimonio spirituale e alla sua consumazione:
 * Nudità dell’anima e *bacio* sponsale (VI).
 * Matrimonio spirituale: trasformazione e deificazione per partecipazione (VII).
 * *Cella secreta* nel fondo dell’anima (VIII).

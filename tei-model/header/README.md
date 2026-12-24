@@ -15,9 +15,9 @@
 
 ## Abstract
 
-Il *Castello dell'anima* è l'unica opera pervenutaci della terziaria carmelitana palermitana **Teresa di San Geronimo** (nata Anna La Longa, 1670–post 1703). Il **Libro III** fu redatto tra il **1692 e il 1694**, entro la traiettoria compositiva dell'intera opera (**1692–1703**), in un italiano regionale siciliano fortemente influenzato dal latino liturgico, il trattato si inserisce nella tradizione della teologia mistica post-tridentina, mostrando affinità con i modelli di Teresa d'Ávila, Giovanni della Croce e le correnti di spiritualità contemporanea.
+Il *Castello dell'anima* è l'unica opera pervenutaci della terziaria carmelitana palermitana **Teresa di San Geronimo** (nata Anna La Longa, 1670–post 1703). La redazione del **Libro III** si colloca nel **1692–1694**; l'intervallo **1692–1703** copre l'intera traiettoria compositiva dell'opera. La lingua è un italiano regionale siciliano influenzato dal latino liturgico. Il trattato si inserisce nella tradizione della teologia mistica post-tridentina e presenta affinità con i modelli di Teresa d'Ávila e Giovanni della Croce.
 
-Questo file descrive il **modello del `teiHeader`**: non il testo trascritto capitolo per capitolo, ma la struttura formale che lo sostiene. Il modello adotta un'architettura **leggera a tre layer**:
+Questo file descrive il **modello del `teiHeader`**, cioè la struttura formale che sostiene il testo trascritto. Il modello adotta un'architettura **leggera a tre layer**:
 
 - **Layer filologico-grafico** — struttura, trascrizione a due livelli (`<choice>`) e apparato genetico (`<app>`/`<lem>`/`<rdg>`, `<retrace>`)
 - **Layer mistico-dottrinale** — lessico agganciato via `<term ref>` a un **vocabolario controllato degli stati mistici**
@@ -82,7 +82,7 @@ Questo file descrive il **modello del `teiHeader`**: non il testo trascritto cap
     │   │   └── <taxonomy xml:id="fase">           (tassonomia di lavoro → revisionDesc)
     │   └── <schemaRef/>
     ├── <profileDesc>
-    │   ├── <langUsage> (it-reg-sic, la)
+    │   ├── <langUsage> (it-reg-sic, lat)
     │   └── <particDesc>
     │       ├── <listPerson> (<person xml:id="Anna-La-Longa"> + fonti, direttore, curatore)
     │       └── <listOrg>    (BCP, Carmelo, Sant'Uffizio)
@@ -109,7 +109,7 @@ Questo file descrive il **modello del `teiHeader`**: non il testo trascritto cap
 ### 2. `<encodingDesc>` — dichiarazione di codifica
 - **Tre layer (`projectDesc`)**: (1) filologico-grafico — struttura, trascrizione a due livelli, apparato genetico; (2) mistico-dottrinale — `term/@ref` al vocabolario controllato; (3) intertestuale — `cit`/`quote`/`bibl` e `ref`.
 - **Principi editoriali (`editorialDecl`)**: trascrizione diplomatico-conservativa a due livelli, conservazione di oscillazioni grafiche e interpunzione; nessuna normalizzazione oltre quella dichiarata e reversibile via `<choice>` (`<orig>`/`<reg>`, `<abbr>`/`<expan>`, `<sic>`/`<corr>`). Apparato critico in *parallel segmentation* interna (`<app>`/`<lem>`/`<rdg>`; `@varSeq` solo con ≥2 `<rdg>` concorrenti); le rivergature a inchiostro sono rese con `<retrace>` (mano `#ink_3-dark`, testo invariato).
-- **Tag set core (`tagsDecl`)**: elenca **esattamente** gli elementi impiegati, raggruppati per layer (struttura, front matter, trascrizione a due livelli, apparato genetico, lessico mistico, intertesto, nomi/identificatori). Sono **fuori** dal tag set gli elementi dell'annotazione interpretativa multiassiale — `figure`, `interp`/`interpGrp`, `rs`, il linking stand-off `span`/`link` — e l'uso *analitico* di `@ana` sul testo. Restano invece ammessi, nel loro **uso standard**, `seg` (dentro `incipit`/`explicit` del `msDesc` e come blocco dell'abstract in `encodingDesc`) e `@ana` limitato ai `<change>` del `revisionDesc` (tassonomia `fase`); l'associazione di un elemento a un'entità dichiarata (`msContents`/`msItem` → opera/voce bibliografica, `idno` → manoscritto) usa `@corresp`, non `@ana`.
+- **Tag set core (`tagsDecl`)**: elenca gli elementi del modello, raggruppati per layer (struttura, front matter, trascrizione a due livelli, apparato genetico, lessico mistico, intertesto, nomi/identificatori). Sono **fuori** dal tag set gli elementi dell'annotazione interpretativa multiassiale — `figure`, `interp`/`interpGrp`, `rs`, il linking stand-off `span`/`link` — e l'uso *analitico* di `@ana` sul testo. Restano invece ammessi, nel loro **uso standard**, `seg` (dentro `incipit`/`explicit` del `msDesc` e come blocco dell'abstract in `encodingDesc`) e `@ana` limitato ai `<change>` del `revisionDesc` (tassonomia `fase`); l'associazione di un elemento a un'entità dichiarata (`msContents`/`msItem` → opera/voce bibliografica, `idno` → manoscritto) usa `@corresp`, non `@ana`.
 - **Vocabolario controllato (`classDecl`)**: un solo asse per il testo, `taxonomy xml:id="stati-mistici"`, i cui `@xml:id` sono i bersagli di `term/@ref`. Accanto, la sola tassonomia di lavoro `taxonomy xml:id="fase"`, che descrive il **workflow editoriale** ed è usata da `revisionDesc`.
 
 | Categoria (`xml:id`) | Stato mistico |
@@ -128,7 +128,7 @@ Questo file descrive il **modello del `teiHeader`**: non il testo trascritto cap
 | `nudita-anima`, `bacio`, `matrimonio-spirituale`, `cella-secreta`, `trasformazione`, `deificazione` | Stati delle celle superiori del Libro III |
 
 ### 3. `<profileDesc>` — profilo linguistico e partecipanti
-- **Lingue**: `it-reg-sic` (italiano regionale siciliano XVII sec.) e `la` (latino liturgico e biblico per citazioni e formule).
+- **Lingue**: `it-reg-sic` (italiano regionale siciliano XVII sec.) e `lat` (latino liturgico e biblico per citazioni e formule).
 - **Persone (`listPerson`)**: autrice storica, fonti dottrinali (Ávila, Giovanni della Croce, Molinos), direttore spirituale, mano esterna, curatore.
 - **Organizzazioni (`listOrg`)**: Biblioteca Comunale di Palermo (`BCP`), Ordine del Carmelo (`Carmelo`), Sant'Uffizio / Inquisizione (`Inquisizione`).
 
@@ -148,7 +148,7 @@ Questo file descrive il **modello del `teiHeader`**: non il testo trascritto cap
 # Buona formazione
 xmllint --noout teiHeader-model.xml
 
-# Validazione contro lo schema ODD di progetto (RELAX NG + Schematron)
+# Validazione contro lo schema ODD di progetto (RELAX NG)
 java -jar jing.jar ../../Micro-commits/MC-1/data/castello-anima-odd.rng teiHeader-model.xml
 ```
 
@@ -177,10 +177,12 @@ e consultabili solo in modalità off-line autorizzata.
 ### Citazione accademica
 ```bibtex
 @dataset{longo2026castello,
-  author = {La Longa, Anna and Longo, Luciano},
-  title = {Castello dell'anima — Edizione digitale TEI},
+  author = {Longo, Luciano},
+  title = {Il Castello dell'anima di Teresa di San Geronimo (Anna La Longa), Libro III — Edizione critica digitale TEI (MC-2)},
   year = {2026},
-  publisher = {GitHub},
+  version = {MC-2},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.22058562},
   url = {https://github.com/luciano-longo77/castello-dell-anima-edizione},
   note = {Manoscritto autografo: Palermo, Biblioteca Comunale, ms. 2 Qq E 29}
 }
