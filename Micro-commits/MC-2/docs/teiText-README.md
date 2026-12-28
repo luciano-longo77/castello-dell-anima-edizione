@@ -11,7 +11,7 @@
 
 ## A cosa serve questo documento
 
-Questo file spiega **cosa contiene il file dati `castello-anima-text.xml`** (il testo trascritto del Libro III, capp. VI–X) e **come è codificato**. È il complementare di [`Header-README.md`](Header-README.md): quello descrive il `teiHeader` (il modello descrittivo e interpretativo), questo il `<text>` (il contenuto trascritto capitolo per capitolo).
+Questo file spiega **cosa contiene il file dati `castello-anima-text.xml`** (il testo trascritto del Libro III, capp. VI–X) e **come è codificato**. È il complementare di [`Header-README.md`](Header-README.md); quello descrive il `teiHeader` (il modello descrittivo e interpretativo), questo il `<text>` (il contenuto trascritto capitolo per capitolo).
 
 Sul piano fisico i due file restano **separati**: `castello-anima-text.xml` richiama l’header via `<xi:include href="TEI-Header.xml" xpointer="element(/1/1)"/>`, così l’header è modellato una sola volta e i puntatori del testo (`@wit`, `@hand`, `@ref`, `@target`) risolvono a validazione agli `xml:id` dichiarati nell’header (con l’elaborazione XInclude attiva).
 
@@ -41,7 +41,7 @@ Il corpo testuale adotta lo **stesso profilo leggero del `teiHeader`**, articola
 
 ## Architettura strutturale
 
-In MC‑2 il `<body>` contiene il **Libro III, capp. VI–X** (non c’è proemio: i capp. I–V e il proemio sono in MC‑1). I capitoli sono `<div type="chapter">`; quelli a doppia rubrica (VI, IX) hanno due `<div type="section" n="a"/"b">`.
+In MC‑2 il `<body>` contiene il **Libro III, capp. VI–X** (i capp. I–V e il proemio sono in MC‑1). I capitoli sono `<div type="chapter">`; quelli a doppia rubrica (VI, IX) hanno due `<div type="section" n="a"/"b">`.
 
 ```text
 <text>
@@ -65,7 +65,7 @@ In MC‑2 il `<body>` contiene il **Libro III, capp. VI–X** (non c’è proemi
 ## Layer 1 — filologico-grafico
 
 ### Trascrizione a due livelli (`<choice>`)
-La lezione diplomatica e la sua regolarizzazione coesistono, senza che l’una sostituisca l’altra (in MC‑2 se ne contano **868** coppie: **845** `orig`/`reg`, **23** `abbr`/`expan`, **0** `sic`/`corr`). Le `reg` assolvono due funzioni distinte — normalizzazioni grafiche reversibili e **lezioni sostanziali** (regola «lezione = interpretativa») — censite in [`censimento-reg.md`](censimento-reg.md).
+La lezione diplomatica e la sua regolarizzazione coesistono, senza che l’una sostituisca l’altra (in MC‑2 le coppie sono **868**: **845** `orig`/`reg`, **23** `abbr`/`expan`, **0** `sic`/`corr`). Le `reg` assolvono due funzioni distinte, normalizzazioni grafiche reversibili e **lezioni sostanziali** (regola «lezione = interpretativa»), censite in [`censimento-reg.md`](censimento-reg.md).
 
 ```xml
 <choice><orig>à</orig><reg resp="#editor">a</reg></choice>
@@ -96,7 +96,7 @@ Il lessico degli stati mistici è isolato da `<term ref="…">`, agganciato al v
 <term ref="#matrimonio-spirituale">matrimonio spirituale</term>
 ```
 
-Un `<term>` senza `@ref` marca un termine tecnico del lessico mistico non riconducibile a uno stato del vocabolario, come in MC‑1 (38 casi: *potenze*, *sposo*, *travagli*…); in MC‑2 il caso è uno solo (§76, *passioni*). Le 98 occorrenze indicate sopra sono quelle con `@ref`, su 99 `<term>` complessivi nel testo.
+Un `<term>` senza `@ref` marca un termine tecnico del lessico mistico non riconducibile a uno stato del vocabolario, come in MC‑1 (38 casi: *potenze*, *sposo*, *travagli*…); in MC‑2 il caso è uno solo (§76, *passioni*). Le occorrenze con `@ref` sono 98, su 99 `<term>` complessivi nel testo.
 
 ---
 
@@ -123,7 +123,7 @@ In MC‑2 le citazioni esplicite in `<cit>` sono **2**: *Gal 2,20* (cap. VII) e 
 
 ## Validazione
 
-Header e testo sono file separati uniti via XInclude: la validazione ha senso **solo sul documento risolto** (header + text).
+Header e testo sono file separati uniti via XInclude, perciò la validazione ha senso **solo sul documento risolto** (header + text).
 
 ```bash
 xmllint --noout --xinclude castello-anima-text.xml

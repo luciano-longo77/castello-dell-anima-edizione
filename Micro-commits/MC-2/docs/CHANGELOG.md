@@ -14,6 +14,13 @@ guardia puntatori → guardia apparato (retrace/varSeq/corr + cartulazione). La 
 resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate atteso «MC incompleto».
 
 ---
+## [2026-12-28] - revisione della prosa dei documenti
+### Changed
+- **`Introduzione-III,6-10.md`** (Abstract, §§1, 2.1–2.5 e 3): tolti i due punti che sospendevano la frase, sciolti i pronomi di rinvio, reso esplicito il soggetto dove era sottinteso.
+- **`README.md`**, **`docs/README.md`**, **`Nota-al-testo.md`**, **`Decisioni-editoriali.md`**, **`Autorita-editoriali.md`**, **`Header-README.md`**, **`teiText-README.md`** e **`Struttura-cartulazione.md`**: stesse correzioni nelle parti in prosa; tabelle e comandi invariati.
+### Note
+- Criteri, conteggi, luoghi e citazioni non cambiano. Dati TEI, schema, master, pagine di lettura e `SHA256SUMS.txt` invariati.
+
 ## [2026-12-22] - preparazione del rilascio MC-2 (Zenodo, 28 dicembre 2026)
 ### Added
 - **`guardia_schematron.py`** (`.github/workflows/`): esegue con Saxon le quattro regole Schematron dell'ODD, che `jing` non esegue. È chiamata da `scripts/validate.sh` e dalla CI, anche sul master. Sui dati dà lo stesso esito delle guardie Python; queste coprono in più `@wit`/`@hand`, la mano del `retrace`, `@varSeq`, `corr`, `subst` e la cartulazione. Quattro casi nuovi in `tests/run_regression.py` (uno positivo, tre negativi): 16 in tutto.

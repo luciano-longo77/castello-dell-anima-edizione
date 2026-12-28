@@ -8,7 +8,7 @@
 
 ## A cosa serve questo documento
 
-In un'edizione genetico-documentaria il rischio maggiore è **epistemologico**, cioè confondere *ciò che è nel manoscritto* con *ciò che l'editore decide*. Questo documento rende **esplicito e verificabile** lo **statuto** di ogni elemento della marcatura — se registra un **dato materiale**, una **trascrizione**, un'**interpretazione**, una **costituzione** del testo o un'**annotazione**. I criteri sono comuni a MC1 e MC2 (il modello non cambia).
+In un'edizione genetico-documentaria il rischio maggiore è **epistemologico**, cioè confondere *ciò che è nel manoscritto* con *ciò che l'editore decide*. Questo documento rende **esplicito e verificabile** lo **statuto** di ogni elemento della marcatura e dice se registra un **dato materiale**, una **trascrizione**, un'**interpretazione**, una **costituzione** del testo o un'**annotazione**. I criteri sono comuni a MC1 e MC2 (il modello non cambia).
 
 Principio guida: **la marcatura si aggiunge al documento senza sostituirlo.** Ogni intervento dell'editore è esplicito (`@resp`), reversibile (via `<choice>`) e distinto dal dato.
 
@@ -55,14 +55,14 @@ Regola di lettura: **tutto ciò che porta `@resp="#editor"` (o `@cert`) è inter
 
 La tradizione diretta è l'**autografo unico**. Perciò:
 
-- **Tb0, Tb1, T1–T4** sono **stati genetici**, cioè campagne scrittorie del medesimo documento, distinte dai *testimoni* di una tradizione plurima. L'uso di `<witness>`/`@wit` è un espediente tecnico per renderli interrogabili in apparato, **non** un'affermazione stemmatica.
+- **Tb0, Tb1, T1–T4** sono **stati genetici**, cioè campagne scrittorie del medesimo documento, distinte dai *testimoni* di una tradizione plurima. L'uso di `<witness>`/`@wit` è un espediente tecnico per renderli interrogabili in apparato, privo di valore stemmatico.
 - **Tc** (`#txt-c`, `@resp="#editor"`) è la **lezione costituita dall'editore** e **non corrisponde a uno stato del manoscritto**. Per questo il `<listWit>` distingue esplicitamente il gruppo *stati genetici dell'autografo* dal *livello editoriale* (vedi [`Header-README.md`](Header-README.md)).
 
-Di conseguenza, in `<app>`, il rapporto `lem (Tc) ↔ rdg (Tb0)` **non** è «lezione giusta vs variante sbagliata», ma **«forma costituita ↔ stato genetico che la precede»**.
+Di conseguenza, in `<app>`, il rapporto `lem (Tc) ↔ rdg (Tb0)` è quello di **«forma costituita ↔ stato genetico che la precede»** ed esclude l'opposizione «lezione giusta vs variante sbagliata».
 
 ## Che cosa la validazione verifica (e che cosa no)
 
-La CI verifica la **coerenza strutturale e referenziale** — ben formato, schema RELAX NG, puntatori risolti (`guardia_puntatori`), `retrace`/`@varSeq`/cartulazione conformi (`guardia_apparato`), regole Schematron dell'ODD (`guardia_schematron`). **Non** verifica la **correttezza filologica** delle scelte. Vale quindi:
+La CI verifica la **coerenza strutturale e referenziale**: ben formato, schema RELAX NG, puntatori risolti (`guardia_puntatori`), `retrace`/`@varSeq`/cartulazione conformi (`guardia_apparato`), regole Schematron dell'ODD (`guardia_schematron`). **Non** verifica la **correttezza filologica** delle scelte. Vale quindi:
 
 > **validazione tecnica ≠ validazione filologica.** La prima è automatica; la seconda è responsabilità dell'editore ed è documentata qui, nei [`Decisioni-editoriali.md`](Decisioni-editoriali.md) e nella [`Nota-al-testo.md`](Nota-al-testo.md).
 

@@ -9,7 +9,7 @@
 
 ## A cosa serve questa cartella
 
-La cartella **`docs/`** raccoglie la **documentazione critica e metodologica** del micro‑commit MC2 (capp. **VI–X** del Libro III): il *perché* e il *come* delle scelte editoriali, distinti dai **dati** veri e propri.
+La cartella **`docs/`** raccoglie la **documentazione critica e metodologica** del micro‑commit MC2 (capp. **VI–X** del Libro III), cioè il *perché* e il *come* delle scelte editoriali, distinti dai **dati** veri e propri.
 
 Nel pacchetto del micro‑commit i piani restano separati:
 
