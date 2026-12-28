@@ -1,6 +1,6 @@
-bff0ad6a46ffa6afc3fb0c72d6b709ecc506f824713121048eae7e919766af50  castello-anima-MC2-completed.xml
+00dfd12fcbf929f1f8d64786b08b2c5fd89f8dba70640d294eb9613d0070210d  castello-anima-MC2-completed.xml
 65a66f2a8b85d5c44ee6814a5d880ff4d1f6be5c291dea4d62fb99f9589a3a5f  ../../output/castello-anima-lettura.html
 a33cba120b189c261328d5c9df517abe1fc03ec9b052520a7b02891d5a9ae6c6  ../../output/castello-anima-teiHeader.html
-0dafc2de0f5f3b25665716663de4a4839477aa230d8afe9920db54ad6375f54c  ../../output/teiHeader_viewer.html
+088293ab76cd579c750a0f6abad0af62703881ee0ebc434d6551323082274ef7  ../../output/teiHeader_viewer.html
 f84d01cdbf32134d297cb584d7115007f4ea349db50cc928946502f127af4483  ../../output/cartulazione/schema-carte.html
-499f114105c7688ebb6513f2fd10ac8033309990bbf93e7193cad135f7266501  ../../tool/viewer-stati-mistici.html
+1cf08bfdbf51f7ae0cb821be3cb800dffbaaf2f9e5fd3b1d85240421fb6157af  ../../tool/viewer-stati-mistici.html

@@ -19,7 +19,7 @@ Questo registro elenca le **decisioni editoriali sostanziali** prese nel MC‑2 
 
 ## 1. Regola «lezione = interpretativa»
 
-Dove la trascrizione interpretativa **diverge dalla diplomatica in una lezione** (parola o morfema diverso), la lezione interpretativa è portata nel livello `<reg>`, mentre la forma d'autrice resta in `<orig>`; **non** si usa `sic`/`corr`. In MC‑2 i casi **sostanziali** sono **93** (VI 41 · VII 7 · VIII 19 · IX 17 · X 9), distinti dalle 752 normalizzazioni grafiche e dalle 23 abbreviazioni; l'elenco completo per capitolo e § è in [`censimento-reg.md`](censimento-reg.md). Esempi: *mi→vi, bene→beve, diverso→diserto, intendire→insolite, alla→ella, «la grandezza»→«le grandezze»* (cap. IX); *gloria→gratia, poni→trovi, E→O, coi→voi, andano→andamo* (cap. X).
+Dove la trascrizione interpretativa **diverge dalla diplomatica in una lezione** (parola o morfema diverso), la lezione interpretativa è portata nel livello `<reg>`, mentre la forma d'autrice resta in `<orig>`; **non** si usa `sic`/`corr`. In MC‑2 i casi **sostanziali** sono **90** (VI 39 · VII 6 · VIII 19 · IX 17 · X 9), distinti dalle 755 normalizzazioni grafiche e dalle 23 abbreviazioni; l'elenco completo per capitolo e § è in [`censimento-reg.md`](censimento-reg.md). Esempi: *mi→vi, bene→beve, diverso→diserto, intendire→insolite, alla→ella, «la grandezza»→«le grandezze»* (cap. IX); *gloria→gratia, poni→trovi, E→O, coi→voi, andano→andamo* (cap. X).
 
 ## 2. Letture verificate sull'autografo (correttive della trascrizione interpretativa)
 

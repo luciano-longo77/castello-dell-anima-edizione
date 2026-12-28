@@ -18,8 +18,10 @@ resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate 
 ### Changed
 - **`Introduzione-III,6-10.md`** (Abstract, §§1, 2.1–2.5 e 3): tolti i due punti che sospendevano la frase, sciolti i pronomi di rinvio, reso esplicito il soggetto dove era sottinteso.
 - **`README.md`**, **`docs/README.md`**, **`Nota-al-testo.md`**, **`Decisioni-editoriali.md`**, **`Autorita-editoriali.md`**, **`Header-README.md`**, **`teiText-README.md`** e **`Struttura-cartulazione.md`**: stesse correzioni nelle parti in prosa; tabelle e comandi invariati.
+- **`TEI-Header.xml`**: il secondo rinvio a GeoNames per Caltanissetta (`particDesc`) reca lo stesso identificativo del primo, `2525448` (era `2524219`); rigenerati il master, `teiHeader_viewer.html`, i visualizzatori degli stati e `SHA256SUMS.txt`.
+- **`censimento-reg.md`**: *ha→a* ai §§76, 87 e 117, preposizione, passa dalle lezioni sostanziali alle normalizzazioni grafiche, come *hà→a* (sostanziali 93→**90**: VI 39, VII 6, VIII 19, IX 17, X 9; grafiche 752→**755**; `orig`/`reg` **845** invariati). Conteggi allineati nei documenti.
 ### Note
-- Criteri, conteggi, luoghi e citazioni non cambiano. Dati TEI, schema, master, pagine di lettura e `SHA256SUMS.txt` invariati.
+- La revisione della prosa non cambia criteri, conteggi, luoghi e citazioni. Testo trascritto, schema e pagine di lettura invariati.
 
 ## [2026-12-22] - preparazione del rilascio MC-2 (Zenodo, 28 dicembre 2026)
 ### Added
