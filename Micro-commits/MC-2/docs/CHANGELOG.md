@@ -14,6 +14,13 @@ guardia puntatori → guardia apparato (retrace/varSeq/corr + cartulazione). La 
 resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate atteso «MC incompleto».
 
 ---
+## [2026-12-28] - deposito di MC-2 su Zenodo
+### Added
+- **Deposito su Zenodo**: la versione MC-2 (tag `MC-2` sul commit `e7337a2`) è depositata con il DOI di versione `10.5281/zenodo.25730216`. Il *concept DOI* dell'edizione resta `10.5281/zenodo.22058562`.
+### Changed
+- **`CITATION.cff`**, **`README.md`** (radice), **`Micro-commits/README.md`** e **`site/index.html`**: il DOI di versione di MC-2 prende il posto del segnaposto. In `CITATION.cff` si aggiunge agli identificatori già presenti.
+- **`tei-model/header/README.md`**: la citazione BibTeX, che dichiara la versione MC-2, reca il DOI di versione `10.5281/zenodo.25730216` al posto del *concept DOI*.
+
 ## [2026-12-28] - revisione della prosa dei documenti
 ### Changed
 - **`Introduzione-III,6-10.md`** (Abstract, §§1, 2.1–2.5 e 3): tolti i due punti che sospendevano la frase, sciolti i pronomi di rinvio, reso esplicito il soggetto dove era sottinteso.

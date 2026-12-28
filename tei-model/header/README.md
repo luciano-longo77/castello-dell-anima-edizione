@@ -182,7 +182,7 @@ e consultabili solo in modalità off-line autorizzata.
   year = {2026},
   version = {MC-2},
   publisher = {Zenodo},
-  doi = {10.5281/zenodo.22058562},
+  doi = {10.5281/zenodo.25730216},
   url = {https://github.com/luciano-longo77/castello-dell-anima-edizione},
   note = {Manoscritto autografo: Palermo, Biblioteca Comunale, ms. 2 Qq E 29}
 }

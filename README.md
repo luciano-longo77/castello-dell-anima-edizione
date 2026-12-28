@@ -222,11 +222,11 @@ L’edizione è pubblicata in **open access** nei seguenti formati:
 
 **Archiviazione (Zenodo, DOI).** Ogni release a micro-commit (MC-1, MC-2, …) è archiviata su **Zenodo**, che le assegna un **DOI** citabile e versionato (un DOI per versione, più un *concept DOI* per l’insieme dell’opera). I metadati di citazione sono in [`CITATION.cff`](CITATION.cff) e [`.zenodo.json`](.zenodo.json).
 
-Per questa edizione: **concept DOI** (rimanda sempre all’ultima versione) `10.5281/zenodo.22058562`; **DOI della versione MC-1** `10.5281/zenodo.22058563`; **DOI della versione MC-2** `10.5281/zenodo.XXXXXXXX` (**segnaposto**, da riempire dopo il deposito del 28 dicembre 2026).
+Per questa edizione: **concept DOI** (rimanda sempre all’ultima versione) `10.5281/zenodo.22058562`; **DOI della versione MC-1** `10.5281/zenodo.22058563`; **DOI della versione MC-2** `10.5281/zenodo.25730216`.
 
 **Come citare (citazione consigliata):**
 
-> Longo, Luciano (a cura di), *Il Castello dell’anima, Libro III — Edizione critica digitale TEI (MC-2)*, 2026, CC BY 4.0. DOI: 10.5281/zenodo.XXXXXXXX [segnaposto].
+> Longo, Luciano (a cura di), *Il Castello dell’anima, Libro III — Edizione critica digitale TEI (MC-2)*, 2026, CC BY 4.0. DOI: 10.5281/zenodo.25730216.
 
 L’edizione digitale si fonda sull’autografo unico (Palermo, BCP, ms. 2 Qq E 29) e si affianca all’edizione a stampa di riferimento: R. Casapullo (a cura di), *Il Castello dell’anima*, Alessandria, Edizioni dell’Orso, 2015 (L. Longo per il Libro III).
 
