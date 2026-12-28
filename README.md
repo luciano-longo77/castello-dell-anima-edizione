@@ -264,6 +264,7 @@ Il repository è organizzato su due piani: i **modelli TEI generici** dell'edizi
 │   ├── index.html                #   frontespizio e indice delle viste
 │   ├── docs.html                 #   lettore dei documenti .md del repository
 │   ├── sources.html              #   visualizzatore dei sorgenti TEI/ODD/RNG
+│   ├── stati-mistici.html        #   ricerca degli stati mistici (MC-1 + MC-2)
 │   ├── platform.css              #   foglio di stile condiviso
 │   └── platform.js               #   navigazione, parser Markdown, evidenziatore XML
 ├── scripts/                      # Utilità del repository

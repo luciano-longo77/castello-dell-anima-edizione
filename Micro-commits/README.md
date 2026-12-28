@@ -70,7 +70,7 @@ I file XML sono validati rispetto a uno schema TEI **personalizzato**, generato 
 La codifica TEI e la documentazione sono rilasciate sotto licenza **Creative Commons Attribution 4.0 International (CC BY 4.0)**: uso e riuso consentiti, anche a fini commerciali, con attribuzione. Le riproduzioni digitali del manoscritto ne sono escluse e restano consultabili solo off-line, secondo le condizioni stabilite dall'ente conservatore.
 
 **Citazione suggerita:**
-> Longo, Luciano. (2026). *Il Castello dell’anima — Libro III: Edizione Critica Digitale (Micro-commits)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22058562
+> Longo, Luciano. (2026). *Il Castello dell’anima, Libro III — Edizione critica digitale TEI* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22058562
 
 (*concept DOI*, rimanda sempre all’ultima versione; il DOI della versione MC-1 è `10.5281/zenodo.22058563`; quello di MC-2, `10.5281/zenodo.XXXXXXXX`, è un **segnaposto** da riempire dopo il deposito.)
 

@@ -20,8 +20,17 @@ resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate 
 - **`README.md`**, **`docs/README.md`**, **`Nota-al-testo.md`**, **`Decisioni-editoriali.md`**, **`Autorita-editoriali.md`**, **`Header-README.md`**, **`teiText-README.md`** e **`Struttura-cartulazione.md`**: stesse correzioni nelle parti in prosa; tabelle e comandi invariati.
 - **`TEI-Header.xml`**: il secondo rinvio a GeoNames per Caltanissetta (`particDesc`) reca lo stesso identificativo del primo, `2525448` (era `2524219`); rigenerati il master, `teiHeader_viewer.html`, i visualizzatori degli stati e `SHA256SUMS.txt`.
 - **`censimento-reg.md`**: *ha→a* ai §§76, 87 e 117, preposizione, passa dalle lezioni sostanziali alle normalizzazioni grafiche, come *hà→a* (sostanziali 93→**90**: VI 39, VII 6, VIII 19, IX 17, X 9; grafiche 752→**755**; `orig`/`reg` **845** invariati). Conteggi allineati nei documenti.
+### Fixed
+- **`castello-anima.xsl`** e **`castello-anima-lettura.html`**: il foglio di stile elabora anche i `<pb>` posti fuori dai paragrafi. La pagina di lettura mostra ora tutte le **32** carte (mancavano 168r, 169r, 173r e 175v); i paragrafi restano **120**.
+- **`TEI-Header.xml`**, numerazione dei paragrafi: `projectDesc` e `refsDecl` la dicono dell'autrice, come già l'`editorialDecl` (prima: «editorialmente quando necessario»).
+- **`TEI-Header.xml`**, `tagUsage`: i valori di `@reason` descritti sono quelli presenti nei dati, `hole` o `abrasion` per `supplied` (era `conjecture`), `illegible` o `hole` per `gap` (era solo `illegible`).
+- **§137** (cap. VIII, c. 176r): l'abbreviazione è sciolta *Vostra Gratia* (era *Vostra Grazia*), come al §82 e secondo la regola di `Decisioni-editoriali.md` per cui il nesso *-ti-* non si normalizza.
+- **`Micro-commits/README.md`**: il titolo della citazione suggerita è uniforme a quello di `.zenodo.json`, `CITATION.cff`, `README.md` e sito, senza «(MC-2)» perché il DOI è quello di concetto.
+- **`scripts/validate.sh`**: l'intestazione precisa che lo script controlla il testo del micro-commit, non il master né `tei-model`.
+- **`README.md`** (radice) e **`tests/run_regression.py`**: aggiunto `site/stati-mistici.html` all'albero dei file; senza jing i casi saltati sono tre, non due.
+- Rigenerati il master, `castello-anima-lettura.html`, `castello-anima-teiHeader.html`, `teiHeader_viewer.html`, i visualizzatori degli stati e `SHA256SUMS.txt`.
 ### Note
-- La revisione della prosa non cambia criteri, conteggi, luoghi e citazioni. Testo trascritto, schema e pagine di lettura invariati.
+- La revisione della prosa non cambia criteri, conteggi, luoghi e citazioni. Il testo trascritto cambia solo nello scioglimento del §137 e la pagina di lettura nelle quattro carte aggiunte, nello stesso scioglimento e nei passi del `teiHeader` che riporta. Lo schema è invariato.
 
 ## [2026-12-22] - preparazione del rilascio MC-2 (Zenodo, 28 dicembre 2026)
 ### Added

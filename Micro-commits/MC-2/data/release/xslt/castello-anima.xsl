@@ -246,7 +246,7 @@
       <xsl:if test="tei:argument">
         <aside class="argument"><xsl:apply-templates select="tei:argument/tei:p/node() | tei:argument/text()[normalize-space()]"/></aside>
       </xsl:if>
-      <xsl:apply-templates select="tei:p | tei:div[@type='section']"/>
+      <xsl:apply-templates select="tei:p | tei:pb | tei:div[@type='section']"/>
     </section>
   </xsl:template>
 
@@ -258,7 +258,7 @@
     <xsl:if test="tei:argument">
       <aside class="argument"><xsl:apply-templates select="tei:argument/tei:p/node() | tei:argument/text()[normalize-space()]"/></aside>
     </xsl:if>
-    <xsl:apply-templates select="tei:p"/>
+    <xsl:apply-templates select="tei:p | tei:pb"/>
   </xsl:template>
 
   <xsl:template match="tei:p">
