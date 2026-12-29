@@ -134,6 +134,9 @@ h1{margin:0 0 var(--s2);font-size:var(--c-titolo1);line-height:1.2}
 .testo p:target{background:var(--fondo-testata)}
 .par{position:absolute;left:0;top:var(--s1);color:var(--secondario);font:400 var(--c-nota)/1.75 var(--sans);text-decoration:none}
 .par:hover{text-decoration:underline}
+.cita{position:absolute;left:-.25rem;top:1.75rem;min-height:24px;padding:0 var(--s1);border:0;background:var(--fondo);color:var(--accento);
+  font:400 var(--c-nota)/1 var(--sans);cursor:pointer}
+.cita:hover{text-decoration:underline}
 
 /* viste: int solo nell'interpretativa, dip solo nella diplomatica */
 [data-vista=interpretativa] .dip,[data-vista=diplomatica] .int,[data-vista=interpretativa] .cancellatura{display:none}
@@ -141,6 +144,7 @@ h1{margin:0 0 var(--s2);font-size:var(--c-titolo1);line-height:1.2}
 .carta::before{content:"[c. " attr(data-carta) "] "}
 .richiamo{color:var(--secondario);text-align:right}
 [data-vista=diplomatica] .richiamo{display:block}
+.intestazione{margin:0 0 var(--s2);color:var(--secondario);font:400 var(--c-corpo)/1.55 var(--serif);text-align:center}
 
 /* fenomeni */
 .stato{color:var(--stato);border-bottom:2px dotted var(--stato)}
@@ -168,6 +172,7 @@ h1{margin:0 0 var(--s2);font-size:var(--c-titolo1);line-height:1.2}
 /* pannello del fenomeno e note */
 #fenomeno{position:sticky;top:var(--s4);max-height:calc(100vh - 2rem);overflow:auto}
 #fenomeno .invito{padding:var(--s4);color:var(--secondario)}
+#fenomeno .citazione-paragrafo{font-family:var(--serif);overflow-wrap:anywhere}
 #fenomeno h3+dl,#fenomeno dl:first-child{margin-top:0}
 .chiudi{min-height:44px;margin:0 var(--s4) var(--s4);padding:0 var(--s4);border:1px solid var(--filetto-forte);border-radius:4px;
   background:var(--fondo);color:var(--inchiostro);font:600 var(--c-piccolo)/normal var(--sans);cursor:pointer}
@@ -179,6 +184,7 @@ h1{margin:0 0 var(--s2);font-size:var(--c-titolo1);line-height:1.2}
 .vicini{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s3);margin-top:var(--s7);padding-top:var(--s4);
   border-top:1px solid var(--filetto);font-size:var(--c-base);font-weight:600}
 .vicini a{text-decoration:none}
+.vicini a[rel=next]{margin-left:auto}
 .vicini a:hover{text-decoration:underline}
 
 /* piè di pagina */

@@ -13,7 +13,7 @@ A ogni `push`/`pull_request` che tocca i dati (`Micro-commits/**/data/**`), le s
 |---|---|---|
 | `validate.yml` | **Validate MC** | modifiche a `Micro-commits/**/data/**`, a `Micro-commits/**/tests/**`, a `tei-model/**`, al workflow o agli script; avvio manuale (`workflow_dispatch`) |
 | `changelog.yml` | **Changelog (fatti automatici)** | push che toccano `data/castello-anima-text.xml` o `TEI-Header.xml` di un MC non depositato; avvio manuale |
-| `veste.yml` | **Veste dell'edizione** | push sul ramo `veste` che toccano `edizione/**`, il master di MC-2, `CITATION.cff` o il workflow; avvio manuale. Genera le pagine dei capitoli e le conserva come artefatto `veste-mc-2`: non pubblica su Pages |
+| `veste.yml` | **Veste dell'edizione** | push sul ramo `veste` che toccano `edizione/**`, i master di release, `CITATION.cff`, `sitemap.xml` o il workflow; avvio manuale. Genera le pagine dei capitoli di MC-1 e MC-2, ne confronta i conteggi con il TEI (`edizione/strumenti/controlla_tei_html.py`: se uno non coincide il workflow fallisce) e conserva `_site/` come artefatto `veste`: non pubblica su Pages |
 
 Per ogni `Micro-commits/*/data/castello-anima-text.xml`, in sequenza:
 

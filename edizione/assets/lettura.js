@@ -1,4 +1,4 @@
-/* Pagina di capitolo: scambio delle viste e pannello del fenomeno.
+/* Pagina di capitolo: scambio delle viste, pannello del fenomeno e citazione dei paragrafi.
    Il pannello non contiene dati propri: copia ciò che capitolo.xsl ha scritto nella pagina. */
 (() => {
   const articolo = document.querySelector(".capitolo");
@@ -70,23 +70,24 @@
     const rdg = el.querySelector(".rdg");
     return scheda("Variante d’autore", "di-variante", null, [
       ["Testo finale (Tc)", lem.querySelector(".segno") ? "nessun testo" : copia("dd", lem, "interpretativa")],
-      ["Strato di base (Tb0)", rdg ? copia("dd", rdg, "diplomatica") : "assente"],
+      ["Strato di base (Tb0)", rdg.hasChildNodes() ? copia("dd", rdg, "diplomatica") : "assente"],
       ["Tipo", d.operazione],
       ["Mano", d.mano],
       ["Luogo", d.luogo],
     ]);
   };
 
-  // I fenomeni di un comando: lui stesso, quelli che contiene e quelli delle sue aggiunte a margine.
+  // I fenomeni di un comando: lui stesso, quelli che contiene e quelli delle sue aggiunte a margine,
+  // purché visibili nella vista corrente (lem e rdg possono portare la stessa integrazione).
   // L'aggiunta a margine vale come la variante a cui appartiene.
   const fenomeni = (comando) => {
     const par = comando.closest("p");
     const el = comando.matches(".aggiunta")
       ? par.querySelector(`.rinvio[data-rinvio="${comando.dataset.rinvio}"]`).closest(".variante")
       : comando;
-    const margini = [...el.querySelectorAll(".rinvio")]
+    const margini = [...el.querySelectorAll(".lem .rinvio")]
       .map((r) => par.querySelector(`.aggiunta[data-rinvio="${r.dataset.rinvio}"]`));
-    return [el, ...[el, ...margini].flatMap((x) => [...x.querySelectorAll(FENOMENI)])];
+    return [el, ...[el, ...margini].flatMap((x) => [...x.querySelectorAll(FENOMENI)]).filter((x) => x.getClientRects().length)];
   };
 
   const invito = () => riquadro.replaceChildren(
@@ -102,7 +103,7 @@
     precedente.focus();
   };
 
-  const apri = (comando) => {
+  const apri = (comando, schede) => {
     if (aperto === comando) { chiudi(); return; }
     if (aperto) aperto.setAttribute("aria-expanded", "false");
     aperto = comando;
@@ -110,12 +111,41 @@
     const tasto = crea("button", "Chiudi", "chiudi");
     tasto.type = "button";
     tasto.addEventListener("click", chiudi);
-    // Un comando può contenere altri fenomeni (una variante dentro uno stato): tutti nella stessa scheda.
-    riquadro.replaceChildren(...fenomeni(comando).map(descrivi), tasto);
+    riquadro.replaceChildren(...schede, tasto);
     pannello.classList.add("aperto");
     riquadro.scrollTop = 0;
     riquadro.focus();
   };
+
+  // Un comando può contenere altri fenomeni (una variante dentro uno stato): tutti nella stessa scheda.
+  const apriFenomeno = (el) => apri(el, fenomeni(el).map(descrivi));
+
+  /* citazione: il testo lo scrive capitolo.xsl in data-cita */
+  const cita = (tasto) => {
+    const testo = tasto.closest("p").dataset.cita;
+    const corpo = crea("div");
+    const citazione = crea("p", testo, "citazione-paragrafo");
+    const esito = crea("p");
+    esito.setAttribute("role", "status");
+    corpo.append(citazione, esito);
+    apri(tasto, [crea("h2", "Citare il paragrafo", "etichetta"), corpo]);
+    if (aperto !== tasto) return; // il secondo clic chiude
+    const nonCopiata = () => {
+      getSelection().selectAllChildren(citazione);
+      esito.textContent = "Copia non riuscita: il testo è selezionato, copialo da tastiera.";
+    };
+    if (!navigator.clipboard) { nonCopiata(); return; }
+    navigator.clipboard.writeText(testo).then(() => { esito.textContent = "Citazione copiata negli appunti."; }, nonCopiata);
+  };
+  for (const par of articolo.querySelectorAll("p[data-cita]")) {
+    const tasto = crea("button", "Cita", "cita");
+    tasto.type = "button";
+    tasto.setAttribute("aria-label", `Cita il paragrafo ${par.querySelector(".par").textContent.replace("§ ", "")}`);
+    tasto.setAttribute("aria-expanded", "false");
+    tasto.setAttribute("aria-controls", "fenomeno");
+    tasto.addEventListener("click", () => cita(tasto));
+    par.querySelector(".par").after(tasto);
+  }
 
   pannello.hidden = false;
   invito();
@@ -125,11 +155,11 @@
     el.setAttribute("aria-expanded", "false");
     el.setAttribute("aria-controls", "fenomeno");
     el.tabIndex = 0;
-    el.addEventListener("click", () => apri(el));
+    el.addEventListener("click", () => apriFenomeno(el));
     el.addEventListener("keydown", (e) => {
       if (e.key !== "Enter" && e.key !== " ") return;
       e.preventDefault();
-      apri(el);
+      apriFenomeno(el);
     });
   }
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") chiudi(); });
