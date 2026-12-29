@@ -31,7 +31,7 @@ ed:oblivione-sonno a skos:Concept ;
     skos:topConceptOf <https://w3id.org/castello-edizione-vocab/> ;
     skos:inScheme <https://w3id.org/castello-edizione-vocab/> ;
     skos:notation "oblivione-sonno" ;
-    skos:prefLabel "oblivione sonno"@it ;
+    skos:prefLabel "oblivione e sonno"@it ;
     skos:definition "Oblio e sonno mistico: dimenticanza di sé e del creato nella contemplazione."@it .
 
 ed:scordanza a skos:Concept ;
@@ -52,7 +52,7 @@ ed:nudita-anima a skos:Concept ;
     skos:topConceptOf <https://w3id.org/castello-edizione-vocab/> ;
     skos:inScheme <https://w3id.org/castello-edizione-vocab/> ;
     skos:notation "nudita-anima" ;
-    skos:prefLabel "nudita anima"@it ;
+    skos:prefLabel "nudità dell'anima"@it ;
     skos:definition "Nudità dell’anima: spoliazione di immagini, affetti e appigli sensibili."@it .
 
 ed:bacio a skos:Concept ;
