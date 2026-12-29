@@ -11,6 +11,7 @@ on:
       - "Micro-commits/*/data/release/**"
       - "CITATION.cff"
       - "sitemap.xml"
+      - "vocab/**"
       - ".github/workflows/veste.yml"
   workflow_dispatch:
 

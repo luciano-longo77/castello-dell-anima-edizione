@@ -7,16 +7,42 @@
   const FENOMENI = ".variante, .stato, .citazione, .integrazione, .aggiunta[data-rinvio]";
   let aperto = null;
 
-  /* viste */
-  const viste = articolo.querySelector(".viste");
+  /* viste: per «A fronte» ogni lezione ha accanto una copia diplomatica, nascosta nelle altre due viste */
+  const lezioni = [...articolo.querySelectorAll(".lezione")];
+  for (const lezione of lezioni) {
+    const fronte = lezione.cloneNode(true);
+    fronte.classList.add("a-fronte");
+    fronte.dataset.vista = "diplomatica";
+    lezione.before(fronte);
+  }
+  const barra = articolo.querySelector(".comandi");
+  const legenda = barra.querySelector(".legenda");
+  const viste = barra.querySelector(".viste");
   viste.hidden = false;
   viste.addEventListener("click", (e) => {
     const scelto = e.target.closest("button");
     if (!scelto) return;
-    articolo.dataset.vista = scelto.dataset.vista;
+    // il paragrafo che si sta leggendo resta dov'è anche se quelli sopra cambiano altezza
+    const fissa = barra.getBoundingClientRect();
+    const letto = fissa.top <= 0 && [...articolo.querySelectorAll(".testo p[id]")].find((p) => p.getBoundingClientRect().bottom > fissa.bottom);
+    const quota = letto && letto.getBoundingClientRect().top;
+    const { vista } = scelto.dataset;
+    articolo.dataset.vista = vista;
+    for (const lezione of lezioni) lezione.dataset.vista = vista === "fronte" ? "interpretativa" : vista;
     for (const b of viste.children) b.setAttribute("aria-pressed", b === scelto);
+    if (letto) scrollBy(0, letto.getBoundingClientRect().top - quota);
     if (aperto && !aperto.getClientRects().length) chiudi(); // il suo comando non c'è in questa vista
   });
+
+  /* barra fissa: cornice.css usa la sua altezza perché non copra il paragrafo a cui porta un collegamento */
+  const misura = () => {
+    document.documentElement.style.setProperty("--altezza-barra", `${barra.offsetHeight}px`);
+    if (legenda.scrollWidth > legenda.clientWidth) legenda.tabIndex = 0; // su schermo stretto scorre: anche da tastiera
+    else legenda.removeAttribute("tabindex");
+  };
+  new ResizeObserver(misura).observe(barra);
+  misura();
+  document.querySelector(":target")?.scrollIntoView();
 
   /* pannello */
   const crea = (nome, testo, classe) => {
@@ -32,7 +58,7 @@
     el.dataset.vista = vista;
     el.append(...origine.cloneNode(true).childNodes);
     for (const rinvio of el.querySelectorAll(".rinvio")) {
-      const nota = origine.closest("p").querySelector(`.aggiunta[data-rinvio="${rinvio.dataset.rinvio}"]`);
+      const nota = origine.closest(".lezione").querySelector(`.aggiunta[data-rinvio="${rinvio.dataset.rinvio}"]`);
       const testo = crea("span", "", "aggiunta");
       testo.append(...nota.cloneNode(true).childNodes);
       rinvio.replaceWith(testo);
@@ -53,10 +79,41 @@
     return parte;
   };
 
+  const collegamento = (testo, indirizzo) => {
+    const dd = crea("dd", "", "indirizzo");
+    const a = crea("a", testo);
+    a.href = indirizzo;
+    dd.append(a);
+    return dd;
+  };
+
+  // Strato di base: il testo prima dell'intervento, cioè rdg senza le aggiunte e con le cancellature in tondo.
+  const strato = (rdg) => {
+    const base = copia("dd", rdg, "diplomatica");
+    for (const a of base.querySelectorAll(".aggiunta")) a.remove();
+    for (const c of base.querySelectorAll(".cancellatura")) c.replaceWith(...c.childNodes);
+    return base.textContent.trim() ? base : "assente";
+  };
+  // Aggiunte e cancellature, che stanno in rdg oppure in lem, vanno ciascuna in una riga propria.
+  const interventi = (classe, lem, rdg) => {
+    for (const origine of [rdg, lem]) {
+      const trovati = [...copia("dd", origine, "diplomatica").querySelectorAll(classe)].filter((x) => !x.parentElement.closest(classe));
+      if (!trovati.length) continue;
+      const riga = crea("dd");
+      riga.dataset.vista = "diplomatica";
+      trovati.forEach((x, k) => riga.append(k ? "; " : "", x));
+      return riga;
+    }
+    return null;
+  };
+
   const descrivi = (el) => {
     const d = el.dataset;
     if (el.matches(".stato")) {
-      return scheda("Stato mistico", "di-stato", copia("h3", el, "interpretativa"), [["Vocabolario", d.stato]], d.definizione);
+      return scheda("Stato mistico", "di-stato", copia("h3", el, "interpretativa"), [
+        ["Concetto SKOS", collegamento(d.uri, d.uri)],
+        ["Vocabolario", collegamento(d.voce, d.pagina)],
+      ], d.definizione);
     }
     if (el.matches(".citazione")) {
       const titolo = copia("h3", el, "interpretativa");
@@ -68,9 +125,11 @@
     }
     const lem = el.querySelector(".lem");
     const rdg = el.querySelector(".rdg");
-    return scheda("Variante d’autore", "di-variante", null, [
+    return scheda("Variante", "di-variante", null, [
       ["Testo finale (Tc)", lem.querySelector(".segno") ? "nessun testo" : copia("dd", lem, "interpretativa")],
-      ["Strato di base (Tb0)", rdg.hasChildNodes() ? copia("dd", rdg, "diplomatica") : "assente"],
+      ["Strato di base (Tb0)", strato(rdg)],
+      ["Cancellatura", interventi(".cancellatura", lem, rdg)],
+      ["Aggiunta", interventi(".aggiunta", lem, rdg)],
       ["Tipo", d.operazione],
       ["Mano", d.mano],
       ["Luogo", d.luogo],
@@ -81,7 +140,7 @@
   // purché visibili nella vista corrente (lem e rdg possono portare la stessa integrazione).
   // L'aggiunta a margine vale come la variante a cui appartiene.
   const fenomeni = (comando) => {
-    const par = comando.closest("p");
+    const par = comando.closest(".lezione");
     const el = comando.matches(".aggiunta")
       ? par.querySelector(`.rinvio[data-rinvio="${comando.dataset.rinvio}"]`).closest(".variante")
       : comando;
@@ -114,6 +173,10 @@
     riquadro.replaceChildren(...schede, tasto);
     pannello.classList.add("aperto");
     riquadro.scrollTop = 0;
+    if (getComputedStyle(pannello).position === "fixed") { // in fondo allo schermo: non copra la parola scelta
+      const coperto = comando.getBoundingClientRect().bottom + 16 - pannello.getBoundingClientRect().top;
+      if (coperto > 0) scrollBy(0, coperto);
+    }
     riquadro.focus();
   };
 

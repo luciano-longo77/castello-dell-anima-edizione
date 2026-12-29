@@ -14,6 +14,7 @@ SITO = RADICE / "_site"
 SITO.mkdir(exist_ok=True)
 (SITO / ".gitignore").write_text("*\n", encoding="utf-8")  # generato: non va nel repository
 shutil.copytree(RADICE / "edizione/assets", SITO / "assets", dirs_exist_ok=True)
+shutil.copytree(RADICE / "vocab", SITO / "vocab", dirs_exist_ok=True)  # le schede degli stati vi rimandano
 with PySaxonProcessor(license=False) as saxon:
     foglio = saxon.new_xslt30_processor().compile_stylesheet(stylesheet_file=str(RADICE / "edizione/xslt/capitolo.xsl"))
     for n in (1, 2):

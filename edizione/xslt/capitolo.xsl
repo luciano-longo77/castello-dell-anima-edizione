@@ -2,8 +2,10 @@
 <!-- Una pagina HTML per capitolo dal master di un rilascio, dentro la cornice di edizione/modelli/pagina.html.
      Sorgente: Micro-commits/MC-n/data/release/castello-anima-MCn-completed.xml
      Uscita:   mc-n/cap-N.html (e mc-1/proemio.html) sotto _site/ (parametro $uscita)
-     Il foglio legge il TEI e non aggiunge normalizzazioni. Classi:
-       int = solo vista interpretativa; dip = solo vista diplomatica; senza classe = entrambe.
+     Il foglio legge il TEI e non aggiunge normalizzazioni al testo. Unica resa di stampa: l'apostrofo diritto
+     del TEI (') esce ovunque tipografico (’), nelle pagine di MC-1 come in quelle di MC-2; il TEI non cambia. Classi:
+       int = solo vista interpretativa; dip = solo vista diplomatica; senza classe = entrambe;
+       lezione = il testo di un paragrafo, che lettura.js affianca a una sua copia nella vista «A fronte».
      Ogni app, lem, rdg, term, del, add, supplied, gap e unclear del TEI compare nella pagina una sola volta:
      lo controlla edizione/strumenti/controlla_tei_html.py. -->
 <xsl:stylesheet version="3.0"
@@ -32,6 +34,8 @@
   <xsl:variable name="modello" select="f:leggi('../modelli/pagina.html')"/>
   <xsl:variable name="cff" select="f:leggi('../../CITATION.cff')"/>
   <xsl:variable name="sito" select="analyze-string(f:leggi('../../sitemap.xml'), '&lt;loc>(https://[^&lt;]+/)site/&lt;/loc>')//*:group/string()"/>
+  <xsl:variable name="skos" select="f:leggi('../../vocab/castello-edizione-vocab.ttl')"/>
+  <xsl:variable name="base-skos" select="analyze-string($skos, '@prefix ed:\s+&lt;([^>]+)>')//*:group/string()"/>
   <xsl:variable name="capitoli" select="//body//div[@type = ('preface', 'chapter')]"/>
 
   <xsl:variable name="mani" select="map{
@@ -73,6 +77,14 @@
   <xsl:function name="f:pagina" as="xs:string">
     <xsl:param name="cap" as="element(div)"/>
     <xsl:sequence select="lower-case(f:rilascio($cap)) || '/' || (if ($cap/@type = 'preface') then 'proemio' else 'cap-' || $cap/@n) || '.html'"/>
+  </xsl:function>
+
+  <!-- Nome (skos:prefLabel) di uno stato; un identificativo che non è un concetto del vocabolario è un errore. -->
+  <xsl:function name="f:voce" as="xs:string">
+    <xsl:param name="stato" as="xs:string"/>
+    <xsl:variable name="concetto" select="tokenize($skos, '\n\s*\n')[matches(., '^ed:' || $stato || '\s+a\s+skos:Concept')]"/>
+    <xsl:sequence select="(analyze-string($concetto, 'skos:prefLabel\s+&quot;([^&quot;]+)&quot;@it')//*:group/string(),
+        error(xs:QName('f:voce'), 'stato assente o senza prefLabel in castello-edizione-vocab.ttl: ' || $stato))[1]"/>
   </xsl:function>
 
   <!-- Etichette distinte per una serie di valori; un valore senza etichetta è un errore. -->
@@ -140,8 +152,9 @@
         <xsl:analyze-string select="$modello" regex="\$([a-z\-]+)\$">
           <xsl:matching-substring>
             <!-- Le voci di navigazione non correnti restano "false"; ogni altra variabile mancante è un errore. -->
-            <xsl:value-of select="($valori(regex-group(1)), 'false'[starts-with(regex-group(1), 'nav-')],
-                error(xs:QName('f:variabile'), 'variabile senza valore: ' || regex-group(1)))[1]"/>
+            <!-- L'apostrofo tipografico si mette qui, una volta sola, per testo, note e schede. -->
+            <xsl:value-of select="translate(($valori(regex-group(1)), 'false'[starts-with(regex-group(1), 'nav-')],
+                error(xs:QName('f:variabile'), 'variabile senza valore: ' || regex-group(1)))[1], '''', '’')"/>
           </xsl:matching-substring>
           <xsl:non-matching-substring><xsl:value-of select="."/></xsl:non-matching-substring>
         </xsl:analyze-string>
@@ -181,6 +194,7 @@
         <div class="viste" role="group" aria-label="Livello di trascrizione" hidden="hidden">
           <button type="button" data-vista="interpretativa" aria-pressed="true">Interpretativa</button>
           <button type="button" data-vista="diplomatica" aria-pressed="false">Diplomatica</button>
+          <button type="button" data-vista="fronte" aria-pressed="false">A fronte</button>
         </div>
         <ul class="legenda" aria-label="Legenda dei fenomeni">
           <li><span class="stato">stato mistico</span></li>
@@ -194,6 +208,7 @@
           <li><xsl:if test="not(.//lem//unclear[not(ancestor::del)])"><xsl:attribute name="class" select="'dip'"/></xsl:if><span class="incerta">lettura incerta</span></li>
           <li class="dip"><span class="ripasso">rivergatura</span></li>
         </ul>
+        <p class="colonne" aria-hidden="true"><span>Diplomatica</span><span>Interpretativa</span></p>
       </div>
       <div class="testo">
         <xsl:apply-templates select="* except (head, argument, pb[. &lt;&lt; $cap/head])"/>
@@ -229,18 +244,19 @@
   </xsl:function>
 
   <!-- ===== struttura ===== -->
-  <xsl:template match="div[@type = 'book']/head"><p class="argomento"><xsl:apply-templates/></p></xsl:template>
-  <xsl:template match="fw[@type = 'header']" priority="1"><p class="intestazione"><xsl:apply-templates/></p></xsl:template>
+  <xsl:template match="div[@type = 'book']/head"><p class="argomento"><span class="lezione"><xsl:apply-templates/></span></p></xsl:template>
+  <xsl:template match="fw[@type = 'header']" priority="1"><p class="intestazione"><span class="lezione"><xsl:apply-templates/></span></p></xsl:template>
   <xsl:template match="div[@type = 'section']"><xsl:apply-templates/></xsl:template>
-  <xsl:template match="div[@type = 'section']/head"><h2><xsl:apply-templates/></h2></xsl:template>
+  <xsl:template match="div[@type = 'section']/head"><h2><span class="lezione"><xsl:apply-templates/></span></h2></xsl:template>
   <xsl:template match="argument"><xsl:apply-templates/></xsl:template>
-  <xsl:template match="argument/p"><p class="argomento"><xsl:apply-templates/></p></xsl:template>
+  <xsl:template match="argument/p"><p class="argomento"><span class="lezione"><xsl:apply-templates/></span></p></xsl:template>
 
   <xsl:template match="p">
     <xsl:param name="cita-inizio" tunnel="yes"/>
     <xsl:param name="cita-fine" tunnel="yes"/>
     <p id="{@xml:id}" data-cita="{$cita-inizio || @n || $cita-fine || @xml:id}">
       <a class="par" href="#{@xml:id}" aria-label="Paragrafo {@n}">§ <xsl:value-of select="@n"/></a>
+      <span class="lezione">
       <xsl:apply-templates/>
       <xsl:for-each select=".//add[f:a-margine(.)]">
         <span class="aggiunta" data-place="{f:luogo(.)}" data-rinvio="{f:lettera(.)}">
@@ -254,6 +270,7 @@
           </xsl:choose>
         </span>
       </xsl:for-each>
+      </span>
     </p>
   </xsl:template>
 
@@ -331,7 +348,7 @@
   <xsl:template match="term"><span class="termine"><xsl:apply-templates/></span></xsl:template>
   <xsl:template match="term[@ref]" priority="1">
     <xsl:variable name="stato" select="substring-after(@ref, '#')"/>
-    <span class="stato" data-stato="{$stato}" data-definizione="{normalize-space(key('id', $stato)/catDesc)}"><xsl:apply-templates/></span>
+    <span class="stato" data-stato="{$stato}" data-voce="{f:voce($stato)}" data-uri="{$base-skos || $stato}" data-pagina="../vocab/index.html?c={$stato}" data-definizione="{normalize-space(key('id', $stato)/catDesc)}"><xsl:apply-templates/></span>
   </xsl:template>
 
   <!-- ===== rinvii, nomi e parole latine fuori da quote (MC-1) ===== -->
