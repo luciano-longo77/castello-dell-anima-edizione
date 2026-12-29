@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # =====================================================================
 # scripts/validate.sh — validazione locale completa dell'edizione (un comando).
-# Esegue gli stessi controlli della CI + la suite di regressione, e
+# Esegue i controlli della CI sul testo del micro-commit (non sul master né su tei-model) + la suite di regressione, e
 # stampa le versioni degli strumenti (riproducibilità).
 #
 # Uso:   ./scripts/validate.sh [DIR_MC]     (default: Micro-commits/MC-1)

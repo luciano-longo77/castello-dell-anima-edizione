@@ -11,7 +11,7 @@
 
 ## A cosa serve questo documento
 
-Questo file spiega **cosa contiene il file dati `castello-anima-text.xml`** (il testo trascritto del Libro III, capp. VI–X) e **come è codificato**. È il complementare di [`Header-README.md`](Header-README.md): quello descrive il `teiHeader` (il modello descrittivo e interpretativo), questo il `<text>` (il contenuto trascritto capitolo per capitolo).
+Questo file spiega **cosa contiene il file dati `castello-anima-text.xml`** (il testo trascritto del Libro III, capp. VI–X) e **come è codificato**. È il complementare di [`Header-README.md`](Header-README.md); quello descrive il `teiHeader` (il modello descrittivo e interpretativo), questo il `<text>` (il contenuto trascritto capitolo per capitolo).
 
 Sul piano fisico i due file restano **separati**: `castello-anima-text.xml` richiama l’header via `<xi:include href="TEI-Header.xml" xpointer="element(/1/1)"/>`, così l’header è modellato una sola volta e i puntatori del testo (`@wit`, `@hand`, `@ref`, `@target`) risolvono a validazione agli `xml:id` dichiarati nell’header (con l’elaborazione XInclude attiva).
 
@@ -41,7 +41,7 @@ Il corpo testuale adotta lo **stesso profilo leggero del `teiHeader`**, articola
 
 ## Architettura strutturale
 
-In MC‑2 il `<body>` contiene il **Libro III, capp. VI–X** (non c’è proemio: i capp. I–V e il proemio sono in MC‑1). I capitoli sono `<div type="chapter">`; quelli a doppia rubrica (VI, IX) hanno due `<div type="section" n="a"/"b">`.
+In MC‑2 il `<body>` contiene il **Libro III, capp. VI–X** (i capp. I–V e il proemio sono in MC‑1). I capitoli sono `<div type="chapter">`; quelli a doppia rubrica (VI, IX) hanno due `<div type="section" n="a"/"b">`.
 
 ```text
 <text>
@@ -65,7 +65,7 @@ In MC‑2 il `<body>` contiene il **Libro III, capp. VI–X** (non c’è proemi
 ## Layer 1 — filologico-grafico
 
 ### Trascrizione a due livelli (`<choice>`)
-La lezione diplomatica e la sua regolarizzazione coesistono, senza che l’una sostituisca l’altra (in MC‑2 se ne contano **868** coppie: **845** `orig`/`reg`, **23** `abbr`/`expan`, **0** `sic`/`corr`). Le `reg` assolvono due funzioni distinte — normalizzazioni grafiche reversibili e **lezioni sostanziali** (regola «lezione = interpretativa») — censite in [`censimento-reg.md`](censimento-reg.md).
+La lezione diplomatica e la sua regolarizzazione coesistono, senza che l’una sostituisca l’altra (in MC‑2 le coppie sono **868**: **845** `orig`/`reg`, **23** `abbr`/`expan`, **0** `sic`/`corr`). Le `reg` assolvono due funzioni distinte, normalizzazioni grafiche reversibili e **lezioni sostanziali** (regola «lezione = interpretativa»), censite in [`censimento-reg.md`](censimento-reg.md).
 
 ```xml
 <choice><orig>à</orig><reg resp="#editor">a</reg></choice>
@@ -73,7 +73,7 @@ La lezione diplomatica e la sua regolarizzazione coesistono, senza che l’una s
 ```
 
 ### Fenomeni materiali e correzioni autoriali
-Dentro l’apparato (`<app>`): `<del>`, `<add>` (`@place`/`@hand`/`@resp`), `<subst>`. Inline, **fuori** dall’apparato: `<retrace>` (rivergatura a inchiostro, mano `#ink_3-dark`, testo invariato; **24** occorrenze in MC‑2), `<unclear>`, `<gap>` (**20**), `<supplied>` (**22** integrazioni editoriali; `@reason="hole"|"abrasion"`).
+Dentro l’apparato (`<app>`): `<del>` e `<add>` (`@hand`/`@resp`; `@place` su **30** `<add>` su **60**, quelle fuori da `<subst>`), `<subst>` (**30**, senza attributi). Inline, **fuori** dall’apparato: `<retrace>` (rivergatura a inchiostro, mano `#ink_3-dark`, testo invariato; **24** occorrenze in MC‑2), `<unclear>`, `<gap>` (**20**), `<supplied>` (**22** integrazioni editoriali; `@reason="hole"|"abrasion"`).
 
 ### Apparato genetico d’autrice
 Ogni `<app>` (**101** in MC‑2) ha un `<lem wit="#txt-c">` e **una sola** `<rdg wit="#txt-b0">`, con `<del>`/`<add>`/`<subst>` **dentro** la lettura; `@varSeq` si usa **solo** quando concorrono ≥2 `<rdg>` (**0 casi** in MC‑2). Le aggiunte marginali tarde (mano T3, `#ink_3-dark`) stanno nel `<lem>` come `<add>`, senza `<subst>`; la `<rdg wit="#txt-b0">` resta vuota, perché la prima stesura non le contiene.
@@ -96,7 +96,7 @@ Il lessico degli stati mistici è isolato da `<term ref="…">`, agganciato al v
 <term ref="#matrimonio-spirituale">matrimonio spirituale</term>
 ```
 
-I termini di lessico non-stato restano `<term>` nudi.
+Un `<term>` senza `@ref` marca un termine tecnico del lessico mistico non riconducibile a uno stato del vocabolario, come in MC‑1 (38 casi: *potenze*, *sposo*, *travagli*…); in MC‑2 il caso è uno solo (§76, *passioni*). Le occorrenze con `@ref` sono 98, su 99 `<term>` complessivi nel testo.
 
 ---
 
@@ -114,16 +114,16 @@ In MC‑2 le citazioni esplicite in `<cit>` sono **2**: *Gal 2,20* (cap. VII) e 
 ## Principi editoriali
 
 1. **Unità di riferimento = paragrafo** (`<p n="…">`); non si usa `<seg>`.
-2. **Trascrizione diplomatico-conservativa a due livelli**: nessuna normalizzazione oltre quella dichiarata e reversibile via `<choice>`: anche accenti e minimi tratti ortografici sono marcati con `orig`/`reg`, senza regolarizzazione tacita (cfr. `editorialDecl` e [`Nota-al-testo.md`](Nota-al-testo.md)).
+2. **Trascrizione diplomatico-conservativa a due livelli**: nessuna normalizzazione oltre quella dichiarata e reversibile via `<choice>`; anche accenti e minimi tratti ortografici sono marcati con `orig`/`reg` (cfr. `editorialDecl` e [`Nota-al-testo.md`](Nota-al-testo.md)).
 3. **Apparato in situ** (parallel segmentation).
-4. **Fedeltà materiale**: `@place`/`@hand`/`@resp` su `<del>`/`<add>`/`<subst>` e su `<retrace>`; `<pb>`/`<lb>`/`<fw>`. Edizione **facs-free**: nessun `@facs`.
+4. **Fedeltà materiale**: `@hand`/`@resp` su `<del>`/`<add>` e su `<retrace>`; `@place` sulle `<add>` fuori da `<subst>`; `<pb>`/`<lb>`/`<fw>`. Edizione **facs-free**: nessun `@facs`.
 5. **Aggancio controllato**: `term/@ref` e `cit`/`bibl` puntano solo a identificatori dichiarati nel `teiHeader`.
 
 ---
 
 ## Validazione
 
-Header e testo sono file separati uniti via XInclude: la validazione ha senso **solo sul documento risolto** (header + text).
+Header e testo sono file separati uniti via XInclude, perciò la validazione ha senso **solo sul documento risolto** (header + text).
 
 ```bash
 xmllint --noout --xinclude castello-anima-text.xml

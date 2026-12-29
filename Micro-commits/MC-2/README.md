@@ -22,7 +22,7 @@
 
 Il **Micro‑Commit 2** (MC2) comprende i **capitoli VI–X** del **Libro III** del *Castello dell’anima*, trasmessi nel manoscritto autografo *2 Qq E 29* alle carte **168r–183v**.
 
-Questa sezione è il nucleo sponsale dell’opera e descrive il passaggio dall’unione al matrimonio spirituale e alla sua consumazione:
+In questi capitoli l’autrice descrive il passaggio dall’unione al matrimonio spirituale e alla sua consumazione:
 * Nudità dell’anima e *bacio* sponsale (VI).
 * Matrimonio spirituale: trasformazione e deificazione per partecipazione (VII).
 * *Cella secreta* nel fondo dell’anima (VIII).
@@ -43,7 +43,7 @@ Il micro‑commit comprende integralmente le carte:
 
 ## 3. Struttura dei capitoli (con carte)
 
-> **Numerazione dei paragrafi.** Nell’autografo i paragrafi sono numerati dall’autrice in modo continuo per tutto il libro; `@n` riproduce questa numerazione con i salti d’autrice conservati (§§98–99 nel cap. VI; §177 nel cap. IX); l’edizione a stampa (Casapullo 2015) numera invece i paragrafi per capitolo. In MC‑2: §§73–195, **120** paragrafi effettivi. Le carte condivise ai confini (179v fra VIII e IX, 182r fra IX e X) compaiono in entrambi i capitoli: il `<pb>` è reso nel capitolo dove la carta inizia. **168r** è inoltre la carta condivisa con MC‑1: vi stanno la chiusa del cap. V (§§71–72, in MC‑1) e l’avvio del cap. VI (dal §73, in MC‑2).
+> **Numerazione dei paragrafi.** Nell’autografo i paragrafi sono numerati dall’autrice in modo continuo per tutto il libro; `@n` riproduce questa numerazione con i salti d’autrice conservati (§§98–99 nel cap. VI; §177 nel cap. IX); l’edizione a stampa (Casapullo 2015) numera invece i paragrafi per capitolo. In MC‑2: §§73–195, **120** paragrafi effettivi. Le carte condivise ai confini (179v fra VIII e IX, 182r fra IX e X) compaiono in entrambi i capitoli; il `<pb>` è reso nel capitolo dove la carta inizia. **168r** è inoltre la carta condivisa con MC‑1 e contiene la chiusa del cap. V (§§71–72, in MC‑1) e l’avvio del cap. VI (dal §73, in MC‑2).
 
 ### Capitolo VI – Nudità dell'anima e bacio
 * **Carte:** 168r–172v

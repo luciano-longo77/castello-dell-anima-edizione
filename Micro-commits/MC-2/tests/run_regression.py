@@ -13,7 +13,7 @@ dell'ODD) e lo schema RELAX NG (jing).
 
 Uso:   python3 Micro-commits/MC-2/tests/run_regression.py
 Exit:  0 se tutti i test eseguiti passano (buoni accettati, cattivi respinti); 1 altrimenti.
-Richiede: python3 + lxml + saxonche, xmllint. jing e' opzionale: se assente, i due casi di
+Richiede: python3 + lxml + saxonche, xmllint. jing e' opzionale: se assente, i tre casi di
           schema vengono SALTATI (non falliti) e la suite resta verde in locale;
           in CI, dove jing e' installato, i casi di schema vengono eseguiti.
 """

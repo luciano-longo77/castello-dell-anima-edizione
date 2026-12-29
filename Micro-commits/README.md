@@ -8,7 +8,7 @@ Progetto di edizione critica digitale del **III libro** del *Castello dell’ani
 ---
 
 ## 1. Obiettivi e Metodologia
-Il progetto adotta una strategia di **rilascio granulare (Micro-commits)**. Ogni commit rappresenta un'unità dottrinale e materiale coerente, permettendo una revisione filologica puntuale e una citabilità dei dati secondo i principi **FAIR**.
+Il progetto adotta una strategia di **rilascio granulare (Micro-commits)**. Ogni commit pubblica un'unità dottrinale e materiale, rivista per gruppi di capitoli e citabile secondo i principi **FAIR**.
 
 ### Principi Editoriali
 * **Trascrizione a due livelli:**
@@ -17,7 +17,7 @@ Il progetto adotta una strategia di **rilascio granulare (Micro-commits)**. Ogni
 * **Modellazione TEI su tre layer:**
   - **(1)** filologico‑grafico - struttura (con `<lb>` per i cambi-riga, `@break="no"` a metà parola), trascrizione a due livelli (punteggiatura del ms su entrambi) e apparato genetico (`<app>`/`<lem>`/`<rdg>`, con `<del>`/`<add>`/`<subst>` dentro l'apparato; `@varSeq` solo con più letture concorrenti) e rivergature a inchiostro rese con `<retrace>` (mano `#ink_3-dark`, testo invariato, fuori apparato);
   - **(2)** mistico‑dottrinale - lessico agganciato via `<term ref>` a un vocabolario controllato degli stati;
-  - **(3)** intertestuale - `<cit>`/`<quote>`/`<bibl>` e `<ref>` per fonti e rimandi. Documenta la genesi del testo e le strategie prudenziali dell'autrice.
+  - **(3)** intertestuale - `<cit>`/`<quote>`/`<bibl>` e `<ref>` per fonti e rimandi. La codifica documenta la genesi del testo e le strategie prudenziali dell'autrice.
 
 * **Fuori scope:** la preparazione dei dati per analisi computazionali (NLP), l'annotazione interpretativa multiassiale e l'intertestualità assistita da IA non rientrano in questa edizione critica, che adotta un modello leggero.
 
@@ -25,12 +25,12 @@ Il progetto adotta una strategia di **rilascio granulare (Micro-commits)**. Ogni
 
 ## 2. Struttura del Libro III (Piano dei Rilasci)
 
-L'edizione è suddivisa in 8 Micro-Commits (MC) tematici:
+L'edizione è suddivisa in 8 micro-commit (MC) tematici:
 
 | ID | Capitoli | Focus Tematico | Stato |
 | :--- | :--- | :--- | :--- |
 | **MC1** | III.1–5 | **Primi stati d'unione**: disposizione post‑notte, silentio, oblivione/sonno, scordanza, indifferenza. | 🟢 Completato · validato (jing 0 · guardia 172 id · NFC) · **pubblicato** ([DOI 10.5281/zenodo.22058563](https://zenodo.org/records/22058563)) |
-| **MC2** | III.6–10 | **Nucleo sponsale**: nudità e bacio, matrimonio spirituale, cella secreta, passaggio e solitudine, soggillo. | 🟢 Completato · validato (jing 0 · guardia 234 id · Schematron 4 regole · NFC · regressione 16/16) · rilascio 28/12/2026 (DOI `10.5281/zenodo.XXXXXXXX`, **segnaposto**) |
+| **MC2** | III.6–10 | **Nucleo sponsale**: nudità e bacio, matrimonio spirituale, cella secreta, passaggio e solitudine, soggillo. | 🟢 Completato · validato (jing 0 · guardia 234 id · Schematron 4 regole · NFC · regressione 16/16) · rilascio 28/12/2026 (DOI `10.5281/zenodo.25730216`) |
 | **MC3** | III.11–15 | **Matrice sponsale I**: pace e quiete. | 📅 Programmato |
 | **MC4** | III.16–20 | **Matrice sponsale II**: liquefazione e bacio mistico. | 📅 Programmato |
 | **MC5** | III.21–24 | **Purificazioni passive**: aridità e "purghe". | 📅 Programmato |
@@ -70,9 +70,9 @@ I file XML sono validati rispetto a uno schema TEI **personalizzato**, generato 
 La codifica TEI e la documentazione sono rilasciate sotto licenza **Creative Commons Attribution 4.0 International (CC BY 4.0)**: uso e riuso consentiti, anche a fini commerciali, con attribuzione. Le riproduzioni digitali del manoscritto ne sono escluse e restano consultabili solo off-line, secondo le condizioni stabilite dall'ente conservatore.
 
 **Citazione suggerita:**
-> Longo, Luciano. (2026). *Il Castello dell’anima — Libro III: Edizione Critica Digitale (Micro-commits)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22058562
+> Longo, Luciano. (2026). *Il Castello dell’anima, Libro III — Edizione critica digitale TEI* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22058562
 
-(*concept DOI*, rimanda sempre all’ultima versione; il DOI della versione MC-1 è `10.5281/zenodo.22058563`; quello di MC-2, `10.5281/zenodo.XXXXXXXX`, è un **segnaposto** da riempire dopo il deposito.)
+(*concept DOI*, rimanda sempre all’ultima versione; il DOI della versione MC-1 è `10.5281/zenodo.22058563`; quello di MC-2 è `10.5281/zenodo.25730216`.)
 
 ---
 

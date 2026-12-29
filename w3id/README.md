@@ -1,4 +1,4 @@
-# w3id — URI permanenti per il vocabolario SKOS del gemello
+# w3id — URI permanenti per il vocabolario SKOS dell'edizione
 
 Il vocabolario degli **stati-mistici** di questa edizione usa la base URI
 **`https://w3id.org/castello-edizione-vocab/`**. w3id.org fornisce un redirect permanente
@@ -10,10 +10,9 @@ concetti restano stabili anche se cambia dove il `.ttl` è pubblicato.
 1. **Pubblica il `.ttl`** (host immediato): abilita **GitHub Pages** (Settings → Pages →
    deploy da `main`). Il file sarà a
    `https://luciano-longo77.github.io/castello-dell-anima-edizione/vocab/castello-edizione-vocab.ttl`.
-2. **PR a w3id** (persistenza): fork di [`perma-id/w3id.org`](https://github.com/perma-id/w3id.org),
-   aggiungi la cartella `castello-edizione-vocab/` con il file `.htaccess` (contenuto in
-   `htaccess.txt` di questo pacchetto), apri una PR. Approvata la PR,
-   `https://w3id.org/castello-edizione-vocab/…` reindirizza all'host Pages.
+2. **Registrazione su w3id** (persistenza): la PR a [`perma-id/w3id.org`](https://github.com/perma-id/w3id.org),
+   con la cartella `castello-edizione-vocab/` e il file `.htaccess`, è stata accettata;
+   `https://w3id.org/castello-edizione-vocab/…` reindirizza all'host Pages e gli URI sono dereferenziabili.
 
 ## Allineamento col gemello TEI-IA
 
@@ -24,6 +23,5 @@ di quel repo: 4 `closeMatch`, 2 `narrowMatch`, 4 `relatedMatch`.
 
 ## Nota tecnica
 
-Il redirect iniziale è `302`. Per Linked Data canonico si può passare a **`303 See Other`**
-(distingue il *concetto* dal *documento* che lo descrive). Il `.ttl` è già generato con la
-base `w3id` all'interno: gli URI diventano dereferenziabili appena la PR passa, **senza rigenerare**.
+Il redirect è **`303 See Other`**, come richiede il Linked Data canonico (distingue il *concetto*
+dal *documento* che lo descrive). Il `.ttl` è generato con la base `w3id` all'interno.

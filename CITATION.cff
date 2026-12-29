@@ -31,10 +31,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.22058563"
     description: "DOI della versione MC-1"
-  # SEGNAPOSTO DOI MC-2: dopo il deposito Zenodo togliere «# » dalle tre righe e sostituire XXXXXXXX
-  # - type: doi
-  #   value: "10.5281/zenodo.XXXXXXXX"
-  #   description: "DOI della versione MC-2"
+  - type: doi
+    value: "10.5281/zenodo.25730216"
+    description: "DOI della versione MC-2"
 keywords:
   - "Castello dell'anima"
   - "Teresa di San Geronimo"
