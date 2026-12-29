@@ -58,6 +58,7 @@
 }
 
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;min-height:100vh;display:flex;flex-direction:column;
   background:var(--fondo);color:var(--inchiostro);font:400 var(--c-corpo)/1.55 var(--sans)}
@@ -95,7 +96,7 @@ main.lettura{display:flex;flex-wrap:wrap;align-items:flex-start;gap:var(--s7)}
 .indice a:hover{text-decoration:underline}
 .indice a[aria-current=page]{color:var(--inchiostro);font-weight:600;box-shadow:inset 3px 0 0 var(--accento)}
 .capitolo{flex:999 1 560px;min-width:0;max-width:var(--colonna)}
-.pannello{flex:1 1 280px;max-width:320px;display:flex;flex-direction:column;gap:1.5rem}
+.pannello{flex:1 1 280px;max-width:320px;align-self:stretch;display:flex;flex-direction:column;gap:1.5rem}
 
 .etichetta{margin:0;padding:6px var(--s4);background:var(--fondo-elenco);color:var(--seppia);
   font:600 var(--c-minimo)/normal var(--sans);letter-spacing:.06em;text-transform:uppercase}
@@ -129,20 +130,51 @@ h1{margin:0 0 var(--s2);font-size:var(--c-titolo1);line-height:1.2}
 
 .testo{font:400 var(--c-testo)/1.75 var(--serif)}
 .testo p{position:relative;margin:0 0 var(--s5);padding-left:3rem}
+.testo h2{margin:var(--s7) 0 var(--s4);padding-left:3rem;font-size:var(--c-titolo3)}
 .testo p:target{background:var(--fondo-testata)}
 .par{position:absolute;left:0;top:var(--s1);color:var(--secondario);font:400 var(--c-nota)/1.75 var(--sans);text-decoration:none}
 .par:hover{text-decoration:underline}
 
+/* viste: int solo nell'interpretativa, dip solo nella diplomatica */
+[data-vista=interpretativa] .dip,[data-vista=diplomatica] .int,[data-vista=interpretativa] .cancellatura{display:none}
+.carta{color:var(--secondario);font:400 var(--c-nota)/1 var(--sans)}
+.carta::before{content:"[c. " attr(data-carta) "] "}
+.richiamo{color:var(--secondario);text-align:right}
+[data-vista=diplomatica] .richiamo{display:block}
+
 /* fenomeni */
 .stato{color:var(--stato);border-bottom:2px dotted var(--stato)}
 .variante{color:var(--variante);border-bottom:1px solid var(--variante)}
-.aggiunta{color:var(--aggiunta);background:var(--aggiunta-fondo);padding:0 3px}
+.aggiunta{color:var(--aggiunta);background:var(--aggiunta-fondo)}
 /* aggiunte a margine (@place del TEI): fascia propria sotto il paragrafo; tutte le altre restano nel rigo */
 .aggiunta[data-place^=margin],.aggiunta[data-place=top],.aggiunta[data-place=bottom]{display:block;margin-top:var(--s2);padding:0 var(--s2)}
 .cancellatura{color:var(--cancellatura);text-decoration:line-through}
-.integrazione{background:var(--integrazione-fondo);padding:0 3px}
+.integrazione{background:var(--integrazione-fondo)}
+.integrazione::before{content:"["}
+.integrazione::after{content:"]"}
+.citazione{font-style:italic;border-bottom:1px solid var(--secondario)}
+.incerta{text-decoration:underline dotted}
+[data-vista=diplomatica] .ripasso{font-weight:700}
+/* segni d'apparato: testo cancellato senza sostituzione; rinvio all'aggiunta a margine */
+.segno::before{content:"*";color:var(--variante);font-weight:600}
+.rinvio::before,.aggiunta[data-rinvio]::before{content:attr(data-rinvio);color:var(--aggiunta);font:600 var(--c-nota)/1 var(--sans);vertical-align:super}
+.aggiunta[data-rinvio]::before{margin-right:var(--s1)}
+[role=button]{cursor:pointer}
+[role=button][aria-expanded=true]{background:var(--fondo-elenco)}
 .lacuna{color:var(--secondario)}
 .etichetta.di-variante{color:var(--variante)}
+.etichetta.di-stato{color:var(--stato)}
+
+/* pannello del fenomeno e note */
+#fenomeno{position:sticky;top:var(--s4);max-height:calc(100vh - 2rem);overflow:auto}
+#fenomeno .invito{padding:var(--s4);color:var(--secondario)}
+#fenomeno h3+dl,#fenomeno dl:first-child{margin-top:0}
+.chiudi{min-height:44px;margin:0 var(--s4) var(--s4);padding:0 var(--s4);border:1px solid var(--filetto-forte);border-radius:4px;
+  background:var(--fondo);color:var(--inchiostro);font:600 var(--c-piccolo)/normal var(--sans);cursor:pointer}
+.note{margin-top:var(--s7);padding-top:var(--s4);border-top:1px solid var(--filetto);font-size:var(--c-base)}
+.note h2{margin:0 0 var(--s3);font-size:var(--c-titolo3)}
+.note ul{margin:0;padding:0;list-style:none}
+.note li{margin-bottom:var(--s2)}
 
 .vicini{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s3);margin-top:var(--s7);padding-top:var(--s4);
   border-top:1px solid var(--filetto);font-size:var(--c-base);font-weight:600}
@@ -155,6 +187,12 @@ h1{margin:0 0 var(--s2);font-size:var(--c-titolo1);line-height:1.2}
 .piede p{max-width:60rem;margin:0 0 var(--s3)}
 .piede ul{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s6);margin:0;padding:0;list-style:none}
 
+/* sotto le tre colonne il pannello aperto sta in fondo allo schermo */
+@media (max-width:74rem){
+  .pannello{display:none}
+  .pannello.aperto{display:block;position:fixed;z-index:1;inset:auto 0 0;max-width:none}
+  #fenomeno{position:static;max-height:50vh;background:var(--fondo);border-color:var(--filetto-forte)}
+}
 @media (max-width:40rem){
   .fascia{padding-left:var(--s4);padding-right:var(--s4)}
   .indice,.pannello{flex-basis:100%;max-width:none}
