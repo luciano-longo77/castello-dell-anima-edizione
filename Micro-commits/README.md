@@ -12,7 +12,7 @@ Il progetto adotta una strategia di **rilascio granulare (Micro-commits)**. Ogni
 
 ### Principi Editoriali
 * **Trascrizione a due livelli:**
-- diplomatica ⇄ interpretativa, con la lezione conservativa e la sua regolarizzazione affiancate da `<choice>` (`<orig>`/`<reg>`, `<abbr>`/`<expan>`, `<sic>`/`<corr>`), senza che l'una sostituisca l'altra; focalizzata sulle correzioni autografe e le glosse marginali.
+  - diplomatica ⇄ interpretativa, con la lezione conservativa e la sua regolarizzazione affiancate da `<choice>` (`<orig>`/`<reg>`, `<abbr>`/`<expan>`, `<sic>`/`<corr>`), senza che l'una sostituisca l'altra; focalizzata sulle correzioni autografe e le glosse marginali.
 
 * **Modellazione TEI su tre layer:**
   - **(1)** filologico‑grafico - struttura (con `<lb>` per i cambi-riga, `@break="no"` a metà parola), trascrizione a due livelli (punteggiatura del ms su entrambi) e apparato genetico (`<app>`/`<lem>`/`<rdg>`, con `<del>`/`<add>`/`<subst>` dentro l'apparato; `@varSeq` solo con più letture concorrenti) e rivergature a inchiostro rese con `<retrace>` (mano `#ink_3-dark`, testo invariato, fuori apparato);
@@ -57,6 +57,7 @@ Ogni micro-commit (es. `Micro-commits/MC-1/`) contiene:
 * `README.md`: introduzione sintetica e cartulazione del micro-commit.
 * `data/`: file XML/TEI sorgente e schema di progetto (ODD/RNG).
 * `docs/`: introduzione critica, struttura/cartulazione e guida al teiHeader.
+* `tests/`: suite di regressione (gli input errati devono essere respinti).
 * `output/`: prototipi per la visualizzazione dinamica della struttura del manoscritto.
 * `tool/`: strumenti locali per l'interrogazione dinamica dell'edizione (es. `viewer-stati-mistici.html`, ricerca degli stati mistici nel browser).
 ---

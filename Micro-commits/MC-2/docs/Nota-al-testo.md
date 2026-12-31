@@ -103,7 +103,7 @@ Le mani (`@hand`) rinviano ai `<handNote>` del `teiHeader`: `#ink_1`, `#ink_2`, 
 
 ## 6. Guasti materiali e fenomeni conservati
 
-- `<gap>` per il perduto/illeggibile (`@reason="illegible"|"hole"`, con `@quantity/@unit` o `@extent`);
+- `<gap>` per il perduto/illeggibile (`@reason="illegible"|"hole"`, con `@quantity`/`@unit` quando l'estensione è determinabile);
 - `<supplied>` per l'integrazione editoriale su guasto (`@reason="hole"|"abrasion"`, `@resp="#editor"`,
   `@cert`); `<unclear>` per la lettura incerta;
 - **dittografie** e **forme semicolte** d'autrice (oscillazioni vocaliche, ipercorrettismi, clitici,

@@ -6,7 +6,7 @@ name: Changelog (fatti automatici)
 #   - NON committa e NON fa push (permessi: contents: read);
 #   - NON tocca né CHANGELOG.md (curato a mano) né CHANGELOG-auto.md.
 # I MC già DEPOSITATI (immutabili) sono esclusi dal ciclo: elencarne le sigle nella
-# variabile DEPOSITATI del passo sotto (oggi: MC-1).
+# variabile DEPOSITATI del passo sotto (oggi: MC-1, MC-2).
 # I file del log automatico — docs/CHANGELOG-auto.md e docs/.changelog-state.json — li
 # aggiorna CHI PREPARA IL COMMIT, lanciando in locale (e includendoli nel commit):
 #   python3.13 Micro-commits/MC-<n>/tool/changelog.py update Micro-commits/MC-<n>
@@ -37,7 +37,7 @@ jobs:
         run: |
           set -euo pipefail
           # MC già depositati (immutabili): esclusi dal ciclo. Aggiungere qui la sigla a deposito avvenuto.
-          DEPOSITATI="MC-1"
+          DEPOSITATI="MC-1 MC-2"
           for mc in Micro-commits/MC-*; do
             name=$(basename "$mc")
             case " $DEPOSITATI " in *" $name "*) echo "salto $name (depositato)"; continue ;; esac

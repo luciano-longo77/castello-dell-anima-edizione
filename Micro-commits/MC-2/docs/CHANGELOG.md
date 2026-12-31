@@ -14,6 +14,27 @@ guardia puntatori → guardia apparato (retrace/varSeq/corr + cartulazione). La 
 resta rossa finché l'intero intervallo 168r–183v non è presente: è il gate atteso «MC incompleto».
 
 ---
+## [2026-12-31] - verifica della documentazione: documenti di MC-2
+### Fixed
+- **`Introduzione-III,6-10.md`** §3: i valori di `@reason` sono distinti per elemento, `illegible` o `hole` per `<gap>` (20 casi), `hole` o `abrasion` per `<supplied>` (22 casi).
+- **`teiText-README.md`**, layer 3: *mirabilia magna* ricorre ai capp. VII (§112) e VIII (§133), non solo nell'VIII.
+- **`Nota-al-testo.md`** §6: per `<gap>` il criterio è `@quantity`/`@unit` quando l'estensione è determinabile; `@extent`, mai usato nei dati, non è più indicato.
+- **`Introduzione-III,6-10.md`** §1: nel titolo del frontespizio si legge *Proficienti*, come nell'autografo e nell'edizione a stampa (era *Proicienti*); la citazione di Casapullo sulle aggiunte del Libro III riporta le parole esatte della fonte.
+- **`Introduzione-III,6-10.md`** §1: il procedimento inquisitoriale è datato dal 1695, come in Casapullo e nell'intestazione TEI (era «dalla fine degli anni Novanta»); a Casapullo è riferita la funzione attenuativa delle sole glosse, non delle rivergature.
+### Da correggere nel prossimo rilascio
+- **`TEI-Header.xml`** (`biography-early`): l'intestazione dice «famiglia artigiana», mentre Casapullo indica il padre come commerciante di tabacco. Il dato è depositato e resta invariato in questa versione.
+
+## [2026-12-31] - verifica della documentazione: documenti fuori dai micro-commit
+### Changed
+- **`README.md`** (radice): nell'albero dei file entrano `edizione/`, `veste.yml`, `sitemap.xml` e `tool/changelog.py` di MC-2. La nuova veste è indicata come in lavorazione sul ramo `veste`; il sito pubblico resta `site/`.
+- **`Micro-commits/README.md`** §3: aggiunta la cartella `tests/`.
+- **`.github/workflows/changelog.yml`** e **`.github/workflows/README.md`**: MC-2 si aggiunge a MC-1 fra i micro-commit depositati, esclusi dal log automatico (`DEPOSITATI`).
+### Fixed
+- **`README.md`** (radice): corretto l'elenco delle mani; la piattaforma rende consultabili i documenti dell'edizione, non tutti i `.md` del repository.
+- **`Micro-commits/README.md`** §1: rientro della voce sulla trascrizione a due livelli.
+- **`.github/workflows/README.md`**: le condizioni di avvio di `validate.yml` e `changelog.yml` sono quelle dei due file.
+- **`tei-model/header/README.md`** e **`tei-model/text/README.md`**: il codice del latino è `la`, come nei modelli XML (era `lat`, che resta nei dati di MC-1 e MC-2).
+
 ## [2026-12-28] - deposito di MC-2 su Zenodo
 ### Added
 - **Deposito su Zenodo**: la versione MC-2 (tag `MC-2` sul commit `e7337a2`) è depositata con il DOI di versione `10.5281/zenodo.25730216`. Il *concept DOI* dell'edizione resta `10.5281/zenodo.22058562`.

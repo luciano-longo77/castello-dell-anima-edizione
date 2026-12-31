@@ -128,7 +128,7 @@ Questo consente di isolare le occorrenze marcate di uno stato (p. es. l'unione) 
 ```xml
 <ref target="#avila-castello"/>   <!-- rimando a fonte -->
 <cit>
-  <quote xml:lang="lat"><foreign xml:lang="lat">…</foreign></quote>
+  <quote xml:lang="la"><foreign xml:lang="la">…</foreign></quote>
   <bibl corresp="#bible-vulgate"/>
 </cit>
 ```

@@ -1,6 +1,6 @@
 # CI dell'edizione - validazione
 
-A ogni `push`/`pull_request` che tocca i dati (`Micro-commits/**/data/**`), le suite di regressione
+A ogni `push`/`pull_request` su `main` che tocca i dati (`Micro-commits/**/data/**`), le suite di regressione
 (`Micro-commits/**/tests/**`), i modelli generici
 (`tei-model/**`) o il workflow, GitHub Actions verifica che ciascun micro-commit resti
 **ben formato, valido e coerente**.
@@ -11,8 +11,8 @@ A ogni `push`/`pull_request` che tocca i dati (`Micro-commits/**/data/**`), le s
 
 | File | Nome | Quando parte |
 |---|---|---|
-| `validate.yml` | **Validate MC** | modifiche a `Micro-commits/**/data/**`, a `Micro-commits/**/tests/**`, a `tei-model/**`, al workflow o agli script; avvio manuale (`workflow_dispatch`) |
-| `changelog.yml` | **Changelog (fatti automatici)** | push che toccano `data/castello-anima-text.xml` o `TEI-Header.xml` di un MC non depositato; avvio manuale |
+| `validate.yml` | **Validate MC** | push e pull request su `main` che toccano `Micro-commits/**/data/**`, `Micro-commits/**/tests/**`, `tei-model/**` o `.github/workflows/**` (workflow e guardie); avvio manuale (`workflow_dispatch`) |
+| `changelog.yml` | **Changelog (fatti automatici)** | push su `main` che toccano `data/castello-anima-text.xml` o `TEI-Header.xml` di un MC, oppure `MC-2/tool/changelog.py`; avvio manuale. Gli MC elencati in `DEPOSITATI` sono saltati |
 | `veste.yml` | **Veste dell'edizione** | push sul ramo `veste` che toccano `edizione/**`, i master di release, `CITATION.cff`, `sitemap.xml`, `vocab/**` o il workflow; avvio manuale. Genera le pagine dei capitoli di MC-1 e MC-2, ne confronta i conteggi con il TEI (`edizione/strumenti/controlla_tei_html.py`: se uno non coincide il workflow fallisce) e conserva `_site/` come artefatto `veste`: non pubblica su Pages |
 
 Per ogni `Micro-commits/*/data/castello-anima-text.xml`, in sequenza:
@@ -60,7 +60,7 @@ generato dall'ODD (`castello-anima-odd.odd` → `.rng`); l'ODD è la fonte norma
 Il workflow **Changelog (fatti automatici)** estrae con `tool/changelog.py` i «fatti» strutturali
 dell'XML (capitoli, paragrafi, carte, conteggi di elementi) e li scrive nel **riepilogo del run**,
 come promemoria di controllo. È di **sola lettura**: non committa e non fa push. I **micro-commit già
-depositati** (oggi `MC-1`) sono esclusi dal ciclo (variabile `DEPOSITATI` nel workflow).
+depositati** (oggi `MC-1` e `MC-2`) sono esclusi dal ciclo (variabile `DEPOSITATI` nel workflow).
 
 I file del log automatico — `docs/CHANGELOG-auto.md` e `docs/.changelog-state.json` — li aggiorna
 **chi prepara il commit**, lanciando in locale e includendoli nel commit:

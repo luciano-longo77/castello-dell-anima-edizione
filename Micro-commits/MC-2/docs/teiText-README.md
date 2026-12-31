@@ -102,7 +102,7 @@ Un `<term>` senza `@ref` marca un termine tecnico del lessico mistico non ricond
 
 ## Layer 3 — intertestuale
 
-In MC‑2 le citazioni esplicite in `<cit>` sono **2**: *Gal 2,20* (cap. VII) e *Ps 88,2* (cap. IX), con `<bibl corresp="#bible-vulgate">`; le brevi formule latine incassate (*secretum meum mihi*, *mirabilia magna*, cap. VIII) sono `<quote xml:lang="lat">` nude (5 `quote` complessive).
+In MC‑2 le citazioni esplicite in `<cit>` sono **2**: *Gal 2,20* (cap. VII) e *Ps 88,2* (cap. IX), con `<bibl corresp="#bible-vulgate">`; le brevi formule latine incassate (*secretum meum mihi*, cap. VIII; *mirabilia magna*, capp. VII e VIII) sono `<quote xml:lang="lat">` nude (5 `quote` complessive).
 
 ```xml
 <cit><quote xml:lang="lat">Misericordias Domini, in eternum cantabo</quote>

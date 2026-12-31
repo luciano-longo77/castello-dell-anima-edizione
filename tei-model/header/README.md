@@ -82,7 +82,7 @@ Questo file descrive il **modello del `teiHeader`**, cioè la struttura formale 
     │   │   └── <taxonomy xml:id="fase">           (tassonomia di lavoro → revisionDesc)
     │   └── <schemaRef/>
     ├── <profileDesc>
-    │   ├── <langUsage> (it-reg-sic, lat)
+    │   ├── <langUsage> (it-reg-sic, la)
     │   └── <particDesc>
     │       ├── <listPerson> (<person xml:id="Anna-La-Longa"> + fonti, direttore, curatore)
     │       └── <listOrg>    (BCP, Carmelo, Sant'Uffizio)
@@ -128,7 +128,7 @@ Questo file descrive il **modello del `teiHeader`**, cioè la struttura formale 
 | `nudita-anima`, `bacio`, `matrimonio-spirituale`, `cella-secreta`, `trasformazione`, `deificazione` | Stati delle celle superiori del Libro III |
 
 ### 3. `<profileDesc>` — profilo linguistico e partecipanti
-- **Lingue**: `it-reg-sic` (italiano regionale siciliano XVII sec.) e `lat` (latino liturgico e biblico per citazioni e formule).
+- **Lingue**: `it-reg-sic` (italiano regionale siciliano XVII sec.) e `la` (latino liturgico e biblico per citazioni e formule).
 - **Persone (`listPerson`)**: autrice storica, fonti dottrinali (Ávila, Giovanni della Croce, Molinos), direttore spirituale, mano esterna, curatore.
 - **Organizzazioni (`listOrg`)**: Biblioteca Comunale di Palermo (`BCP`), Ordine del Carmelo (`Carmelo`), Sant'Uffizio / Inquisizione (`Inquisizione`).
 

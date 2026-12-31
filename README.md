@@ -135,11 +135,12 @@ Le mani scriventi sono descritte mediante un apparato dedicato:
 </handDesc>
 ```
 
-Le mani descritte sono **cinque**: quattro autografe di Teresa 
--`ink_1` e `ink_2` (inchiostro bruno),
-- `ink_3-dark` (inchiostro scuro),
-- `pencil_1` (matita)
-- più la mano esterna `ink_4-external`.
+Le mani descritte sono **cinque**, quattro autografe di Teresa e una esterna:
+
+- `ink_1` e `ink_2` (inchiostro bruno);
+- `ink_3-dark` (inchiostro scuro);
+- `pencil_1` (matita);
+- `ink_4-external` (mano esterna).
 
 #### Apparato critico
 
@@ -250,7 +251,7 @@ Il repository è organizzato su due piani: i **modelli TEI generici** dell'edizi
 
 **Gerarchia di autorità.** La fonte autorevole dell'edizione è il **TEI conforme allo schema ODD** (`data/*.xml` validati); lo schema (`.odd` → `.rng`) è normativo, la documentazione lo *descrive*, e i viewer HTML in `output/`/`tool/` sono **artefatti derivati**, non rappresentazioni normative del testo.
 
-**Consultazione.** Una **piattaforma web** unica (`site/`, con barra di navigazione condivisa) raccoglie tutte le viste — testo dell'edizione, teiHeader, cartulazione, stati mistici, vocabolario SKOS, modelli e sorgenti TEI — e rende consultabili in linea tutti i documenti `.md` del repository. La radice di GitHub Pages (`index.html`) reindirizza alla piattaforma; resta un punto d'accesso di sola consultazione, mentre la fonte autorevole rimane il TEI.
+**Consultazione.** Una **piattaforma web** unica (`site/`, con barra di navigazione condivisa) raccoglie tutte le viste — testo dell'edizione, teiHeader, cartulazione, stati mistici, vocabolario SKOS, modelli e sorgenti TEI — e rende consultabili in linea i documenti `.md` dell'edizione. La radice di GitHub Pages (`index.html`) reindirizza alla piattaforma; resta un punto d'accesso di sola consultazione, mentre la fonte autorevole rimane il TEI.
 
 ```text
 .
@@ -260,6 +261,7 @@ Il repository è organizzato su due piani: i **modelli TEI generici** dell'edizi
 ├── .zenodo.json                  # Metadati per il deposito Zenodo (DOI)
 ├── .nojekyll                     # Pubblicazione via GitHub Pages senza Jekyll
 ├── index.html                    # Reindirizzamento alla piattaforma (radice di GitHub Pages)
+├── sitemap.xml                   # Mappa del sito per i motori di ricerca
 ├── site/                         # Piattaforma web di consultazione (barra di navigazione unica)
 │   ├── index.html                #   frontespizio e indice delle viste
 │   ├── docs.html                 #   lettore dei documenti .md del repository
@@ -272,6 +274,7 @@ Il repository è organizzato su due piani: i **modelli TEI generici** dell'edizi
 ├── .github/workflows/            # CI di validazione del modello leggero
 │   ├── validate.yml              #   NFC → XInclude → jing → guardie → Schematron → regressione → artefatti
 │   ├── changelog.yml             #   fatti automatici dall'XML (sola lettura)
+│   ├── veste.yml                 #   pagine della nuova veste (ramo veste; artefatto, non pubblica)
 │   ├── guardia_nfc.py
 │   ├── guardia_puntatori.py
 │   ├── guardia_apparato.py
@@ -286,6 +289,11 @@ Il repository è organizzato su due piani: i **modelli TEI generici** dell'edizi
 │   └── index.html                    #   viewer navigabile (.../vocab/)
 ├── w3id/                         # URI permanenti w3id (guida alla pubblicazione)
 │   └── README.md
+├── edizione/                     # Nuova veste, in lavorazione sul ramo veste: il sito pubblico resta site/
+│   ├── xslt/                     #   capitolo.xsl (dal master TEI alle pagine dei capitoli)
+│   ├── modelli/                  #   modello di pagina e pagina di prova
+│   ├── assets/                   #   stile, script e caratteri (licenza SIL OFL 1.1)
+│   └── strumenti/                #   generazione delle pagine, controllo TEI-HTML, contrasti
 └── Micro-commits/                # I micro-commit dell'edizione (MC-1…MC-8)
     ├── README.md                 #   piano editoriale e roadmap
     ├── MC-1/                     #   Commit 1 — Libro III, capp. I–V
@@ -303,7 +311,7 @@ Il repository è organizzato su due piani: i **modelli TEI generici** dell'edizi
         ├── docs/                 #     documentazione critica (introduzione, nota al testo, cartulazione, autorità, decisioni)
         ├── tests/                #     suite di regressione (gli input errati devono essere respinti)
         ├── output/               #     viste di visualizzazione (lettura, teiHeader, cartulazione)
-        └── tool/                 #     viewer-stati-mistici.html (ricerca degli stati mistici)
+        └── tool/                 #     viewer-stati-mistici.html (ricerca degli stati mistici), changelog.py
 ```
 
 ## Vocabolario SKOS degli stati mistici
